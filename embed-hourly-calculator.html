@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freelance Hourly Rate Calculator (Free Embed) | USA Freelance Calculator</title>
+<meta name="description" content="Free embeddable freelance hourly rate calculator. Enter a take-home target, billable hours and tax set-aside to get the hourly and day rate you need to charge. No signup, runs in your browser.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f4f6fb;color:#17203a;line-height:1.5;padding:16px}
+  .wrap{max-width:560px;margin:0 auto}
+  .card{background:#fff;border:1px solid #e2e8f5;border-radius:16px;padding:22px;box-shadow:0 6px 24px rgba(23,32,58,.07)}
+  h1{font-size:20px;line-height:1.25;margin-bottom:6px}
+  .sub{font-size:13.5px;color:#5b6b8c;margin-bottom:16px}
+  label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+  .hint{font-weight:400;color:#8494b3;font-size:12px}
+  input[type=number]{width:100%;padding:10px 12px;border:1px solid #cfdaef;border-radius:10px;font-size:15px;background:#fbfcff}
+  input[type=number]:focus{outline:2px solid #2f6bff;border-color:#2f6bff}
+  input[type=range]{width:100%}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .result{background:linear-gradient(135deg,#123a8f,#2f6bff);color:#fff;border-radius:14px;padding:18px;margin-top:18px;text-align:center}
+  .result .rate{font-size:34px;font-weight:800;line-height:1.1}
+  .result .day{font-size:14px;opacity:.92;margin-top:4px}
+  .result .gross{font-size:12.5px;opacity:.85;margin-top:8px}
+  .attr{font-size:12px;color:#8494b3;text-align:center;margin-top:12px}
+  .attr a{color:#2f6bff;text-decoration:none;font-weight:600}
+  .embed-box{margin-top:18px}
+  .embed-box h2{font-size:16px;margin-bottom:6px}
+  .embed-box p{font-size:13.5px;color:#5b6b8c;margin-bottom:10px}
+  textarea{width:100%;height:110px;padding:10px;border:1px solid #cfdaef;border-radius:10px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;background:#0f1730;color:#dbe7ff}
+  button{background:#2f6bff;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:14px;font-weight:700;cursor:pointer;margin-top:10px}
+  button:active{transform:translateY(1px)}
+  .note{font-size:12px;color:#8494b3;margin-top:14px}
+  @media(max-width:480px){.grid{grid-template-columns:1fr}.result .rate{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Freelance Hourly Rate Calculator</h1>
+    <p class="sub">What should you charge per hour to take home what you want — after setting aside tax? Free, no signup, calculated live in your browser.</p>
+
+    <label for="target">Target take-home pay <span class="hint">($ per year, after tax set-aside)</span></label>
+    <input type="number" id="target" value="60000" min="0" step="1000">
+
+    <div class="grid">
+      <div>
+        <label for="hours">Billable hours / week <span class="hint">(hours clients actually pay for)</span></label>
+        <input type="number" id="hours" value="25" min="1" max="80" step="1">
+      </div>
+      <div>
+        <label for="weeks">Working weeks / year <span class="hint">(48 = 4 weeks off)</span></label>
+        <input type="number" id="weeks" value="48" min="1" max="52" step="1">
+      </div>
+    </div>
+
+    <label for="tax">Tax set-aside: <span id="taxLabel">25%</span> <span class="hint">(self-employment + income tax; 25–30% is a common starting point)</span></label>
+    <input type="range" id="tax" value="25" min="0" max="50" step="1">
+
+    <div class="result" aria-live="polite">
+      <div class="rate" id="rate">$66.67/hr</div>
+      <div class="day" id="day">Day rate (8 hrs): $533.33</div>
+      <div class="gross" id="gross">You need $80,000/year in revenue over 1,200 billable hours</div>
+    </div>
+
+    <p class="attr">Calculator by <a href="https://usafreelancecalculator.com/hourly-rate-calculator.html" target="_blank" rel="noopener">USA Freelance Calculator</a> — free tools for US freelancers</p>
+  </div>
+
+  <div class="card embed-box" id="embedSection">
+    <h2>Embed this calculator free</h2>
+    <p>Bloggers and site owners: add this calculator to your page with one snippet. It is free, needs no signup, and updates live. Please keep the attribution link so readers can find the full toolkit.</p>
+    <textarea id="snippet" readonly>&lt;iframe src="https://usafreelancecalculator.com/embed-hourly-calculator.html" width="100%" height="560" style="border:0;max-width:560px" loading="lazy" title="Freelance Hourly Rate Calculator"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://usafreelancecalculator.com/hourly-rate-calculator.html"&gt;USA Freelance Calculator&lt;/a&gt;&lt;/p&gt;</textarea>
+    <button id="copyBtn" type="button">Copy embed code</button>
+    <p class="note">How it works: revenue needed = take-home target ÷ (1 − tax set-aside). Hourly rate = revenue ÷ (billable hours/week × weeks/year). Day rate = hourly rate × 8. Planning estimate only — not tax or financial advice. For a full estimate with 2026 federal + self-employment tax, platform fees and budgeting, use the <a href="https://usafreelancecalculator.com/hourly-rate-calculator.html">complete Hourly Rate Calculator</a>.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var target=document.getElementById('target'),hours=document.getElementById('hours'),
+      weeks=document.getElementById('weeks'),tax=document.getElementById('tax'),
+      taxLabel=document.getElementById('taxLabel'),rateEl=document.getElementById('rate'),
+      dayEl=document.getElementById('day'),grossEl=document.getElementById('gross');
+  function money(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function calc(){
+    var t=parseFloat(target.value)||0,h=parseFloat(hours.value)||0,w=parseFloat(weeks.value)||0,tx=(parseFloat(tax.value)||0)/100;
+    taxLabel.textContent=(tx*100)+'%';
+    var billable=h*w;
+    if(t<=0||billable<=0||tx>=1){rateEl.textContent='—';dayEl.textContent='Enter your numbers above';grossEl.textContent='';return;}
+    var gross=t/(1-tx),rate=gross/billable;
+    rateEl.textContent=money(rate)+'/hr';
+    dayEl.textContent='Day rate (8 hrs): '+money(rate*8);
+    grossEl.textContent='You need '+money(gross)+'/year in revenue over '+billable.toLocaleString('en-US')+' billable hours';
+  }
+  [target,hours,weeks,tax].forEach(function(el){el.addEventListener('input',calc);});
+  calc();
+  // When embedded in an iframe on another site, hide the embed-code promo section.
+  if(window.self!==window.top){document.getElementById('embedSection').style.display='none';}
+  var btn=document.getElementById('copyBtn'),snip=document.getElementById('snippet');
+  btn.addEventListener('click',function(){
+    snip.select();
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(snip.value);}
+    else{document.execCommand('copy');}
+    btn.textContent='Copied ✓';setTimeout(function(){btn.textContent='Copy embed code';},2000);
+  });
+})();
+</script>
+</body>
+</html>
