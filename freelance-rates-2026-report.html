@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freelance Rates 2026: What US Freelancers Need to Charge (Data Report)</title>
+<meta name="description" content="Data report: the hourly rates US freelancers need to charge in 2026 to take home $40k–$120k after self-employment and federal income tax, W-2 break-even rates, and Fiverr vs Upwork fee math. Modeled from 2026 IRS/SSA figures.">
+<link rel="canonical" href="https://usafreelancecalculator.com/freelance-rates-2026-report.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Freelance Rates 2026: What US Freelancers Need to Charge">
+<meta property="og:description" content="Taking home $60,000 in 2026 needs $58.19/hr at 1,344 billable hours — 2.02× the salary ÷ 2,080 shortcut. Full tables for take-home targets, W-2 break-even rates and platform fees.">
+<meta property="og:url" content="https://usafreelancecalculator.com/freelance-rates-2026-report.html">
+<meta property="og:site_name" content="USA Freelance Calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Freelance Rates 2026 — Data Report">
+<meta name="twitter:description" content="What US freelancers actually need to charge in 2026: take-home tables, W-2 vs 1099 break-even rates, and platform-fee math, modeled from 2026 IRS/SSA figures.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Freelance Rates 2026: What US Freelancers Need to Charge",
+  "description": "Modeled data report on the hourly rates US freelancers need to charge in 2026 to reach take-home targets of $40,000–$120,000 after self-employment and federal income tax, with W-2 break-even rates and Fiverr vs Upwork fee comparisons. Computed from 2026 IRS and SSA figures.",
+  "url": "https://usafreelancecalculator.com/freelance-rates-2026-report.html",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-02",
+  "author": { "@type": "Person", "name": "Gurdeep Maney", "jobTitle": "Founder, USA Freelance Calculator" },
+  "publisher": { "@type": "Organization", "name": "USA Freelance Calculator", "url": "https://usafreelancecalculator.com/" },
+  "about": ["freelance hourly rates", "1099 tax", "self-employment tax 2026", "W-2 vs 1099", "Upwork fees", "Fiverr fees"]
+}
+</script>
+<style>
+:root{
+  --ink:#17233b; --ink2:#43506b; --muted:#6b7690; --line:#dde3ee;
+  --bg:#f4f6fb; --card:#ffffff; --navy:#101d38; --accent:#2563eb; --accent2:#1d4ed8;
+  --good:#047857; --soft:#eef2ff; --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.site{background:var(--navy);color:#fff;padding:14px 0}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:1.05rem;color:#fff}
+.brand:hover{text-decoration:none}
+nav.tools{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
+nav.tools a{color:#c7d2fe}
+.hero{background:linear-gradient(160deg,#101d38 0%,#1e3a6e 100%);color:#fff;padding:44px 0 36px}
+.hero h1{font-size:2.1rem;line-height:1.2;margin:0 0 12px}
+.hero p{max-width:760px;color:#dbe4f5;margin:0 0 8px;font-size:1.05rem}
+.hero .byline{color:#aebfe0;font-size:.95rem}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.badges span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:4px 10px;border-radius:999px;font-size:.85rem}
+main{padding:28px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:22px;box-shadow:0 1px 3px rgba(16,29,56,.05)}
+.card h2{margin-top:0;font-size:1.45rem;line-height:1.3}
+.card h3{font-size:1.12rem;margin:22px 0 8px}
+@media(max-width:860px){.hero h1{font-size:1.65rem}}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+@media(max-width:700px){.stats{grid-template-columns:1fr}}
+.stat{background:#f8faff;border:1px solid var(--line);border-radius:10px;padding:14px}
+.stat .v{font-size:1.5rem;font-weight:800;color:var(--navy);line-height:1.15}
+.stat .s{font-size:.93rem;color:var(--ink2);margin-top:4px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.96rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:#eef1f8;font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.formula{background:var(--soft);border:1px solid #c7d2fe;border-radius:10px;padding:14px 16px;font-size:1.02rem;margin:12px 0}
+.formula code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.98rem}
+pre.code{background:#0f1a30;color:#dbe4f5;border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:.88rem;line-height:1.5}
+pre.code code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.note{font-size:.9rem;color:var(--ink2)}
+.cta{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:12px 20px;border-radius:10px;margin:10px 8px 4px 0}
+.cta:hover{background:var(--accent2);text-decoration:none}
+.cta.secondary{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}
+.cta.secondary:hover{background:var(--soft)}
+footer.site{background:var(--navy);color:#c7d2fe;padding:28px 0;margin-top:26px;font-size:.92rem}
+footer.site a{color:#fff}
+.sources{font-size:.9rem;color:var(--ink2)}
+.sources li{margin:4px 0}
+.updated{display:inline-block;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;border-radius:999px;padding:3px 10px;font-size:.85rem;font-weight:600}
+@media print{header.site,footer.site,.cta{display:none}body{background:#fff}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">USA Freelance Calculator</a>
+    <nav class="tools" aria-label="Toolkit">
+      <a href="/hourly-rate-calculator.html">Hourly Rate</a>
+      <a href="/platform-fee-calculator.html">Platform Fees</a>
+      <a href="/tax-estimator.html">Tax Estimator</a>
+      <a href="/income-goal-planner.html">Income Goal</a>
+      <a href="/budget-planner.html">Budget Planner</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Freelance Hourly Rates in the US 2026: What Freelancers Actually Need to Charge</h1>
+    <p class="byline">By Gurdeep Maney, founder of USA Freelance Calculator · Published December 2026 · Tax year 2026 figures</p>
+    <p><strong>How to read this report:</strong> every number below is a <em>modeled estimate</em> computed from the stated assumptions using 2026 IRS and SSA figures — not a survey of what freelancers charge. We show the formulas so anyone can reproduce or challenge the math. Where we use published figures (tax rates, wage base, platform fees), we cite the source. Planning guidance only — not tax or financial advice.</p>
+    <div class="badges">
+      <span>2026 IRS/SSA figures</span><span>Modeled estimates — formulas shown</span><span>Free to quote with attribution</span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+<section class="card">
+  <h2>5 headline stats</h2>
+  <p>Free to quote with attribution to this report.</p>
+  <div class="stats">
+    <div class="stat">
+      <div class="v">$58.19/hr</div>
+      <div class="s">A freelancer who wants to take home <strong>$60,000</strong> in 2026 needs to charge <strong>$58.19/hr</strong> at a realistic 1,344 billable hours a year — <strong>2.02× the $28.85/hr</strong> you get from the common (wrong) shortcut of dividing salary by 2,080 hours.</div>
+    </div>
+    <div class="stat">
+      <div class="v">$139,594 profit</div>
+      <div class="s">Taking home <strong>$100,000</strong> requires <strong>$139,594 in profit</strong>. Federal income tax plus self-employment tax take $39,594 of it — <strong>28.4% of profit</strong>, or about <strong>$9,898 per quarterly estimated payment</strong>.</div>
+    </div>
+    <div class="stat">
+      <div class="v">$48.35/hr swing</div>
+      <div class="s"><strong>Billable hours move your rate more than taxes do.</strong> The same $80,000 take-home target needs <strong>$108.78/hr at 1,000 billable hours</strong> but only <strong>$60.43/hr at 1,800</strong> — a <strong>$48.35/hr swing</strong> from utilization alone.</div>
+    </div>
+    <div class="stat">
+      <div class="v">$70.27/hr = $85k salary</div>
+      <div class="s">An <strong>$85,000 W-2 salary</strong> breaks even with a <strong>$70.27/hr 1099 rate (1.72×)</strong> once employer payroll tax, health insurance, a 4% 401(k) match and $3,000 of business costs are replaced across 1,500 billable hours. Across $50k–$150k salaries the break-even multiplier runs <strong>1.65×–1.84×</strong> under these assumptions.</div>
+    </div>
+    <div class="stat">
+      <div class="v">$800 vs $900 kept</div>
+      <div class="s"><strong>Platform fees quietly reprice your work.</strong> On a $1,000 order you keep <strong>$800 on Fiverr (20%) vs $900 on Upwork at a 10% fee</strong>. To actually keep $1,000 you must charge <strong>$1,250 on Fiverr vs $1,111.11 on Upwork</strong>. On $60,000 of platform-billed work, that 10-point fee gap is <strong>$6,000 a year</strong>.</div>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Table 1 — Required hourly rate by take-home target and billable hours</h2>
+  <p><strong>Assumptions:</strong> single filer, sole proprietor, no W-2 wages, no state tax, no business expenses (profit = revenue needed), no QBI deduction or credits. Self-employment tax: 15.3% (12.4% Social Security up to the 2026 wage base of $184,500 + 2.9% Medicare) on 92.35% of profit, with half of SE tax deducted before income tax. Federal income tax: 2026 brackets with the $16,100 single standard deduction. "Profit needed" is the amount that leaves exactly the take-home target after both taxes (solved numerically; every row reproduces its target to the cent).</p>
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr>
+        <th class="num">Take-home target</th><th class="num">Profit needed</th><th class="num">SE tax</th><th class="num">Federal income tax</th><th class="num">Total tax (% of profit)</th><th class="num">Rate @ 1,000 hrs</th><th class="num">Rate @ 1,344 hrs</th><th class="num">Rate @ 1,500 hrs</th><th class="num">Rate @ 1,800 hrs</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="num">$40,000</td><td class="num">$50,617</td><td class="num">$7,152</td><td class="num">$3,465</td><td class="num">$10,617 (21.0%)</td><td class="num">$50.62</td><td class="num">$37.66</td><td class="num">$33.74</td><td class="num">$28.12</td></tr>
+      <tr><td class="num">$60,000</td><td class="num">$78,212</td><td class="num">$11,051</td><td class="num">$7,161</td><td class="num">$18,212 (23.3%)</td><td class="num">$78.21</td><td class="num">$58.19</td><td class="num">$52.14</td><td class="num">$43.45</td></tr>
+      <tr><td class="num">$80,000</td><td class="num">$108,782</td><td class="num">$15,370</td><td class="num">$13,411</td><td class="num">$28,782 (26.5%)</td><td class="num">$108.78</td><td class="num">$80.94</td><td class="num">$72.52</td><td class="num">$60.43</td></tr>
+      <tr><td class="num">$100,000</td><td class="num">$139,594</td><td class="num">$19,724</td><td class="num">$19,870</td><td class="num">$39,594 (28.4%)</td><td class="num">$139.59</td><td class="num">$103.86</td><td class="num">$93.06</td><td class="num">$77.55</td></tr>
+      <tr><td class="num">$120,000</td><td class="num">$171,057</td><td class="num">$24,170</td><td class="num">$26,887</td><td class="num">$51,057 (29.8%)</td><td class="num">$171.06</td><td class="num">$127.27</td><td class="num">$114.04</td><td class="num">$95.03</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><strong>Reading the table:</strong> 1,344 hours = 8 hrs/day × 5 days × 48 weeks × 70% billable — a common planning case. If you have business expenses, add them to profit before dividing:</p>
+  <div class="formula"><code>rate = (profit needed + annual expenses) ÷ billable hours</code></div>
+  <p>Example: $60,000 target with $6,000 expenses at 1,344 hrs → ($78,212 + $6,000) ÷ 1,344 = <strong>$62.66/hr</strong>.</p>
+  <p><strong>Why the rate is roughly double the "salary ÷ 2,080" shortcut:</strong> the shortcut ignores self-employment tax (an effective 14.13% of profit below the wage cap — 15.3% × 92.35%), federal income tax, unpaid time off, and the non-billable hours (proposals, admin, marketing) that no client pays for.</p>
+  <p>
+    <a class="cta" href="/hourly-rate-calculator.html">Run your own rate →</a>
+    <a class="cta secondary" href="/tax-estimator.html">Estimate your 1099 taxes</a>
+    <a class="cta secondary" href="/quarterly-tax-calculator.html">Plan quarterly payments</a>
+  </p>
+</section>
+
+<section class="card">
+  <h2>Table 2 — W-2 salary → break-even 1099 hourly rate</h2>
+  <p><strong>Assumptions:</strong> employer health insurance worth $7,500/yr, 401(k) match 4% of salary, $3,000/yr business expenses, 1,500 billable hours/yr. Employer payroll tax: 6.2% Social Security up to $184,500 + 1.45% Medicare. This is a pre-income-tax employer-cost comparison (it asks "what contract revenue replaces the job's total cost?", not "what is left after your personal taxes?" — use Table 1 for that).</p>
+  <div class="formula"><code>break-even rate = (salary + employer FICA + health + 401(k) match + expenses) ÷ billable hours</code></div>
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr><th class="num">W-2 salary</th><th class="num">Employer FICA</th><th class="num">Total to replace</th><th class="num">Break-even 1099 rate</th><th class="num">Salary ÷ 2,080 (naive)</th><th class="num">Multiplier</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="num">$50,000</td><td class="num">$3,825</td><td class="num">$66,325</td><td class="num">$44.22/hr</td><td class="num">$24.04</td><td class="num">1.84×</td></tr>
+      <tr><td class="num">$60,000</td><td class="num">$4,590</td><td class="num">$77,490</td><td class="num">$51.66/hr</td><td class="num">$28.85</td><td class="num">1.79×</td></tr>
+      <tr><td class="num">$75,000</td><td class="num">$5,738</td><td class="num">$94,238</td><td class="num">$62.83/hr</td><td class="num">$36.06</td><td class="num">1.74×</td></tr>
+      <tr><td class="num">$85,000</td><td class="num">$6,503</td><td class="num">$105,403</td><td class="num">$70.27/hr</td><td class="num">$40.87</td><td class="num">1.72×</td></tr>
+      <tr><td class="num">$100,000</td><td class="num">$7,650</td><td class="num">$122,150</td><td class="num">$81.43/hr</td><td class="num">$48.08</td><td class="num">1.69×</td></tr>
+      <tr><td class="num">$125,000</td><td class="num">$9,563</td><td class="num">$150,063</td><td class="num">$100.04/hr</td><td class="num">$60.10</td><td class="num">1.66×</td></tr>
+      <tr><td class="num">$150,000</td><td class="num">$11,475</td><td class="num">$177,975</td><td class="num">$118.65/hr</td><td class="num">$72.12</td><td class="num">1.65×</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><strong>Worked example ($85,000):</strong> $85,000 + $6,503 FICA + $7,500 health + $3,400 match + $3,000 expenses = $105,403 ÷ 1,500 hrs = <strong>$70.27/hr</strong>. The popular "charge 1.3–1.5× your salary rate" rule only holds near 1,800 billable hours; at 1,500 hours the honest multiplier is ~1.7×, and at 1,000 hours it approaches 2.6×.</p>
+  <p><a class="cta" href="/w2-vs-1099-calculator.html">Convert your salary with the W-2 vs 1099 Calculator →</a></p>
+</section>
+
+<section class="card">
+  <h2>Table 3 — What platform fees do to the same order</h2>
+  <p>Fiverr charges sellers a flat 20% of every order (including extras and tips). Upwork's freelancer service fee is variable, 0–15% per contract since May 2025, shown before you accept; 10% is the common planning figure used here. Withdrawal/payout fees excluded.</p>
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr><th class="num">Order value</th><th class="num">Fiverr fee (20%)</th><th class="num">You keep (Fiverr)</th><th class="num">Upwork fee (10%)</th><th class="num">You keep (Upwork)</th><th class="num">Difference</th><th class="num">Charge on Fiverr to keep the order value</th><th class="num">Charge on Upwork to keep it</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="num">$100</td><td class="num">$20</td><td class="num">$80</td><td class="num">$10</td><td class="num">$90</td><td class="num">$10</td><td class="num">$125.00</td><td class="num">$111.11</td></tr>
+      <tr><td class="num">$500</td><td class="num">$100</td><td class="num">$400</td><td class="num">$50</td><td class="num">$450</td><td class="num">$50</td><td class="num">$625.00</td><td class="num">$555.56</td></tr>
+      <tr><td class="num">$1,000</td><td class="num">$200</td><td class="num">$800</td><td class="num">$100</td><td class="num">$900</td><td class="num">$100</td><td class="num">$1,250.00</td><td class="num">$1,111.11</td></tr>
+      <tr><td class="num">$5,000</td><td class="num">$1,000</td><td class="num">$4,000</td><td class="num">$500</td><td class="num">$4,500</td><td class="num">$500</td><td class="num">$6,250.00</td><td class="num">$5,555.56</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="formula"><code>you keep = order × (1 − fee rate)</code> &nbsp;·&nbsp; <code>price to keep a target = target ÷ (1 − fee rate)</code></div>
+  <p>Fees come before taxes: a $1,000 Fiverr order is $800 of revenue, and self-employment + income tax still apply to the profit from it.</p>
+  <p>
+    <a class="cta" href="/fiverr-fee-calculator.html">Fiverr Fee Calculator →</a>
+    <a class="cta secondary" href="/upwork-fee-calculator.html">Upwork Fee Calculator</a>
+    <a class="cta secondary" href="/platform-fee-calculator.html">Compare all platform fees</a>
+  </p>
+</section>
+
+<section class="card">
+  <h2>Methodology</h2>
+  <p><span class="updated">2026 figures · verified December 2026</span></p>
+  <h3>Tax model (Table 1)</h3>
+  <p>For a given profit P: net earnings = 92.35% × P. SE tax = 12.4% × min(net earnings, $184,500) + 2.9% × net earnings (+ 0.9% Additional Medicare Tax on net earnings above $200,000 for single filers; it does not bind at the profit levels in Table 1). Federal income tax uses taxable income = P − ½·SE tax − $16,100, taxed through the 2026 single brackets (10% to $12,400; 12% to $50,400; 22% to $105,700; 24% to $201,775; 32% to $256,225; 35% to $640,600; 37% above). Profit needed is solved so that P − SE tax − federal tax = take-home target exactly. Rates = profit ÷ billable hours. All figures computed in Python and cross-checked (each row's take-home reproduces its target to the cent).</p>
+  <h3>What the model excludes</h3>
+  <p>State/local income tax; the 20% QBI deduction (which would <em>lower</em> required rates for eligible freelancers); tax credits; itemized deductions; self-employed health-insurance and retirement deductions; S-corp elections; business expenses (add them with the formula under Table 1); platform fees (Table 3 handles those separately); and any W-2 wages, which consume the Social Security wage base first. Treat Table 1 as a clean federal baseline, then adjust.</p>
+  <h3>Billable-hours scenarios</h3>
+  <p>1,000 hrs ≈ a part-time or early-stage practice; 1,344 = full-time schedule at 70% billable; 1,500 = strong utilization; 1,800 = agency-fed/high-utilization (37.5 billable hrs/week for 48 weeks — rare for solo freelancers doing their own sales and admin). Your own number should come from tracked time, not optimism.</p>
+  <h3>Sources</h3>
+  <ul class="sources">
+    <li>IRS, "IRS releases tax inflation adjustments for tax year 2026" (IR-2025-103, Rev. Proc. 2025-32): standard deduction $16,100 single; single brackets 10% ≤ $12,400 … 37% &gt; $640,600 — <a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill?product-updates=july-2024">irs.gov</a></li>
+    <li>IRS Topic No. 554, Self-Employment Tax: 15.3% rate (12.4% + 2.9%), 92.35% of net earnings, $400 threshold, deduction for half of SE tax; Schedule SE (Form 1040) for the computation order.</li>
+    <li>SSA, 2026 COLA Fact Sheet: Social Security taxable maximum $184,500; employee/employer rates 6.2% + 1.45% — <a href="https://www.ssa.gov/news/en/cola/factsheets/2026.html?utm">ssa.gov</a></li>
+    <li>Platform fees: Fiverr's published 20% seller fee (sellers earn 80% of each order) and Upwork's published variable 0–15% freelancer service fee, per each platform's help center (checked via the fee pages linked from our <a href="/platform-fee-calculator.html">Platform Fee Calculator</a>; fees change — verify before quoting).</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>How to cite this report</h2>
+  <p>Journalists, bloggers and researchers are welcome to quote the headline stats and tables with attribution:</p>
+  <h3>HTML</h3>
+  <pre class="code"><code>&lt;p&gt;Source: &lt;a href="https://usafreelancecalculator.com/freelance-rates-2026-report.html"&gt;Freelance Hourly Rates in the US 2026 — USA Freelance Calculator&lt;/a&gt; (modeled estimates using 2026 IRS/SSA figures).&lt;/p&gt;</code></pre>
+  <h3>Markdown</h3>
+  <pre class="code"><code>Source: [Freelance Hourly Rates in the US 2026 — USA Freelance Calculator](https://usafreelancecalculator.com/freelance-rates-2026-report.html) (modeled estimates using 2026 IRS/SSA figures).</code></pre>
+</section>
+
+<section class="card">
+  <h2>Run your own numbers</h2>
+  <p>This report uses fixed scenarios. For your situation — your hours, expenses, platform fees and tax picture — use the free connected toolkit (no ads, no signup, calculations run live in your browser):</p>
+  <p>
+    <a class="cta" href="/hourly-rate-calculator.html">Hourly Rate Calculator</a>
+    <a class="cta secondary" href="/platform-fee-calculator.html">Platform Fee Calculator</a>
+    <a class="cta secondary" href="/tax-estimator.html">Tax Estimator</a>
+    <a class="cta secondary" href="/income-goal-planner.html">Income Goal Planner</a>
+    <a class="cta secondary" href="/budget-planner.html">Budget Planner</a>
+    <a class="cta secondary" href="/w2-vs-1099-calculator.html">W-2 vs 1099 Calculator</a>
+    <a class="cta secondary" href="/quarterly-tax-calculator.html">Quarterly Tax Calculator</a>
+  </p>
+  <p class="note"><em>Estimates for planning and education. Your taxes depend on your full situation — confirm with a qualified tax professional before filing or paying.</em></p>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>USA Freelance Calculator</strong> — free connected calculators for US freelancers. No ads, no signup, live calculation.</p>
+    <p>
+      <a href="/">Home</a> · <a href="/hourly-rate-calculator.html">Hourly Rate</a> · <a href="/platform-fee-calculator.html">Platform Fees</a> · <a href="/tax-estimator.html">Tax Estimator</a> · <a href="/income-goal-planner.html">Income Goal</a> · <a href="/budget-planner.html">Budget Planner</a> · <a href="/w2-vs-1099-calculator.html">W-2 vs 1099</a> · <a href="/quarterly-tax-calculator.html">Quarterly Tax</a> · <a href="https://blog.usafreelancecalculator.com/">Blog</a>
+    </p>
+    <p>© 2026 USA Freelance Calculator · Figures verified December 2026 · Modeled estimates for planning and education, not tax advice.</p>
+  </div>
+</footer>
+</body>
+</html>
