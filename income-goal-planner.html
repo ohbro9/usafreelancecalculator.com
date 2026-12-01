@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Freelance Income Goal Calculator | Find Your Required Rate</title>
-  <meta name="description" content="Work backward from your take-home goal to estimate the gross revenue, hourly rate and billable hours you may need. No signup. Free PDF/PNG export." />
+  <title>Freelance Income Goal Calculator | USAFC</title>
+  <meta name="description" content="Turn a monthly take-home goal into required gross revenue, billable hours &amp; hourly rate. Free freelance income goal calculator with 2026 tax modeling.">
   <meta name="keywords" content="income goal planner, freelance goal calculator, freelance income target, required hourly rate, freelance planning" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="USAFreelanceCalculator.com" />
@@ -18,9 +18,9 @@
   <link rel="canonical" href="https://usafreelancecalculator.com/income-goal-planner.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="USA Freelance Calculator" />
-  <meta property="og:title" content="Freelance Income Goal Calculator | Find Your Required Rate" />
-  <meta property="og:description" content="Turn a freelance take-home target into required gross revenue, billable hours, and an hourly rate using editable planning assumptions." />
-  <meta property="og:url" content="https://usafreelancecalculator.com/income-goal-planner.html" />
+  <meta property="og:title" content="Freelance Income Goal Calculator | USAFC">
+  <meta property="og:description" content="Turn a monthly take-home goal into required gross revenue, billable hours &amp; hourly rate. Free freelance income goal calculator with 2026 tax modeling.">
+  <meta property="og:url" content="https://usafreelancecalculator.com/income-goal-planner.html">
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Freelance Income Goal Calculator | Find Your Required Rate" />
   <meta name="twitter:description" content="Estimate the gross revenue, billable hours, and rate needed to reach a freelance take-home income goal." />
@@ -2121,6 +2121,40 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
   <script src="assets/js/toolkit-core.js"></script>
   <script defer src="/assets/js/site-analytics.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Freelance Income Goal Calculator",
+      "url": "https://usafreelancecalculator.com/income-goal-planner.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Reverse-plan a freelance income goal: enter a monthly take-home target and get required gross revenue, billable hours, hourly rate, and pipeline targets with 2026 tax modeling.",
+      "featureList": "Take-home to gross reverse planning, 2026 federal + self-employment tax modeling, utilization sensitivity, market-rate benchmarking, pipeline targets, PDF/PNG export",
+      "dateModified": "2026-12-01",
+      "publisher": { "@type": "Organization", "name": "USA Freelance Calculator", "url": "https://usafreelancecalculator.com/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How much do I need to gross to take home $10,000 a month?", "acceptedAnswer": { "@type": "Answer", "text": "Under this page's default assumptions (single filer, federal taxes only, $300/month expenses, 15% buffer), about $17,191/month — $206,287/year. The gap is taxes (roughly $5,130/month at that income), business expenses, platform fees, and the buffer. Your number moves with filing status, state tax, expenses, and whether you claim deductions like QBI." } },
+        { "@type": "Question", "name": "What hourly rate do I need to reach my income goal?", "acceptedAnswer": { "@type": "Answer", "text": "Divide required gross revenue by your annual billable hours. For the $10,000/month example: $206,287 ÷ 960 billable hours (40 hrs/week × 48 weeks × 50% utilization) = $214.88/hour. Raise utilization to 70% and the same goal needs about $153/hour, because the revenue spreads over 1,344 hours." } },
+        { "@type": "Question", "name": "Why is my required rate higher than market rates?", "acceptedAnswer": { "@type": "Answer", "text": "Because the goal, your billable capacity, and your costs may not fit together yet. The calculator prices the goal honestly — including taxes, fees, and a buffer — instead of dividing take-home by hours. If the rate looks unreachable, adjust the levers: more billable hours, higher-value niche, project pricing, lower expenses, or a phased goal." } },
+        { "@type": "Question", "name": "What is utilization, and what should I enter?", "acceptedAnswer": { "@type": "Answer", "text": "Utilization is the share of your working hours clients actually pay for. The default 50% assumes half your week goes to proposals, admin, and marketing. Measure yours with a two-to-four-week time audit; entering 100% understates the required rate badly." } },
+        { "@type": "Question", "name": "What is the buffer for?", "acceptedAnswer": { "@type": "Answer", "text": "The buffer (15% by default) adds a safety margin above your bare take-home goal so slow months, late payments, and surprises do not break the plan. It is planning cushion, not a tax or fee — set it to 0% to see the bare minimum, or higher if your income is volatile." } },
+        { "@type": "Question", "name": "Does the calculator include taxes?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Smart 2026 mode models federal income tax and self-employment tax using IRS Rev. Proc. 2025-32 brackets, the standard deduction, and the $184,500 Social Security wage base. It does not include the QBI deduction or tax credits, so results are conservative; the Tax Estimator models those in detail." } },
+        { "@type": "Question", "name": "Are platform fees included?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, at the platform rate and payout method you select, including fixed withdrawal fees spread across your payouts. If you work direct with clients, set the platform fee to 0% and keep only any payment-processing costs." } },
+        { "@type": "Question", "name": "How do pipeline targets work?", "acceptedAnswer": { "@type": "Answer", "text": "They translate revenue into activity: projects needed per month at your average project size, and — using your close rate — the proposals and outreach required to win them. A revenue goal without a pipeline number is a wish; the pipeline view makes it a weekly work plan." } },
+        { "@type": "Question", "name": "What if I sell projects instead of hours?", "acceptedAnswer": { "@type": "Answer", "text": "Use the required rate as your internal floor, then price projects at estimated hours × rate (plus a scope-risk margin). The calculator's project and retainer views convert the hourly floor into project and monthly-retainer prices." } },
+        { "@type": "Question", "name": "How often should I revisit my income goal?", "acceptedAnswer": { "@type": "Answer", "text": "Quarterly, alongside your estimated-tax review — or whenever your rate, utilization, expenses, or tax situation changes. Compare actual gross and billable hours against the plan and adjust the goal or the levers, rather than discovering the gap in December." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -2131,6 +2165,7 @@
 	      <header class="hero">
 	        <div class="hero-chip">USA • 2026 Smart Planning</div>
 	        <h1 class="hero-title">Freelance Income Goal Calculator</h1>
+<p>This free <strong>freelance income goal calculator</strong> works backward from the monthly take-home pay you want to the gross revenue, billable hours, and hourly rate you need to reach it. It layers in business expenses, platform fees, a savings buffer, and <strong>2026 federal + self-employment tax modeling</strong>, then shows whether your required rate fits the market range for your skill. Change any input and the target updates live.</p>
 	        <p class="hero-subtitle">
 	          Start with the take-home income you want, then estimate the gross revenue, billable hours, and freelance rate your plan may require.
 	        </p>
@@ -3106,7 +3141,7 @@
 
         <article class="income-seo-card">
           <h2>Income Goal Worked Example</h2>
-          <p>The calculator's current default planning scenario starts with a <strong>$10,000 monthly take-home goal</strong>, a 40-hour workweek, 48 working weeks per year, and 50% billable utilization. With the displayed default expense, buffer, tax, and fee assumptions, the tool shows about <strong>20.0 billable hours per week</strong>, roughly <strong>$11,923 monthly gross revenue</strong>, and a required billing rate of about <strong>$149.03/hr</strong>. Change any assumption and the live result recalculates.</p>
+          <p>The calculator's current default planning scenario starts with a <strong>$10,000 monthly take-home goal</strong>, a 40-hour workweek, 48 working weeks per year, and 50% billable utilization. With the displayed default expense, buffer, tax, and fee assumptions, the tool shows about <strong>20.0 billable hours per week</strong>, roughly <strong>$17,191 monthly gross revenue ($206,287/year)</strong>, and a required billing rate of about <strong>$214.88/hr</strong>. Change any assumption and the live result recalculates.</p>
         </article>
 
         <article class="income-seo-card">
@@ -3166,7 +3201,91 @@
     </div>
   </section>
 
-  <footer class="public-legal-footer public-legal-footer--planner">
+  
+<!-- SEO upgrade sections (additive) -->
+<section class="methodology">
+  <h2>Methodology &amp; sources</h2>
+  <h3>How the reverse calculation works</h3>
+  <ol>
+    <li><strong>Annual take-home target</strong> = monthly goal × 12. The <strong>buffer</strong> (15% by default) is added on top as a safety margin for slow months and surprises.</li>
+    <li><strong>Pre-tax need</strong> = take-home target + buffer + annual business expenses. This is the profit that must remain after taxes and platform fees.</li>
+    <li><strong>Required gross revenue</strong> is solved iteratively: gross − platform/payout fees − modeled 2026 taxes = pre-tax need. Because tax depends on profit, the calculator re-runs the tax model at each candidate gross until the equation balances.</li>
+    <li><strong>Billable hours</strong> = hours per week × working weeks × utilization %. <strong>Required hourly rate</strong> = required gross revenue ÷ annual billable hours.</li>
+    <li><strong>Pipeline targets</strong> convert the revenue goal into projects, outreach, and proposals using your close rate, so the goal becomes an activity plan.</li>
+  </ol>
+  <h3>Tax assumptions (Smart 2026 mode)</h3>
+  <ul>
+    <li>2026 federal brackets and standard deduction per IRS Rev. Proc. 2025-32; self-employment tax 15.3% on 92.35% of net profit, Social Security part capped at the $184,500 wage base (SSA). Half of SE tax deducted for AGI.</li>
+    <li><strong>Not included in Smart mode:</strong> the QBI deduction, child/dependent credits, itemized deductions, and retirement/health deductions. If you claim QBI, the required gross shown here is conservative — run the same gross through the Tax Estimator (QBI on) for the fuller picture.</li>
+    <li>State/local tax uses the flat planning percentage you select; it is not a state calculation.</li>
+    <li>Platform fees use the rate and payout method you select; fixed withdrawal fees are spread across the payouts your settings imply.</li>
+  </ul>
+  <p><strong>Sources:</strong> <a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill">IRS Rev. Proc. 2025-32 (2026 brackets &amp; standard deductions)</a> · <a href="https://www.irs.gov/taxtopics/tc554">IRS Topic No. 554 (self-employment tax)</a> · <a href="https://www.ssa.gov/news/en/cola/factsheets/2026.html">SSA 2026 wage base</a>.</p>
+  <p><strong>Figures verified:</strong> December 1, 2026. Planning estimates only, not tax or financial advice.</p>
+</section>
+<section class="example">
+  <h2>Worked example: a $10,000/month take-home goal</h2>
+  <p>Goal: keep <strong>$10,000/month ($120,000/year)</strong> after taxes, fees, and business costs. Assumptions: 40 hours/week, 48 working weeks, 50% utilization, $300/month business expenses, 15% buffer, single filer, federal taxes only (Smart 2026 mode).</p>
+  <ol>
+    <li><strong>Billable capacity:</strong> 40 × 48 × 50% = <strong>960 billable hours/year</strong> (80/month, 20/week).</li>
+    <li><strong>Annual need before taxes and fees:</strong> $120,000 take-home + $18,000 buffer (15% of goal) + $3,600 expenses = <strong>$141,600</strong> — $11,800/month.</li>
+    <li><strong>Required gross revenue:</strong> solving gross − fees − 2026 federal/SE tax = $141,600 gives about <strong>$206,287/year ($17,191/month)</strong>. Modeled taxes at that level are roughly $5,130/month; platform and payout fees make up the rest.</li>
+    <li><strong>Required hourly rate:</strong> $206,287 ÷ 960 = <strong>$214.88/hour</strong>.</li>
+  </ol>
+  <p>That rate is far above the $50–$100 range many freelancers charge, which is the point of the tool: it shows the goal and the capacity do not fit yet. The levers are raising utilization (at 70% billable time the same goal needs about $153/hour), raising prices or niche, cutting expenses, or lowering the goal. Try the sensitivity sliders above to see which lever moves your number most.</p>
+  <p><strong>Smaller-goal check:</strong> a $6,000/month take-home goal ($72,000/year) with $1,000/month expenses needs roughly $108,554 of gross revenue under the same tax assumptions — about $113/hour at 960 billable hours, or about $81/hour at 1,344 hours (70% utilization).</p>
+</section>
+<section class="related-tools">
+  <h2>Related free tools &amp; guides</h2>
+  <ul>
+    <li><a href="hourly-rate-calculator.html">Freelance hourly rate calculator</a></li>
+    <li><a href="tax-estimator.html">Model QBI and credits in the Tax Estimator</a></li>
+    <li><a href="budget-planner.html">Budget your take-home goal</a></li>
+    <li><a href="w2-vs-1099-calculator.html">W-2 vs 1099 calculator</a> — compare a job offer with contract work</li>
+    <li><a href="https://blog.usafreelancecalculator.com/2026/09/how-to-set-freelance-revenue-goal.html">How to set a freelance revenue goal</a></li>
+    <li><a href="https://blog.usafreelancecalculator.com/2026/10/how-many-billable-hours-year-freelancers.html">Measure your real billable hours</a></li>
+  </ul>
+</section>
+<section class="faq">
+  <h2>Income Goal FAQ</h2>
+
+  <h3>How much do I need to gross to take home $10,000 a month?</h3>
+  <p>Under this page's default assumptions (single filer, federal taxes only, $300/month expenses, 15% buffer), about $17,191/month — $206,287/year. The gap is taxes (roughly $5,130/month at that income), business expenses, platform fees, and the buffer. Your number moves with filing status, state tax, expenses, and whether you claim deductions like QBI.</p>
+
+  <h3>What hourly rate do I need to reach my income goal?</h3>
+  <p>Divide required gross revenue by your annual billable hours. For the $10,000/month example: $206,287 ÷ 960 billable hours (40 hrs/week × 48 weeks × 50% utilization) = $214.88/hour. Raise utilization to 70% and the same goal needs about $153/hour, because the revenue spreads over 1,344 hours.</p>
+
+  <h3>Why is my required rate higher than market rates?</h3>
+  <p>Because the goal, your billable capacity, and your costs may not fit together yet. The calculator prices the goal honestly — including taxes, fees, and a buffer — instead of dividing take-home by hours. If the rate looks unreachable, adjust the levers: more billable hours, higher-value niche, project pricing, lower expenses, or a phased goal.</p>
+
+  <h3>What is utilization, and what should I enter?</h3>
+  <p>Utilization is the share of your working hours clients actually pay for. The default 50% assumes half your week goes to proposals, admin, and marketing. Measure yours with a two-to-four-week time audit; entering 100% understates the required rate badly.</p>
+
+  <h3>What is the buffer for?</h3>
+  <p>The buffer (15% by default) adds a safety margin above your bare take-home goal so slow months, late payments, and surprises do not break the plan. It is planning cushion, not a tax or fee — set it to 0% to see the bare minimum, or higher if your income is volatile.</p>
+
+  <h3>Does the calculator include taxes?</h3>
+  <p>Yes. Smart 2026 mode models federal income tax and self-employment tax using IRS Rev. Proc. 2025-32 brackets, the standard deduction, and the $184,500 Social Security wage base. It does not include the QBI deduction or tax credits, so results are conservative; the Tax Estimator models those in detail.</p>
+
+  <h3>Are platform fees included?</h3>
+  <p>Yes, at the platform rate and payout method you select, including fixed withdrawal fees spread across your payouts. If you work direct with clients, set the platform fee to 0% and keep only any payment-processing costs.</p>
+
+  <h3>How do pipeline targets work?</h3>
+  <p>They translate revenue into activity: projects needed per month at your average project size, and — using your close rate — the proposals and outreach required to win them. A revenue goal without a pipeline number is a wish; the pipeline view makes it a weekly work plan.</p>
+
+  <h3>What if I sell projects instead of hours?</h3>
+  <p>Use the required rate as your internal floor, then price projects at estimated hours × rate (plus a scope-risk margin). The calculator's project and retainer views convert the hourly floor into project and monthly-retainer prices.</p>
+
+  <h3>How often should I revisit my income goal?</h3>
+  <p>Quarterly, alongside your estimated-tax review — or whenever your rate, utilization, expenses, or tax situation changes. Compare actual gross and billable hours against the plan and adjust the goal or the levers, rather than discovering the gap in December.</p>
+</section>
+<aside class="author-box">
+  <h2>About this calculator</h2>
+  <p>Built by <strong>Gurdeep Maney</strong>, independent builder of USA Freelance Calculator — a free toolkit for US freelancers and independent contractors. Tax figures are checked against IRS and Social Security Administration publications; platform fees against each platform's own help pages.</p>
+  <p><strong>Figures verified:</strong> December 1, 2026 · <strong>Tax year:</strong> 2026 (returns filed in 2027) · <a href="about.html">About the toolkit</a></p>
+  <p><em>Planning estimates only — not tax, legal, or financial advice. Verify filing and payment decisions against current IRS guidance or a qualified tax professional.</em></p>
+</aside>
+<footer class="public-legal-footer public-legal-footer--planner">
     <div class="public-legal-footer__inner">
       <div>
         <div class="public-legal-footer__eyebrow">Toolkit Trust</div>
@@ -3181,6 +3300,7 @@
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
         <a href="contact.html">Contact</a>
+                    <a href="https://blog.usafreelancecalculator.com/">Blog</a>
         <a href="app/">Android App</a>
       </div>
     </div>
