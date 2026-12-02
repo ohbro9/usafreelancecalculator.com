@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New York 1099 Tax Calculator 2026</title>
+<meta name="description" content="Estimate federal + New York State + NYC tax for freelancers: SE tax, 2026 NY rates, benefit recapture, effective rate and quarterly payments. Free.">
+<link rel="canonical" href="https://usafreelancecalculator.com/new-york-1099-tax-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="New York 1099 Tax Calculator 2026 — Federal + NY State + NYC">
+<meta property="og:description" content="New York freelancers can owe three layers of income tax: federal, New York State, and — for city residents — New York City. This calculator estimates all three with 2026 rates (including the new middle-class rate cuts and the benefit recapture), shows your effective rate and set-aside percentage, and splits your quarterly IRS and IT-2105 payments. Free, no sign-up.">
+<meta property="og:url" content="https://usafreelancecalculator.com/new-york-1099-tax-calculator.html">
+<meta property="og:site_name" content="USA Freelance Calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="New York 1099 Tax Calculator 2026">
+<meta name="twitter:description" content="Federal + New York State + NYC tax for freelancers — SE tax, 2026 NY brackets, benefit recapture, set-aside percentage and quarterly payments. Free.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "New York 1099 Tax Calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (web browser)",
+  "url": "https://usafreelancecalculator.com/new-york-1099-tax-calculator.html",
+  "description": "Estimate combined federal, New York State and New York City tax for freelancers and 1099 contractors: federal self-employment tax (15.3% on 92.35% of net profit, 2026 Social Security wage base $184,500), federal income tax with 2026 brackets, New York State tax with the enacted 2026 rate schedule (3.9%–10.9%) including the supplemental tax-benefit recapture above $107,650 of NY AGI, and NYC resident tax (3.078%–3.876%) with the NYC school tax credit. Shows the effective combined rate, a suggested set-aside percentage, and quarterly federal (1040-ES) and New York (IT-2105) payments.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Federal + New York State tax estimate for 1099 and freelance income",
+    "Optional New York City resident tax with school tax credit",
+    "Single, married filing jointly and head of household filing statuses",
+    "Optional W-2 income, with the Social Security wage base adjusted correctly",
+    "New York tax-benefit recapture modeled above $107,650 of NY AGI",
+    "Effective rate and suggested set-aside percentage",
+    "Federal and New York quarterly payments with 2026 due dates",
+    "Runs entirely in the browser; no sign-up"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much tax does a New York freelancer pay on $75,000 of profit?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A single filer with $75,000.00 of freelance profit and no other income owes about $22,337.75 for 2026 if they live in New York City: $17,101.47 federal ($10,597.16 of self-employment tax plus $6,504.31 of federal income tax), $2,969.56 of New York State tax after the $197.32 NYC school tax credit, and $2,266.72 of New York City tax. That is an effective rate of 29.78%, roughly $297.84 of every $1,000.00 of profit. Outside NYC the same income owes $20,268.35 (27.02%): the $17,101.47 federal bill plus $3,166.88 of New York State tax, with no city tax and no school credit. Payments: $4,275.37 per quarter to the IRS and $1,309.07 per quarter to New York (state + city) for the NYC resident." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the NYC tax apply if I work in New York City but live outside it?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The New York City resident income tax (3.078%–3.876%) applies only to people who live in the five boroughs — Manhattan, Brooklyn, Queens, the Bronx and Staten Island. Commuting into the city for work does not make you liable for it; New York City has no nonresident earnings tax. If you move into or out of the city during the year, you are a part-year city resident and compute the city tax on Form IT-360.1 for the resident period. Everyone in New York State still owes the state tax, and nonresidents with New York-source freelance income generally owe New York State tax on that income too (Form IT-203). One exception to know about: self-employed people with more than $150,000 of net earnings allocated to the Metropolitan Commuter Transportation District owe the MCTMT (0.60% in NYC, 0.34% in the suburban counties) even as commuters — this calculator does not model the MCTMT." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the New York standard deduction, and does NYC have its own?",
+      "acceptedAnswer": { "@type": "Answer", "text": "For New York State the standard deduction is $8,000.00 for single filers, $16,050.00 for married filing jointly and $11,200.00 for head of household. New York City does not have a separate standard deduction: city taxable income is the same number as your New York State taxable income (Form IT-201, line 47 simply carries over line 38), so the state standard deduction shelters income from both taxes. New York also allows a $1,000.00 exemption per dependent, which this calculator does not model. New York taxable income starts from your federal AGI — which already reflects the deduction for half of your self-employment tax — so that federal deduction quietly helps on the New York return too, while the federal QBI deduction, which comes after AGI, gives no New York benefit." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do New York estimated tax payments work (Form IT-2105)?",
+      "acceptedAnswer": { "@type": "Answer", "text": "New York uses the same four due dates as the IRS: April 15, June 15 and September 15, 2026 and January 15, 2027, paid with Form IT-2105 or electronically through a NY.gov Online Services account. State, city and Yonkers amounts are entered separately on the same voucher. You generally must pay New York estimates if you expect to owe at least $300 of state, city or Yonkers tax after withholding and credits. To avoid the underpayment penalty, pay at least 90% of this year's New York tax or 100% of last year's (110% if last year's New York AGI was over $150,000). The calculator shows four equal installments of the estimated state and city tax; W-2 withholding, if you have any, counts toward the requirement and reduces what you must send in." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much should a New York freelancer set aside for taxes?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on whether you live in New York City. For a single filer with no other income, the combined effective rate outside NYC runs about 21.08% at $30,000.00 of profit, 25.67% at $60,000.00, 27.02% at $75,000.00, 30.19% at $100,000.00, 33.95% at $150,000.00 and 36.30% at $250,000.00. Add the city layer and the same incomes need about 22.96%, 28.28%, 29.78%, 33.11%, 37.03% and 39.54% — roughly 2–3 points more, about $297.84 per $1,000.00 at the $75,000.00 level in NYC versus $270.25 upstate. A practical approach: move your effective percentage of every payment into a separate savings account the day it lands, then pay the IRS and New York quarterly." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is New York's tax-benefit recapture?",
+      "acceptedAnswer": { "@type": "Answer", "text": "New York's graduated brackets give every taxpayer the benefit of the low starting rates (3.9%, 4.4%, 5.15% and so on). Once your New York AGI passes $107,650, a supplemental tax gradually recaptures that benefit, phasing in over the next $50,000 of AGI: by $157,650 of NY AGI, a single filer's state tax equals a flat 5.90% of taxable income (5.40% for joint filers), and further recapture steps apply at each higher bracket threshold. The effect is modest at typical freelance incomes — at $120,000.00 of profit it adds $43.98 to the state bill — but at $250,000.00 it adds $1,378.23. This calculator models the recapture exactly using the Tax Department's 2026 tax computation worksheets, and the breakdown shows it as its own line when it applies." }
+    },
+    {
+      "@type": "Question",
+      "name": "What about Yonkers tax and the MCTMT?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Two extra New York layers are noted here but not modeled. Yonkers residents pay a city income tax surcharge of 16.75% of their net New York State tax, and nonresidents who work in Yonkers pay a 0.5% earnings tax (Form Y-203). The Metropolitan Commuter Transportation Mobility Tax (MCTMT) applies to self-employed individuals whose net earnings allocated to the 12-county Metropolitan Commuter Transportation District exceed $150,000: 0.60% on Zone 1 (the five boroughs) earnings and 0.34% on Zone 2 (Dutchess, Nassau, Orange, Putnam, Rockland, Suffolk and Westchester). At $250,000.00 of NYC freelance profit the MCTMT would add roughly $1,385.25 on top of the estimate on this page. The NYC unincorporated business tax (4%, with a credit against city income tax) is administered by the city and is also outside this calculator." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{--ink:#16213a;--muted:#5b6b8c;--accent:#4f46e5;--accent2:#2563eb;--bg:#f6f8fc;--card:#ffffff;--line:#e2e8f5;--good:#0e9f6e;--navy:#101d38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header.site{background:var(--navy);color:#fff;padding:14px 0}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+  nav.tools{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
+  nav.tools a{color:#c7d2fe;text-decoration:none}
+  .hero{background:linear-gradient(135deg,#312e81,#2563eb);color:#fff;padding:30px 16px 24px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 16px}
+  .hero .wrap{padding:0}
+  h1{margin:6px 0 8px;font-size:30px;line-height:1.2}
+  .hero p{margin:0;max-width:640px;opacity:.92}
+  main{padding:22px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px;box-shadow:0 1px 3px rgba(22,33,58,.05)}
+  h2{font-size:21px;margin:4px 0 10px} h3{font-size:16px;margin:16px 0 6px}
+  .modes{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .modes button{border:1px solid var(--line);background:#eef2ff;color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+  .modes button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:25px}}
+  label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:5px}
+  input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:16px}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:4px}
+  .results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+  @media(max-width:640px){.results{grid-template-columns:1fr}}
+  .res{background:#eef2ff;border-radius:11px;padding:14px}
+  .res .k{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .res .v{font-size:24px;font-weight:700;margin-top:3px}
+  .res.main{background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff}.res.main .k{color:#dbe4ff}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right}
+  th:first-child,td:first-child{text-align:left} th{background:#eef2ff}
+  td.num,th.num{text-align:right}
+  tr.total td{font-weight:700;background:#f3f6ff}
+  .note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;font-size:14px}
+  .faq details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:9px;background:#fff}
+  .faq summary{font-weight:600;cursor:pointer}.faq p{margin:8px 0 2px}
+  .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:640px){.tools{grid-template-columns:1fr}}
+  .tools a{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);background:#fff}
+  .tools a:hover{border-color:var(--accent)} .tools b{color:var(--accent2)}
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
+  footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
+  .verified{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">USA Freelance Calculator</a>
+    <nav class="tools">
+      <a href="/hourly-rate-calculator.html">Hourly Rate</a>
+      <a href="/platform-fee-calculator.html">Platform Fees</a>
+      <a href="/tax-estimator.html">Tax Estimator</a>
+      <a href="/income-goal-planner.html">Income Goal</a>
+      <a href="/budget-planner.html">Budget Planner</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>New York 1099 Tax Calculator 2026</h1>
+    <p>A New York freelancer can owe three layers of income tax: federal, New York State, and — if you live in the five boroughs — New York City. This calculator estimates all three with 2026 rates, including New York's new middle-class rate cuts, the tax-benefit recapture that phases in above $107,650 of income, and the NYC school tax credit. It shows your effective rate, set-aside percentage, and quarterly payments to both the IRS and New York. Free, no sign-up.</p>
+  </div>
+</section>
+<main>
+<div class="wrap">
+
+<section class="card" aria-labelledby="calc-h">
+  <h2 id="calc-h">Estimate your New York freelance tax</h2>
+  <div class="modes" role="group" aria-label="Filing status">
+    <button type="button" id="status-single" aria-pressed="true">Single</button>
+    <button type="button" id="status-mfj" aria-pressed="false">Married filing jointly</button>
+    <button type="button" id="status-hoh" aria-pressed="false">Head of household</button>
+  </div>
+  <div class="modes" role="group" aria-label="New York City resident">
+    <button type="button" id="nyc-yes" aria-pressed="true">NYC resident</button>
+    <button type="button" id="nyc-no" aria-pressed="false">Outside NYC</button>
+  </div>
+
+  <div class="grid">
+    <div>
+      <label for="profit">Annual freelance profit ($)</label>
+      <input type="number" id="profit" value="75000" min="0" step="any" inputmode="decimal">
+      <div class="hint">1099 / self-employment income minus ordinary and necessary business expenses (your Schedule C net profit).</div>
+    </div>
+    <div>
+      <label for="w2">Other W-2 wages ($, optional)</label>
+      <input type="number" id="w2" value="0" min="0" step="any" inputmode="decimal">
+      <div class="hint">Wages from a job (yours, or your spouse's on a joint return). W-2 wages use up part of the Social Security wage base and stack into the federal and New York brackets.</div>
+    </div>
+  </div>
+
+  <div class="results" aria-live="polite">
+    <div class="res main"><div class="k">Total tax (federal + NY + NYC)</div><div class="v" id="res-total">$22,337.75</div></div>
+    <div class="res"><div class="k">Federal quarterly payment</div><div class="v" id="res-fedq">$4,275.37</div></div>
+    <div class="res"><div class="k">New York quarterly payment</div><div class="v" id="res-nyq">$1,309.07</div></div>
+  </div>
+  <p class="hint" id="res-summary"></p>
+
+  <h3>Breakdown</h3>
+  <table>
+    <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
+    <tbody id="breakdown-body"></tbody>
+  </table>
+
+  <h3>Payment schedule</h3>
+  <table>
+    <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">NY State (IT-2105)</th><th class="num">NYC (IT-2105)</th></tr></thead>
+    <tbody id="schedule-body"></tbody>
+  </table>
+  <p class="hint">Federal and New York estimates share the same four due dates. New York state and city amounts are entered separately on Form IT-2105 (or paid electronically). Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in.</p>
+</section>
+
+<section class="card">
+  <h2>New York tax at a glance (single filer, no W-2 income)</h2>
+  <p>Same calculator, six profit levels, with and without the New York City layer. The state column shows New York State tax before the NYC school tax credit; the NYC totals include that credit (it is claimed in the state column on the return), so the city rows are the state tax minus the credit, plus the city tax:</p>
+  <table>
+    <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">NY State tax (before school credit)</th><th class="num">Total outside NYC</th><th class="num">NYC tax</th><th class="num">Total in NYC</th><th class="num">NYC effective rate</th></tr></thead>
+    <tbody>
+      <tr><td>$30,000</td><td class="num">$5,416.92</td><td class="num">$908.55</td><td class="num">$6,325.47</td><td class="num">$665.83</td><td class="num">$6,889.33</td><td class="num">22.96%</td></tr>
+      <tr><td>$60,000</td><td class="num">$12,989.07</td><td class="num">$2,414.10</td><td class="num">$15,403.17</td><td class="num">$1,727.67</td><td class="num">$16,965.30</td><td class="num">28.28%</td></tr>
+      <tr><td>$75,000</td><td class="num">$17,101.47</td><td class="num">$3,166.88</td><td class="num">$20,268.35</td><td class="num">$2,266.72</td><td class="num">$22,337.75</td><td class="num">29.78%</td></tr>
+      <tr><td>$100,000</td><td class="num">$25,745.30</td><td class="num">$4,442.93</td><td class="num">$30,188.23</td><td class="num">$3,167.26</td><td class="num">$33,105.19</td><td class="num">33.11%</td></tr>
+      <tr><td>$150,000</td><td class="num">$43,385.01</td><td class="num">$7,545.41</td><td class="num">$50,930.42</td><td class="num">$4,968.34</td><td class="num">$55,542.52</td><td class="num">37.03%</td></tr>
+      <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$14,327.79</td><td class="num">$90,751.30</td><td class="num">$8,681.96</td><td class="num">$98,858.57</td><td class="num">39.54%</td></tr>
+    </tbody>
+  </table>
+  <p>Three patterns matter. First, the federal layer dominates at every level — at $75,000 it is $17,101.47 of the $22,337.75 NYC total — because the 15.3% self-employment tax applies from the first dollar. Second, New York City adds a nearly flat 3.876% on most of the income, worth about 2–3 effective-rate points ($2,266.72 at $75,000, $8,681.96 at $250,000). Third, the state column already includes the benefit recapture from $150,000 up: New York quietly claws back the low starting brackets once NY AGI passes $107,650, which is why the state effective rate keeps climbing even though the top bracket most freelancers reach is only 5.9% or 6.85%.</p>
+</section>
+
+<section class="card">
+  <h2>Worked examples</h2>
+  <h3>Example 1 — $75,000 of profit, single filer in NYC</h3>
+  <p><b>Federal:</b> SE tax $75,000.00 × 92.35% × 15.3% = <b>$10,597.16</b>; federal AGI $69,701.42 after the $5,298.58 half-SE deduction; federal income tax on $53,601.42 of taxable income = <b>$6,504.31</b>; federal total <b>$17,101.47</b>. <b>New York State:</b> New York starts from the same federal AGI ($69,701.42 — the half-SE deduction is already inside it), minus the $8,000.00 state standard deduction = $61,701.42 of NY taxable income. Through the 2026 brackets (3.9% / 4.4% / 5.15% / 5.4%) that is <b>$3,166.88</b>; NY AGI is below $107,650, so no benefit recapture yet. <b>NYC:</b> city taxable income is the same $61,701.42, taxed at 3.078% / 3.762% / 3.819% / 3.876% = <b>$2,266.72</b>. The NYC school tax credit ($63.00 fixed + $134.32 rate-reduction = $197.32) is claimed in the state column, bringing state tax to $2,969.56. <b>Total: $22,337.75, an effective rate of 29.78%</b> — about $297.84 of every $1,000. Payments: $4,275.37 per quarter to the IRS and $1,309.07 per quarter to New York. The next $1,000 of profit would add about $429.84 of combined tax (a 42.98% marginal rate: $141.30 SE tax + $204.46 federal + $48.07 state net of the school-credit change + $36.02 city), which is why set-asides should track the effective rate, not the bracket.</p>
+  <p><b>The same income outside NYC</b> (say, Albany or Buffalo): no city tax and no school credit, so the total is $17,101.47 + $3,166.88 = <b>$20,268.35 (27.02%)</b>. Living in the city costs an extra $2,069.40 at this income — the $2,266.72 city tax minus the $197.32 school credit only city residents receive.</p>
+  <h3>Example 2 — $120,000 of profit, single filer in NYC (recapture begins)</h3>
+  <p>Federal total <b>$32,660.36</b> (SE tax $16,955.46 + income tax $15,704.90). NY AGI is $111,522.27 — just over the $107,650 recapture threshold — so on $103,522.27 of NY taxable income the bracket tax of $5,539.56 gains a $43.98 recapture supplement (the benefit of the low brackets phases out over the next $50,000 of AGI; at $157,650 of NY AGI the state tax becomes a flat 5.90% of taxable income). State tax $5,583.55, minus the $292.67 school credit = $5,290.88; city tax <b>$3,887.69</b>. <b>Total: $41,838.93 (34.87%)</b>, paid as $8,165.09 federal + $2,294.64 New York per quarter. The recapture is small here, but it is exactly the kind of line item bracket-only calculators miss.</p>
+  <h3>Example 3 — $85,000 of profit, married filing jointly in NYC</h3>
+  <p>SE tax is unchanged by filing status: <b>$12,010.12</b>. The $32,200.00 federal and $16,050.00 New York joint standard deductions pull taxable income down to $46,794.94 federal and $62,944.94 New York. Federal income tax <b>$5,119.39</b> (federal total $17,129.51); state tax $3,066.53 minus the $256.27 school credit ($125.00 fixed for joint filers + $131.27 rate reduction) = $2,810.26; city tax on the wider joint brackets = <b>$2,230.47</b>. <b>Total: $22,170.24 (26.08%)</b> — nearly four points below the single filer at $75,000 despite $10,000 more profit, purely from the doubled deductions and wider brackets. At $250,000 single in NYC the combined bill reaches $98,858.57 (39.54%), including $1,378.23 of benefit recapture and the 0.9% Additional Medicare Tax — plus, outside this calculator, about $1,385.25 of MCTMT on the self-employment earnings above $150,000.</p>
+  <h3>What New York taxes that this calculator does not</h3>
+  <p>Three New York layers sit outside the estimate and are worth knowing by name. <b>Yonkers:</b> residents pay a surcharge of 16.75% of net New York State tax; nonresidents working in Yonkers pay a 0.5% earnings tax. <b>MCTMT:</b> self-employed individuals with more than $150,000 of net earnings allocated to the 12-county Metropolitan Commuter Transportation District pay 0.60% (five boroughs) or 0.34% (suburban counties) on those earnings. <b>NYC unincorporated business tax:</b> a 4% city tax on unincorporated businesses operating in NYC, largely offset by a credit against city income tax for smaller businesses; it is administered by the NYC Department of Finance, not the state. None of these changes the federal or state income-tax math above, but at higher incomes the MCTMT in particular is real money.</p>
+</section>
+
+<section class="card">
+  <h2>How to plan New York freelance taxes, step by step</h2>
+  <ul>
+    <li><b>Start from profit, not revenue.</b> All three layers tax net profit — 1099 income minus ordinary and necessary business expenses. Every $100.00 of genuine expense saves roughly $29.78 of tax at the $75,000 NYC level (about $42.98 at the margin). Track expenses all year; the <a href="/budget-planner.html">budget planner</a> helps keep irregular income organized.</li>
+    <li><b>Set aside your combined effective rate from every payment.</b> Run your expected annual profit through the calculator with the NYC toggle set correctly, then move that percentage of each client payment into a separate savings account the day it lands — about $297.84 per $1,000 at $75,000 in NYC, $270.25 outside it. Re-run quarterly; if profit is tracking higher, raise the percentage before the next due date.</li>
+    <li><b>Pay two agencies on the same four dates.</b> The IRS (Form 1040-ES) and New York (Form IT-2105, or electronically via NY.gov Online Services) share due dates: Apr 15, Jun 15, Sep 15, Jan 15. New York wants state and city amounts entered separately on the voucher. The <a href="/quarterly-tax-calculator.html">quarterly tax calculator</a> covers federal safe harbors and annualized installments in depth.</li>
+    <li><b>Use both safe harbors.</b> Federally: 90% of this year's tax or 100% of last year's (110% above $150,000 of prior AGI). New York mirrors this: 90% of 2026 tax or 100% of 2025 tax (110% if 2025 NY AGI exceeded $150,000). New York estimates are required once you expect to owe at least $300 of state or city tax after withholding and credits. W-2 withholding counts toward both — enter W-2 wages above and remember the payments shown are before withholding. For example, $40,000 of profit plus $50,000 of W-2 wages in NYC gives a $22,817.32 combined total (25.35% of the $90,000); the W-2 withholding already paid reduces what the quarterly payments must cover.</li>
+    <li><b>Know which city rules apply to you.</b> The NYC resident tax follows your home address, not your clients' — working for Manhattan clients from Westchester means no city tax (though the MCTMT can still apply above $150,000 of district earnings). Moving into or out of the city mid-year triggers Form IT-360.1. Yonkers residents add 16.75% of net state tax. The <a href="/w2-vs-1099-calculator.html">W-2 vs 1099 calculator</a> helps price 1099 work against a salary offer.</li>
+    <li><b>Price the tax into your rate.</b> A rate that ignores a 29.78–39.54% combined tax load is a pay cut in disguise. Build your floor rate with taxes included using the <a href="/hourly-rate-calculator.html">hourly rate calculator</a>, and sanity-check it against the <a href="/freelance-rates-2026-report.html">Freelance Rates 2026 report</a>.</li>
+    <li><b>Compare before you move.</b> The same $75,000 costs $22,337.75 in NYC, $20,268.35 elsewhere in New York, $19,876.04 in California (2025 figures) and $17,101.47 in Texas. Run your numbers on the <a href="/california-1099-tax-calculator.html">California</a> and <a href="/texas-1099-tax-calculator.html">Texas</a> calculators before treating a move as a tax strategy — and remember part-year returns follow you in the year you move.</li>
+  </ul>
+  <div class="note"><b>Rule of thumb for New York:</b> in NYC set aside roughly 23% of profit at $30,000, 28% at $60,000, 30% at $75,000, 33% at $100,000, 37% at $150,000 and 40% at $250,000 (single filer); outside NYC roughly 21% / 26% / 27% / 30% / 34% / 36%. Then pay the IRS and New York in four equal quarters each. Your exact number depends on filing status and other income; the calculator above does that math live.</div>
+</section>
+
+<section class="card">
+  <h2>Methodology &amp; sources</h2>
+  <p><b>Federal SE tax:</b> 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net profit; the Social Security part is capped at the 2026 wage base of $184,500, reduced by any W-2 wages entered; an extra 0.9% Additional Medicare Tax applies above $200,000 (single/head of household) or $250,000 (joint) of combined wages and SE earnings. No SE tax below $400 of net earnings. Half of the SE tax (excluding the additional 0.9%) is deducted from federal income. <b>Federal income tax:</b> AGI = profit + W-2 wages − half-SE deduction; taxable income = AGI − standard deduction ($16,100 single / $32,200 joint / $24,150 head of household for 2026, per IRS Rev. Proc. 2025-32); tax from the 2026 brackets for the chosen filing status. The federal QBI deduction is not modeled (it depends on business type, wages and property), so federal tax here is an upper bound for QBI-eligible freelancers.</p>
+  <p><b>New York State tax (2026):</b> New York taxable income starts from <b>federal AGI</b> — so the half-SE deduction, already subtracted in arriving at federal AGI, also reduces New York tax, while the federal QBI deduction (taken after AGI) gives no New York benefit. This calculator takes NY AGI = federal AGI (no New York additions/subtractions modeled), then subtracts the New York standard deduction ($8,000 single / $16,050 joint / $11,200 head of household; itemized deductions and the $1,000-per-dependent exemption are not modeled). Tax uses the <b>2026 rate schedule enacted by Chapter 59 of the Laws of 2025</b> — the first stage of the two-year middle-class tax cut, which lowered the five lowest rates by 0.10 points for 2026 (a further 0.10-point cut is scheduled for 2027): 3.9%, 4.4%, 5.15%, 5.4%, 5.9%, 6.85%, 9.65%, 10.3% and 10.9%, with bracket thresholds unchanged (single: $8,500 / $11,700 / $13,900 / $80,650 / $215,400 / $1,077,550 / $5,000,000 / $25,000,000; joint and head-of-household thresholds are wider). New York's brackets are not inflation-indexed.</p>
+  <p><b>Tax-benefit recapture (modeled exactly):</b> when NY AGI exceeds $107,650, New York adds a supplemental tax that phases out the benefit of the lower brackets over the next $50,000 of AGI. This calculator implements the Tax Department's 2026 tax computation worksheets (IT-2105-I): in the first recapture band the tax phases from the bracket schedule to a flat 5.90% of taxable income (single/head of household) or 5.40% (joint) at $157,650 of NY AGI, and at each higher bracket threshold a published recapture base amount plus an incremental benefit amount phases in over $50,000 of AGI (above $25,000,000 of NY AGI the tax is a flat 10.9%). The breakdown shows the recapture as its own line whenever it applies. One simplification: for taxable income under $65,000 New York requires its tax table rather than the rate schedule; the table and schedule differ by only a few dollars, and this calculator uses the schedule throughout.</p>
+  <p><b>New York City tax:</b> city taxable income equals New York State taxable income (Form IT-201 line 47 carries over line 38 — there is no separate NYC standard deduction). Resident rates are 3.078%, 3.762%, 3.819% and 3.876%, with thresholds by filing status (single: $12,000 / $25,000 / $50,000; joint: $21,600 / $45,000 / $90,000; head of household: $14,400 / $30,000 / $60,000). The <b>NYC school tax credit</b> is modeled: a fixed amount ($125 joint / $63 other statuses, for income up to $250,000) plus a rate-reduction amount (0.171% of city taxable income up to a threshold, then a base amount plus 0.228% of the excess; unavailable above $500,000 of income). The credit is refundable and is claimed in the state column, so it reduces the state tax shown. The small New York State and NYC household credits (worth at most $75 and $30 respectively, and only at low incomes) are not modeled, which slightly overstates tax for very low incomes.</p>
+  <p><b>Not modeled:</b> Yonkers resident surcharge (16.75% of net New York State tax) and nonresident earnings tax (0.5%); the MCTMT on self-employment earnings above $150,000 allocated to the Metropolitan Commuter Transportation District (0.60% Zone 1 / 0.34% Zone 2); the NYC unincorporated business tax; New York additions/subtractions (e.g., state-bond interest, pension exclusions), itemized deductions, dependent exemptions and credits other than the school tax credit; part-year/nonresident allocation (Forms IT-203 and IT-360.1); and the 2025-only inflation refund credit. <b>Payments:</b> federal quarterly = federal total ÷ 4; New York quarterly = (state tax after school credit + city tax) ÷ 4, both due Apr 15, Jun 15 and Sep 15, 2026 and Jan 15, 2027. <b>Effective rate</b> = total tax ÷ (profit + W-2 wages); the suggested set-aside is that same percentage. W-2 withholding is not subtracted from the payments shown. Results are rounded to the nearest cent for display; underlying comparisons use unrounded values.</p>
+  <ul>
+    <li>IRS — <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">Self-Employment Tax (Social Security and Medicare Taxes)</a> (15.3% rate; 92.35% factor; additional Medicare tax).</li>
+    <li>IRS — Rev. Proc. 2025-32 / IR-2025-103, tax inflation adjustments for tax year 2026 (standard deductions and brackets).</li>
+    <li>Social Security Administration — 2026 Social Security wage base $184,500 (SSA Publication 05-10003, 2026 update).</li>
+    <li>IRS — <a href="https://www.irs.gov/faqs/estimated-tax" rel="noopener">Estimated tax</a> (due dates, safe harbors, Form 1040-ES).</li>
+    <li>New York State Department of Taxation and Finance — <a href="https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf" rel="noopener">Instructions for Form IT-2105 (2026)</a>: 2026 New York State and NYC tax rate schedules, tax computation (benefit recapture) worksheets 1–16, NYC school tax credit tables, estimated-tax due dates, $300 threshold and 90%/100% (110%) safe harbors, MCTMT rates and $150,000 threshold, Yonkers 16.75% surcharge.</li>
+    <li>New York State Department of Taxation and Finance — <a href="https://www.tax.ny.gov/forms/current-forms/it/it201i.htm" rel="noopener">2025 Form IT-201-I, Instructions for Form IT-201</a>: standard deductions ($8,000 / $16,050 / $11,200), NYC taxable income = state taxable income (line 47), NYC rate schedule, household credit tables, MCTMT zones.</li>
+    <li>New York State Department of Taxation and Finance — <a href="https://www.tax.ny.gov/pit/file/standard_deductions.htm" rel="noopener">2025 standard deductions</a> and <a href="https://www.tax.ny.gov/pit/file/tax-tables/2025.htm" rel="noopener">2025 tax tables</a> (rate schedule vs tax table thresholds; recapture applies above $107,650 of NY AGI).</li>
+    <li>New York State Department of Taxation and Finance — <a href="https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf" rel="noopener">NYS-50-T-NYS (1/26)</a>: confirms the 2026 rate schedules reflect the rate reductions enacted under Chapter 59 of the Laws of 2025 (Part A), effective January 1, 2026.</li>
+    <li>New York State Department of Taxation and Finance — <a href="https://www.tax.ny.gov/pit/estimated_tax/estimated_tax_payment_due_dates.htm" rel="noopener">Estimated tax payment due dates</a> and <a href="https://www.tax.ny.gov/pit/estimated_tax/who_must_make.htm" rel="noopener">Who must make estimated tax payments?</a> (2026 dates; 90% / 100% / 110% safe harbors).</li>
+  </ul>
+  <p class="verified">Figures verified December 2026 against IRS, SSA and New York State Department of Taxation and Finance publications. Federal and New York figures are tax year 2026 (the 2026 New York rates are enacted law, Chapter 59 of the Laws of 2025). <b>Estimate only — not tax advice.</b> This calculator does not model the federal QBI deduction, itemized deductions, dependent exemptions, household credits, retirement-plan contributions (SEP-IRA, Solo 401(k)), Yonkers tax, the MCTMT, the NYC unincorporated business tax, or part-year/nonresident allocation. Confirm your situation with a tax professional or the Tax Department worksheets before filing or paying.</p>
+</section>
+
+<section class="card faq">
+  <h2>New York 1099 tax FAQs</h2>
+  <details><summary>How much tax does a New York freelancer pay on $75,000 of profit?</summary><p>A single filer with $75,000.00 of freelance profit and no other income owes about $22,337.75 for 2026 if they live in New York City: $17,101.47 federal ($10,597.16 of self-employment tax plus $6,504.31 of federal income tax), $2,969.56 of New York State tax after the $197.32 NYC school tax credit, and $2,266.72 of New York City tax. That is an effective rate of 29.78%, roughly $297.84 of every $1,000.00 of profit. Outside NYC the same income owes $20,268.35 (27.02%): the $17,101.47 federal bill plus $3,166.88 of New York State tax, with no city tax and no school credit. Payments: $4,275.37 per quarter to the IRS and $1,309.07 per quarter to New York (state + city) for the NYC resident.</p></details>
+  <details><summary>Does the NYC tax apply if I work in New York City but live outside it?</summary><p>No. The New York City resident income tax (3.078%–3.876%) applies only to people who live in the five boroughs — Manhattan, Brooklyn, Queens, the Bronx and Staten Island. Commuting into the city for work does not make you liable for it; New York City has no nonresident earnings tax. If you move into or out of the city during the year, you are a part-year city resident and compute the city tax on Form IT-360.1 for the resident period. Everyone in New York State still owes the state tax, and nonresidents with New York-source freelance income generally owe New York State tax on that income too (Form IT-203). One exception to know about: self-employed people with more than $150,000 of net earnings allocated to the Metropolitan Commuter Transportation District owe the MCTMT (0.60% in NYC, 0.34% in the suburban counties) even as commuters — this calculator does not model the MCTMT.</p></details>
+  <details><summary>What is the New York standard deduction, and does NYC have its own?</summary><p>For New York State the standard deduction is $8,000.00 for single filers, $16,050.00 for married filing jointly and $11,200.00 for head of household. New York City does not have a separate standard deduction: city taxable income is the same number as your New York State taxable income (Form IT-201, line 47 simply carries over line 38), so the state standard deduction shelters income from both taxes. New York also allows a $1,000.00 exemption per dependent, which this calculator does not model. New York taxable income starts from your federal AGI — which already reflects the deduction for half of your self-employment tax — so that federal deduction quietly helps on the New York return too, while the federal QBI deduction, which comes after AGI, gives no New York benefit.</p></details>
+  <details><summary>How do New York estimated tax payments work (Form IT-2105)?</summary><p>New York uses the same four due dates as the IRS: April 15, June 15 and September 15, 2026 and January 15, 2027, paid with Form IT-2105 or electronically through a NY.gov Online Services account. State, city and Yonkers amounts are entered separately on the same voucher. You generally must pay New York estimates if you expect to owe at least $300 of state, city or Yonkers tax after withholding and credits. To avoid the underpayment penalty, pay at least 90% of this year's New York tax or 100% of last year's (110% if last year's New York AGI was over $150,000). The calculator shows four equal installments of the estimated state and city tax; W-2 withholding, if you have any, counts toward the requirement and reduces what you must send in.</p></details>
+  <details><summary>How much should a New York freelancer set aside for taxes?</summary><p>It depends on whether you live in New York City. For a single filer with no other income, the combined effective rate outside NYC runs about 21.08% at $30,000.00 of profit, 25.67% at $60,000.00, 27.02% at $75,000.00, 30.19% at $100,000.00, 33.95% at $150,000.00 and 36.30% at $250,000.00. Add the city layer and the same incomes need about 22.96%, 28.28%, 29.78%, 33.11%, 37.03% and 39.54% — roughly 2–3 points more, about $297.84 per $1,000.00 at the $75,000.00 level in NYC versus $270.25 upstate. A practical approach: move your effective percentage of every payment into a separate savings account the day it lands, then pay the IRS and New York quarterly.</p></details>
+  <details><summary>What is New York's tax-benefit recapture?</summary><p>New York's graduated brackets give every taxpayer the benefit of the low starting rates (3.9%, 4.4%, 5.15% and so on). Once your New York AGI passes $107,650, a supplemental tax gradually recaptures that benefit, phasing in over the next $50,000 of AGI: by $157,650 of NY AGI, a single filer's state tax equals a flat 5.90% of taxable income (5.40% for joint filers), and further recapture steps apply at each higher bracket threshold. The effect is modest at typical freelance incomes — at $120,000.00 of profit it adds $43.98 to the state bill — but at $250,000.00 it adds $1,378.23. This calculator models the recapture exactly using the Tax Department's 2026 tax computation worksheets, and the breakdown shows it as its own line when it applies.</p></details>
+  <details><summary>What about Yonkers tax and the MCTMT?</summary><p>Two extra New York layers are noted here but not modeled. Yonkers residents pay a city income tax surcharge of 16.75% of their net New York State tax, and nonresidents who work in Yonkers pay a 0.5% earnings tax (Form Y-203). The Metropolitan Commuter Transportation Mobility Tax (MCTMT) applies to self-employed individuals whose net earnings allocated to the 12-county Metropolitan Commuter Transportation District exceed $150,000: 0.60% on Zone 1 (the five boroughs) earnings and 0.34% on Zone 2 (Dutchess, Nassau, Orange, Putnam, Rockland, Suffolk and Westchester). At $250,000.00 of NYC freelance profit the MCTMT would add roughly $1,385.25 on top of the estimate on this page. The NYC unincorporated business tax (4%, with a credit against city income tax) is administered by the city and is also outside this calculator.</p></details>
+</section>
+
+<section class="card">
+  <h2>More free tools for US freelancers</h2>
+  <div class="tools">
+    <a href="/tax-estimator.html"><b>1099 Tax Estimator</b><br>The federal tax estimate for freelancers in any state.</a>
+    <a href="/quarterly-tax-calculator.html"><b>Quarterly Tax Calculator</b><br>Federal estimated payments, safe harbors and due dates in depth.</a>
+    <a href="/california-1099-tax-calculator.html"><b>California 1099 Tax Calculator</b><br>The same income with California's tax layer and 30/40/0/30 installments.</a>
+    <a href="/texas-1099-tax-calculator.html"><b>Texas 1099 Tax Calculator</b><br>The same income with Texas's $0 state income tax.</a>
+    <a href="/w2-vs-1099-calculator.html"><b>W-2 vs 1099 Calculator</b><br>Find the 1099 rate that truly matches a salary.</a>
+    <a href="/hourly-rate-calculator.html"><b>Hourly Rate Calculator</b><br>Build a floor rate with taxes and costs already included.</a>
+    <a href="/freelance-rates-2026-report.html"><b>Freelance Rates 2026 Report</b><br>Data on take-home pay, break-even rates and platform fees.</a>
+    <a href="/budget-planner.html"><b>Budget Planner</b><br>Budget around irregular freelance income and tax set-asides.</a>
+  </div>
+</section>
+
+<section class="card">
+  <div class="author">
+    <div class="avatar" aria-hidden="true">GM</div>
+    <div>
+      <h2 style="margin-top:0">Built by Gurdeep Maney</h2>
+      <p style="margin:0">I'm Gurdeep Maney, founder of USA Freelance Calculator — a free, connected toolkit that helps US freelancers price their work, plan taxes and hit income goals. Every calculator here is free, runs live in your browser, and needs no sign-up. <a href="/about.html">More about the toolkit</a>.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>USA Freelance Calculator — free tools for US freelancers. No ads, no sign-up. Federal and New York figures for tax year 2026 (New York rates as enacted by Chapter 59 of the Laws of 2025). Verified December 2026 against IRS, SSA and New York State Department of Taxation and Finance publications. Educational estimates only, not tax advice.</p>
+    <p><a href="/">Home</a> · <a href="/hourly-rate-calculator.html">Hourly Rate Calculator</a> · <a href="/platform-fee-calculator.html">Platform Fee Calculator</a> · <a href="/tax-estimator.html">Tax Estimator</a> · <a href="/income-goal-planner.html">Income Goal Planner</a> · <a href="/budget-planner.html">Budget Planner</a> · <a href="/about.html">About</a> · <a href="https://blog.usafreelancecalculator.com">Blog</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var status = "single";
+  var nycResident = true;
+  var $ = function(id){ return document.getElementById(id); };
+  var money = function(n){
+    if (!isFinite(n)) return "—";
+    return "$" + n.toLocaleString("en-US",{minimumFractionDigits:2, maximumFractionDigits:2});
+  };
+  var pct = function(n){
+    if (!isFinite(n)) return "—";
+    return n.toFixed(2) + "%";
+  };
+  var num = function(id){
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  };
+  var FED = {
+    std: {single:16100, mfj:32200, hoh:24150},
+    wageBase: 184500,
+    brackets: {
+      single: [[0.10,12400],[0.12,50400],[0.22,105700],[0.24,201775],[0.32,256225],[0.35,640600],[0.37,Infinity]],
+      mfj:    [[0.10,24800],[0.12,100800],[0.22,211400],[0.24,403550],[0.32,512450],[0.35,768700],[0.37,Infinity]],
+      hoh:    [[0.10,17700],[0.12,67450],[0.22,105700],[0.24,201750],[0.32,256200],[0.35,640600],[0.37,Infinity]]
+    },
+    addlThreshold: {single:200000, mfj:250000, hoh:200000}
+  };
+  /* New York State 2026 figures (Chapter 59 of the Laws of 2025; IT-2105-I 2026).
+     Recapture: first-band flat rate + taxable cap, then published base/incremental
+     amounts per higher bracket band (tax computation worksheets 1-16). */
+  var NY = {
+    std: {single:8000, mfj:16050, hoh:11200},
+    brackets: {
+      single: [[0.039,8500],[0.044,11700],[0.0515,13900],[0.054,80650],[0.059,215400],[0.0685,1077550],[0.0965,5000000],[0.103,25000000],[0.109,Infinity]],
+      mfj:    [[0.039,17150],[0.044,23600],[0.0515,27900],[0.054,161550],[0.059,323200],[0.0685,2155350],[0.0965,5000000],[0.103,25000000],[0.109,Infinity]],
+      hoh:    [[0.039,12800],[0.044,17650],[0.0515,20900],[0.054,107650],[0.059,269300],[0.0685,1616450],[0.0965,5000000],[0.103,25000000],[0.109,Infinity]]
+    },
+    recapFirst: {single:[0.059,215400], mfj:[0.054,161550], hoh:[0.059,269300]},
+    recapBands: {
+      single: [[215400,1077550,567,2047],[1077550,5000000,2614,30172],[5000000,Infinity,32571,32500]],
+      mfj:    [[161550,323200,333,807],[323200,2155350,1140,3071],[2155350,5000000,4211,60350],[5000000,Infinity,64561,32500]],
+      hoh:    [[269300,1616450,787,2559],[1616450,5000000,3346,45260],[5000000,Infinity,48606,32500]]
+    }
+  };
+  var NYC_BR = {
+    single: [[0.03078,12000],[0.03762,25000],[0.03819,50000],[0.03876,Infinity]],
+    mfj:    [[0.03078,21600],[0.03762,45000],[0.03819,90000],[0.03876,Infinity]],
+    hoh:    [[0.03078,14400],[0.03762,30000],[0.03819,60000],[0.03876,Infinity]]
+  };
+  var SCHOOL_RR = {single:[12000,21], mfj:[21600,37], hoh:[14400,25]};
+  function bracketTax(taxable, brackets){
+    var tax = 0, prev = 0;
+    for (var i = 0; i < brackets.length; i++){
+      var rate = brackets[i][0], top = brackets[i][1];
+      if (taxable <= prev) break;
+      tax += rate * (Math.min(taxable, top) - prev);
+      prev = top;
+    }
+    return tax;
+  }
+  function r4(x){ return Math.round(x * 10000) / 10000; }
+  function nyTax(nyAgi, taxable, st){
+    var sched = bracketTax(taxable, NY.brackets[st]);
+    if (nyAgi <= 107650) return {tax:sched, recap:0};
+    if (nyAgi > 25000000){ var flatTop = 0.109 * taxable; return {tax:flatTop, recap:flatTop - sched}; }
+    var flat = NY.recapFirst[st][0], cap = NY.recapFirst[st][1];
+    if (taxable <= cap){
+      var fl = flat * taxable;
+      if (nyAgi >= 157650) return {tax:fl, recap:fl - sched};
+      var ratio = r4((nyAgi - 107650) / 50000);
+      var add1 = (fl - sched) * ratio;
+      return {tax:sched + add1, recap:add1};
+    }
+    var bands = NY.recapBands[st];
+    for (var i = 0; i < bands.length; i++){
+      var thr = bands[i][0], top = bands[i][1], base = bands[i][2], incr = bands[i][3];
+      if (taxable > thr && taxable <= top){
+        var add = base + incr * r4(Math.min(nyAgi - thr, 50000) / 50000);
+        return {tax:sched + add, recap:add};
+      }
+    }
+    return {tax:sched, recap:0};
+  }
+  function schoolCredit(fedAgi, cityTaxable, st){
+    if (fedAgi > 500000) return 0;
+    var fixed = 0;
+    if (fedAgi <= 250000) fixed = (st === "mfj") ? 125 : 63;
+    var thr = SCHOOL_RR[st][0], base = SCHOOL_RR[st][1];
+    var rr = cityTaxable <= thr ? 0.00171 * cityTaxable : base + 0.00228 * (cityTaxable - thr);
+    return fixed + rr;
+  }
+  function compute(profit, st, w2, nyc){
+    var seBase = profit * 0.9235;
+    var ss = 0, med = 0, addl = 0;
+    if (seBase >= 400){
+      var ssTaxable = Math.min(seBase, Math.max(FED.wageBase - w2, 0));
+      ss = 0.124 * ssTaxable;
+      med = 0.029 * seBase;
+      var excess = Math.max(w2 + seBase - FED.addlThreshold[st], 0);
+      addl = 0.009 * Math.min(seBase, excess);
+    }
+    var seTax = ss + med + addl;
+    var halfSe = 0.5 * (ss + med);
+    var fedAgi = profit + w2 - halfSe;
+    var fedTaxable = Math.max(fedAgi - FED.std[st], 0);
+    var fedIncomeTax = bracketTax(fedTaxable, FED.brackets[st]);
+    var fedTotal = seTax + fedIncomeTax;
+    var nyTaxable = Math.max(fedAgi - NY.std[st], 0);
+    var ny = nyTax(fedAgi, nyTaxable, st);
+    var nycTax = nyc ? bracketTax(nyTaxable, NYC_BR[st]) : 0;
+    var school = nyc ? schoolCredit(fedAgi, nyTaxable, st) : 0;
+    var nyNet = ny.tax - school;
+    var total = fedTotal + nyNet + nycTax;
+    var income = profit + w2;
+    var eff = income > 0 ? 100 * total / income : 0;
+    return {seBase:seBase, ss:ss, med:med, addl:addl, seTax:seTax, halfSe:halfSe,
+      fedAgi:fedAgi, fedTaxable:fedTaxable, fedIncomeTax:fedIncomeTax, fedTotal:fedTotal,
+      nyTaxable:nyTaxable, nyGross:ny.tax, recap:ny.recap, nycTax:nycTax, school:school,
+      nyNet:nyNet, total:total, eff:eff, fedQuarterly:fedTotal/4,
+      stateQuarterly:Math.max(nyNet,0)/4, cityQuarterly:nycTax/4,
+      nyQuarterly:Math.max(nyNet+nycTax,0)/4};
+  }
+  function row(label, value, cls){
+    return "<tr" + (cls ? " class=\"" + cls + "\"" : "") + "><td>" + label + "</td><td class=\"num\">" + value + "</td></tr>";
+  }
+  function calc(){
+    var profit = num("profit");
+    var w2 = num("w2");
+    var r = compute(profit, status, w2, nycResident);
+    $("res-total").textContent = money(r.total);
+    $("res-fedq").textContent = money(r.fedQuarterly);
+    $("res-nyq").textContent = money(r.nyQuarterly);
+    var per1000 = (profit + w2) > 0 ? r.total / ((profit + w2) / 1000) : NaN;
+    $("res-summary").textContent =
+      "On " + money(profit) + " of freelance profit" + (w2 > 0 ? " plus " + money(w2) + " of W-2 wages" : "") +
+      ", total tax is " + money(r.total) + ": " + money(r.fedTotal) + " federal, " + money(r.nyNet) + " New York State" +
+      (nycResident ? " (after the " + money(r.school) + " NYC school tax credit) and " + money(r.nycTax) + " New York City" : " and $0.00 New York City (outside NYC)") + ". " +
+      "That is an effective rate of " + pct(r.eff) + ", so set aside about " + money(per1000) + " of every $1,000 you earn. " +
+      "Federal: " + money(r.fedQuarterly) + " per quarter. New York: " + money(r.nyQuarterly) + " per quarter on the same dates.";
+    var b = "";
+    b += row("Self-employment tax base (profit × 92.35%)", money(r.seBase));
+    b += row("Social Security tax (12.4%, wage base $184,500)", money(r.ss));
+    b += row("Medicare tax (2.9%)", money(r.med));
+    if (r.addl > 0) b += row("Additional Medicare tax (0.9%)", money(r.addl));
+    b += row("Federal self-employment tax", money(r.seTax), "total");
+    b += row("Federal AGI (after half-SE deduction of " + money(r.halfSe) + ")", money(r.fedAgi));
+    b += row("Federal taxable income (after standard deduction)", money(r.fedTaxable));
+    b += row("Federal income tax (2026 brackets)", money(r.fedIncomeTax), "total");
+    b += row("Federal total", money(r.fedTotal), "total");
+    b += row("New York taxable income (federal AGI − NY standard deduction)", money(r.nyTaxable));
+    b += row("New York State tax before credits (2026 brackets" + (r.recap > 0 ? " + benefit recapture of " + money(r.recap) : "") + ")", money(r.nyGross));
+    if (nycResident && r.school > 0) b += row("Less: NYC school tax credit (refundable, claimed in state column)", "−" + money(r.school));
+    b += row("New York State tax", money(r.nyNet), "total");
+    if (nycResident) b += row("New York City resident tax (3.078%–3.876%)", money(r.nycTax), "total");
+    else b += row("New York City tax (not an NYC resident)", "$0.00", "total");
+    b += row("Total tax", money(r.total), "total");
+    $("breakdown-body").innerHTML = b;
+    var dates = ["Wed, Apr 15, 2026", "Mon, Jun 15, 2026", "Tue, Sep 15, 2026", "Fri, Jan 15, 2027"];
+    var s = "";
+    for (var i = 0; i < 4; i++){
+      s += "<tr><td>" + dates[i] + "</td><td class=\"num\">" + money(r.fedQuarterly) + "</td><td class=\"num\">" + money(r.stateQuarterly) + "</td><td class=\"num\">" + (nycResident ? money(r.cityQuarterly) : "$0.00") + "</td></tr>";
+    }
+    s += "<tr class=\"total\"><td>Total</td><td class=\"num\">" + money(r.fedTotal) + "</td><td class=\"num\">" + money(Math.max(r.nyNet,0)) + "</td><td class=\"num\">" + money(r.nycTax) + "</td></tr>";
+    $("schedule-body").innerHTML = s;
+  }
+  function setStatus(st){
+    status = st;
+    ["single","mfj","hoh"].forEach(function(k){
+      $("status-" + k).setAttribute("aria-pressed", k === st ? "true" : "false");
+    });
+    calc();
+  }
+  function setNyc(yes){
+    nycResident = yes;
+    $("nyc-yes").setAttribute("aria-pressed", yes ? "true" : "false");
+    $("nyc-no").setAttribute("aria-pressed", yes ? "false" : "true");
+    calc();
+  }
+  ["single","mfj","hoh"].forEach(function(k){
+    $("status-" + k).addEventListener("click", function(){ setStatus(k); });
+  });
+  $("nyc-yes").addEventListener("click", function(){ setNyc(true); });
+  $("nyc-no").addEventListener("click", function(){ setNyc(false); });
+  ["profit","w2"].forEach(function(id){
+    $(id).addEventListener("input", calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
