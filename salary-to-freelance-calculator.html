@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salary to Freelance Rate Calculator 2026</title>
+<meta name="description" content="Convert a W-2 salary to the freelance hourly rate that matches it, with benefits, billable hours, business costs and taxes included. Free, no sign-up.">
+<link rel="canonical" href="https://usafreelancecalculator.com/salary-to-freelance-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Salary to Freelance Rate Calculator 2026 — What Rate Matches Your Salary?">
+<meta property="og:description" content="Turn a W-2 salary into the freelance hourly rate you need to match it — benefits, billable hours, costs and taxes included. Or convert a freelance rate back to its salary equivalent. Free, no sign-up.">
+<meta property="og:url" content="https://usafreelancecalculator.com/salary-to-freelance-calculator.html">
+<meta property="og:site_name" content="USA Freelance Calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Salary to Freelance Rate Calculator 2026">
+<meta name="twitter:description" content="Convert salary to a freelance hourly rate (and back), with benefits, billable hours, business costs and taxes. Free calculator for US freelancers.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Salary to Freelance Rate Calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (web browser)",
+  "url": "https://usafreelancecalculator.com/salary-to-freelance-calculator.html",
+  "description": "Convert a W-2 salary into the freelance hourly rate needed to match it after benefits, billable hours, business costs and taxes, or convert a freelance hourly rate back into its equivalent W-2 salary.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Salary to freelance hourly rate with benefits, costs and tax gross-up",
+    "Freelance rate to equivalent W-2 salary (reverse conversion)",
+    "Billable hours per week and working weeks per year planning",
+    "Required annual revenue and equivalent day rate",
+    "Comparison against the naive salary divided by 2,080 figure",
+    "Runs entirely in the browser; no sign-up"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I convert a salary to a freelance hourly rate?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Add the value of employer benefits and your annual business costs to the salary, gross the total up for taxes, then divide by your billable hours per year. Required revenue equals (salary + benefits + costs) divided by (1 minus your tax planning rate), and the hourly rate equals required revenue divided by (billable hours per week times working weeks). For an $85,000 salary with 20% benefits, $8,000 of costs, a 25% tax planning rate and 1,150 billable hours, the required rate is $127.54 per hour." }
+    },
+    {
+      "@type": "Question",
+      "name": "What freelance hourly rate equals a $100,000 salary?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on benefits, costs, taxes and billable hours. With 20% benefits ($20,000), $8,000 of business costs, a 25% tax planning rate, 25 billable hours a week and 46 working weeks, a $100,000 salary needs $170,666.67 of revenue, which is $148.41 per hour. Dividing the salary by 2,080 hours gives only $48.08, which ignores benefits, costs, taxes and non-billable time." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why can't I just divide my salary by 2,080 hours?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Salary divided by 2,080 (40 hours times 52 weeks) assumes every working hour is billable, that benefits are worth nothing, that the business has no costs, and that taxes take nothing. None of that is true for a freelancer. In the worked examples on this page, the rate needed to truly match a salary lands at roughly 2.7 to 3.5 times the naive salary-divided-by-2,080 figure." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much are employer benefits worth in the conversion?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Benefits include the employer's share of health insurance premiums, retirement plan matching, and other employer-paid items you would have to replace yourself. A common planning range is 20 to 30 percent of salary; this calculator defaults to 20 percent and lets you adjust it. Paid time off is handled separately through the working-weeks input: fewer working weeks means fewer billable hours, which raises the required rate. If you know your actual benefits cost, use that figure instead of a percentage guess." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many billable hours a week should I assume?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Billable hours are the hours clients actually pay for, after admin, marketing, meetings and gaps between projects. Many full-time freelancers bill 20 to 30 hours in a 40-hour week. The assumption matters a lot: matching an $85,000 salary in the worked example needs $159.42 per hour at 20 billable hours a week, $127.54 at 25 hours, and $106.28 at 30 hours. Use your real tracked hours if you have them." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the freelance rate from this calculator include taxes?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The tax planning rate grosses up the revenue so that after tax you still match the salary plus benefits. As a US freelancer you pay self-employment tax of 15.3% on 92.35% of net earnings plus income tax, covering both the employee and employer shares an employer would normally split. Use the 1099 tax estimator for a fuller tax estimate, then bring the effective percentage back here." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert a freelance hourly rate back to a salary?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Multiply the rate by billable hours per week and working weeks to get annual revenue, apply the tax planning rate, subtract business costs, then divide by (1 plus the benefits percentage) to strip benefits back out. At $100 per hour, 25 billable hours a week, 46 weeks, $8,000 of costs, a 25% tax planning rate and 20% benefits, the equivalent W-2 salary is $65,208.33 — far below the $208,000 that rate times 2,080 would suggest." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{--ink:#16213a;--muted:#5b6b8c;--accent:#4f46e5;--accent2:#2563eb;--bg:#f6f8fc;--card:#ffffff;--line:#e2e8f5;--good:#0e9f6e;--navy:#101d38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header.site{background:var(--navy);color:#fff;padding:14px 0}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+  nav.tools{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
+  nav.tools a{color:#c7d2fe;text-decoration:none}
+  .hero{background:linear-gradient(135deg,#312e81,#2563eb);color:#fff;padding:30px 16px 24px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 16px}
+  .hero .wrap{padding:0}
+  h1{margin:6px 0 8px;font-size:30px;line-height:1.2}
+  .hero p{margin:0;max-width:640px;opacity:.92}
+  main{padding:22px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px;box-shadow:0 1px 3px rgba(22,33,58,.05)}
+  h2{font-size:21px;margin:4px 0 10px} h3{font-size:16px;margin:16px 0 6px}
+  .modes{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .modes button{border:1px solid var(--line);background:#eef2ff;color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+  .modes button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:25px}}
+  label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:5px}
+  input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:16px}
+  input[type=range]{width:100%}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:4px}
+  .results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+  @media(max-width:640px){.results{grid-template-columns:1fr}}
+  .res{background:#eef2ff;border-radius:11px;padding:14px}
+  .res .k{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .res .v{font-size:24px;font-weight:700;margin-top:3px}
+  .res.main{background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff}.res.main .k{color:#dbe4ff}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right}
+  th:first-child,td:first-child{text-align:left} th{background:#eef2ff}
+  .note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;font-size:14px}
+  .faq details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:9px;background:#fff}
+  .faq summary{font-weight:600;cursor:pointer}.faq p{margin:8px 0 2px}
+  .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:640px){.tools{grid-template-columns:1fr}}
+  .tools a{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);background:#fff}
+  .tools a:hover{border-color:var(--accent)} .tools b{color:var(--accent2)}
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
+  footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
+  .verified{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">USA Freelance Calculator</a>
+    <nav class="tools">
+      <a href="/hourly-rate-calculator.html">Hourly Rate</a>
+      <a href="/platform-fee-calculator.html">Platform Fees</a>
+      <a href="/tax-estimator.html">Tax Estimator</a>
+      <a href="/income-goal-planner.html">Income Goal</a>
+      <a href="/budget-planner.html">Budget Planner</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>Salary to Freelance Rate Calculator 2026</h1>
+    <p>Leaving a W-2 job, or pricing a contract against a salary offer? Convert a salary into the freelance hourly rate that truly matches it — benefits, billable hours, business costs and taxes included. Or convert a freelance rate back into its salary equivalent. Free, no sign-up.</p>
+  </div>
+</section>
+<main>
+<div class="wrap">
+
+<section class="card" aria-labelledby="calc-h">
+  <h2 id="calc-h">Convert salary and freelance rates</h2>
+  <div class="modes" role="group" aria-label="Calculator mode">
+    <button type="button" id="mode-salary" aria-pressed="true">Salary → freelance rate</button>
+    <button type="button" id="mode-rate" aria-pressed="false">Freelance rate → salary</button>
+  </div>
+
+  <div class="grid">
+    <div id="field-salary">
+      <label for="salary">Annual W-2 salary ($)</label>
+      <input type="number" id="salary" value="85000" min="0" step="any" inputmode="decimal">
+      <div class="hint">The gross salary you want to match — your current pay or a job offer.</div>
+    </div>
+    <div id="field-rate" hidden>
+      <label for="rate">Freelance hourly rate ($/hr)</label>
+      <input type="number" id="rate" value="100" min="0" step="any" inputmode="decimal">
+      <div class="hint">The rate you charge (or are considering) as a freelancer or 1099 contractor.</div>
+    </div>
+    <div>
+      <label for="benefits">Employer benefits value (% of salary)</label>
+      <input type="number" id="benefits" value="20" min="0" max="100" step="1" inputmode="decimal">
+      <div class="hint">Health insurance employer share, retirement match and other benefits you'd have to replace. 20–30% is a common planning range; paid time off is handled by working weeks below.</div>
+    </div>
+    <div>
+      <label for="bhours">Billable hours per week</label>
+      <input type="number" id="bhours" value="25" min="0" max="80" step="0.5" inputmode="decimal">
+      <input type="range" id="bhoursRange" min="5" max="50" step="1" value="25" aria-label="Billable hours per week slider">
+      <div class="hint">Hours clients actually pay for, after admin, marketing and gaps. Many full-time freelancers bill 20–30 of a 40-hour week.</div>
+    </div>
+    <div>
+      <label for="weeks">Working weeks per year</label>
+      <input type="number" id="weeks" value="46" min="1" max="52" step="1" inputmode="numeric">
+      <div class="hint">52 minus holidays, vacation and sick time. 46 weeks allows 6 weeks off — the freelance version of PTO.</div>
+    </div>
+    <div>
+      <label for="costs">Annual business costs ($)</label>
+      <input type="number" id="costs" value="8000" min="0" step="any" inputmode="decimal">
+      <div class="hint">Software, equipment, insurance, marketing, professional services — everything the business must pay before you do.</div>
+    </div>
+    <div>
+      <label for="tax">Effective tax planning rate (%)</label>
+      <input type="number" id="tax" value="25" min="0" max="90" step="0.5" inputmode="decimal">
+      <div class="hint">Your combined self-employment + income tax as a planning percentage. Not sure? Estimate it with the <a href="/tax-estimator.html">1099 tax estimator</a>.</div>
+    </div>
+  </div>
+
+  <div class="results" aria-live="polite">
+    <div class="res main"><div class="k" id="res-main-k">Required freelance hourly rate</div><div class="v" id="res-main">$127.54/hr</div></div>
+    <div class="res"><div class="k" id="res-second-k">Equivalent day rate (8h)</div><div class="v" id="res-second">$1,020.29</div></div>
+    <div class="res"><div class="k" id="res-third-k">Required annual revenue</div><div class="v" id="res-third">$146,666.67</div></div>
+  </div>
+  <p class="hint" id="res-extra"></p>
+</section>
+
+<section class="card">
+  <h2>Salary to freelance rate at a glance</h2>
+  <p>At the calculator's defaults — 20% benefits, $8,000 business costs, 25% tax planning rate, 25 billable hours a week, 46 working weeks (1,150 billable hours a year) — common salaries convert like this. Use the calculator above for your own numbers:</p>
+  <table>
+    <thead><tr><th>W-2 salary</th><th>Revenue needed</th><th>Freelance hourly rate</th><th>Day rate (8h)</th><th>Salary ÷ 2,080 (naive)</th></tr></thead>
+    <tbody>
+      <tr><td>$50,000</td><td>$90,666.67</td><td>$78.84</td><td>$630.72</td><td>$24.04</td></tr>
+      <tr><td>$60,000</td><td>$106,666.67</td><td>$92.75</td><td>$742.03</td><td>$28.85</td></tr>
+      <tr><td>$75,000</td><td>$130,666.67</td><td>$113.62</td><td>$908.99</td><td>$36.06</td></tr>
+      <tr><td>$85,000</td><td>$146,666.67</td><td>$127.54</td><td>$1,020.29</td><td>$40.87</td></tr>
+      <tr><td>$100,000</td><td>$170,666.67</td><td>$148.41</td><td>$1,187.25</td><td>$48.08</td></tr>
+      <tr><td>$120,000</td><td>$202,666.67</td><td>$176.23</td><td>$1,409.86</td><td>$57.69</td></tr>
+      <tr><td>$150,000</td><td>$250,666.67</td><td>$217.97</td><td>$1,743.77</td><td>$72.12</td></tr>
+    </tbody>
+  </table>
+  <p>The last column is what you get by simply dividing salary by 2,080 hours — the shortcut that ignores benefits, costs, taxes and non-billable time. The gap between the two rate columns is the whole point of this calculator.</p>
+</section>
+
+<section class="card">
+  <h2>Worked examples</h2>
+  <h3>Example 1 — An $85,000 salary as a freelance rate</h3>
+  <p>Your W-2 salary is <b>$85,000</b> and benefits are worth <b>20%</b> of salary, so benefits add <b>$17,000</b>. Your business costs are <b>$8,000</b> a year and you plan on a <b>25%</b> effective tax rate. Required revenue = ($85,000 + $17,000 + $8,000) ÷ (1 − 0.25) = $110,000 ÷ 0.75 = <b>$146,666.67</b>. At 25 billable hours a week for 46 weeks you have 25 × 46 = <b>1,150 billable hours</b>. Required hourly rate = $146,666.67 ÷ 1,150 = <b>$127.54 per hour</b> — an 8-hour day rate of <b>$1,020.29</b>. Simply dividing the salary by 2,080 gives $40.87/hour, less than a third of the rate that actually matches the job.</p>
+  <h3>Example 2 — What a $100/hour freelance rate is really worth as a salary</h3>
+  <p>You charge <b>$100/hour</b>, bill 25 hours a week for 46 weeks, have $8,000 of costs, a 25% tax planning rate and 20% benefits to replace. Annual revenue = $100 × 25 × 46 = <b>$115,000</b>. After tax: $115,000 × 0.75 = $86,250; minus $8,000 costs = <b>$78,250</b> of total compensation. Stripping benefits back out: $78,250 ÷ 1.20 = an equivalent W-2 salary of <b>$65,208.33</b>. The naive $100 × 2,080 = $208,000 overstates the job-equivalent pay by more than 3×.</p>
+  <h3>Example 3 — Billable hours move the rate more than anything</h3>
+  <p>Same $85,000 salary, same $146,666.67 revenue target — only the billable-hours assumption changes:</p>
+  <table>
+    <thead><tr><th>Billable hours/week</th><th>Billable hours/year (46 wks)</th><th>Required hourly rate</th></tr></thead>
+    <tbody>
+      <tr><td>20</td><td>920</td><td>$159.42</td></tr>
+      <tr><td>25</td><td>1,150</td><td>$127.54</td></tr>
+      <tr><td>30</td><td>1,380</td><td>$106.28</td></tr>
+      <tr><td>35</td><td>1,610</td><td>$91.10</td></tr>
+    </tbody>
+  </table>
+  <p>Benefits matter too: at 0% benefits the $85,000 example needs $107.83/hour; at 30% benefits ($25,500) it needs $137.39/hour. Every input is a lever — the calculator shows exactly what each one costs.</p>
+  <table>
+    <thead><tr><th>Scenario</th><th>Revenue needed</th><th>Billable hrs/yr</th><th>Hourly rate</th><th>Day rate (8h)</th></tr></thead>
+    <tbody>
+      <tr><td>$85k salary, 20% benefits, $8k costs, 25% tax, 25h × 46 wks</td><td>$146,666.67</td><td>1,150</td><td>$127.54</td><td>$1,020.29</td></tr>
+      <tr><td>$60k salary, 20% benefits, $5k costs, 22% tax, 25h × 46 wks</td><td>$98,717.95</td><td>1,150</td><td>$85.84</td><td>$686.73</td></tr>
+      <tr><td>$100k salary, 25% benefits, $10k costs, 28% tax, 30h × 48 wks</td><td>$187,500.00</td><td>1,440</td><td>$130.21</td><td>$1,041.67</td></tr>
+      <tr><td>$50k salary, 15% benefits, $3k costs, 20% tax, 20h × 46 wks</td><td>$75,625.00</td><td>920</td><td>$82.20</td><td>$657.61</td></tr>
+      <tr><td>$120k salary, 20% benefits, $12k costs, 30% tax, 25h × 44 wks</td><td>$222,857.14</td><td>1,100</td><td>$202.60</td><td>$1,620.78</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h2>What a salary really includes (and a rate must replace)</h2>
+  <ul>
+    <li><b>Health insurance:</b> an employer typically pays a large share of the premium. As a freelancer you buy your own coverage, so the employer's share belongs in the benefits percentage — or enter your actual premium cost by adjusting the percentage until the dollar figure matches.</li>
+    <li><b>Retirement matching:</b> a 401(k) match is pay you only get by contributing. Replacing it means funding your own IRA or solo 401(k) out of revenue.</li>
+    <li><b>Paid time off:</b> salary arrives during vacation, holidays and sick days; freelance revenue stops. This calculator handles PTO through working weeks — 46 weeks builds in 6 weeks off, and fewer weeks raises the required rate automatically.</li>
+    <li><b>The employer's half of payroll tax:</b> on a W-2, Social Security and Medicare tax is split between you and your employer. As a freelancer, self-employment tax covers both halves, which is one reason the tax planning rate here is higher than the rate on a pay stub.</li>
+    <li><b>Business costs:</b> software, hardware, insurance, accounting and marketing come out of revenue before you pay yourself. Employees rarely see these costs; freelancers must price them in.</li>
+    <li><b>Non-billable time:</b> a salary pays for meetings, admin and slow weeks. A freelance rate only earns during billable hours, so the rate has to carry the rest of the week too.</li>
+  </ul>
+  <div class="note"><b>Rule of thumb:</b> required freelance rate = (salary + benefits + business costs) ÷ (1 − tax rate) ÷ billable hours per year. In the examples above that lands at roughly <b>2.7–3.5× the naive salary ÷ 2,080 figure</b> — so if a client offers you the 2,080 number as a contract rate, it is a pay cut, not a match. For a fuller break-even comparison, see the <a href="/w2-vs-1099-calculator.html">W-2 vs 1099 calculator</a>.</div>
+</section>
+
+<section class="card">
+  <h2>Methodology &amp; sources</h2>
+  <p><b>Salary → rate mode:</b> benefits value = salary × benefits %; required revenue = (salary + benefits value + business costs) ÷ (1 − tax planning rate); billable hours per year = billable hours per week × working weeks; required hourly rate = required revenue ÷ billable hours; equivalent day rate = hourly rate × 8; naive comparison rate = salary ÷ 2,080. <b>Rate → salary mode:</b> annual revenue = hourly rate × billable hours per week × working weeks; total compensation equivalent = revenue × (1 − tax planning rate) − business costs; equivalent W-2 salary = total compensation ÷ (1 + benefits %); naive comparison = hourly rate × 2,080. The two modes are exact inverses: converting a salary to a rate and back returns the original salary. Results are rounded to the nearest cent for display.</p>
+  <p>The tax planning rate is a single effective percentage you choose; it is a planning shortcut, not a tax computation. For reference, US self-employment tax for 2026 is <b>15.3% on 92.35% of net earnings</b>, with the Social Security wage base at <b>$184,500</b> and a standard deduction of <b>$16,100</b> for single filers (Rev. Proc. 2025-32) — your combined effective rate depends on profit and filing status. For a fuller estimate use our <a href="/tax-estimator.html">1099 tax estimator</a> and <a href="/quarterly-tax-calculator.html">quarterly tax calculator</a>.</p>
+  <ul>
+    <li>IRS — <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">Self-Employment Tax (Social Security and Medicare Taxes)</a> (15.3% rate; 92.35% factor).</li>
+    <li>Social Security Administration — 2026 Social Security wage base $184,500 (SSA Publication 05-10003, 2026 update).</li>
+    <li>IRS — Rev. Proc. 2025-32, tax inflation adjustments for tax year 2026 (standard deduction $16,100 single).</li>
+  </ul>
+  <p class="verified">Figures verified December 2026 against IRS and SSA publications. This calculator gives planning estimates only and is not tax or financial advice. It does not model state taxes, platform fees, retirement-plan contribution limits, or the value of job security and other non-cash differences between employment and freelancing — see the <a href="/w2-vs-1099-calculator.html">W-2 vs 1099 calculator</a> for a fuller comparison and the <a href="/platform-fee-calculator.html">platform fee calculator</a> for marketplace fees.</p>
+</section>
+
+<section class="card faq">
+  <h2>Salary to freelance rate FAQs</h2>
+  <details><summary>How do I convert a salary to a freelance hourly rate?</summary><p>Add the value of employer benefits and your annual business costs to the salary, gross the total up for taxes, then divide by your billable hours per year. Required revenue equals (salary + benefits + costs) divided by (1 minus your tax planning rate), and the hourly rate equals required revenue divided by (billable hours per week times working weeks). For an $85,000 salary with 20% benefits, $8,000 of costs, a 25% tax planning rate and 1,150 billable hours, the required rate is $127.54 per hour.</p></details>
+  <details><summary>What freelance hourly rate equals a $100,000 salary?</summary><p>It depends on benefits, costs, taxes and billable hours. With 20% benefits ($20,000), $8,000 of business costs, a 25% tax planning rate, 25 billable hours a week and 46 working weeks, a $100,000 salary needs $170,666.67 of revenue, which is $148.41 per hour. Dividing the salary by 2,080 hours gives only $48.08, which ignores benefits, costs, taxes and non-billable time.</p></details>
+  <details><summary>Why can't I just divide my salary by 2,080 hours?</summary><p>Salary divided by 2,080 (40 hours times 52 weeks) assumes every working hour is billable, that benefits are worth nothing, that the business has no costs, and that taxes take nothing. None of that is true for a freelancer. In the worked examples on this page, the rate needed to truly match a salary lands at roughly 2.7 to 3.5 times the naive salary-divided-by-2,080 figure.</p></details>
+  <details><summary>How much are employer benefits worth in the conversion?</summary><p>Benefits include the employer's share of health insurance premiums, retirement plan matching, and other employer-paid items you would have to replace yourself. A common planning range is 20 to 30 percent of salary; this calculator defaults to 20 percent and lets you adjust it. Paid time off is handled separately through the working-weeks input: fewer working weeks means fewer billable hours, which raises the required rate. If you know your actual benefits cost, use that figure instead of a percentage guess.</p></details>
+  <details><summary>How many billable hours a week should I assume?</summary><p>Billable hours are the hours clients actually pay for, after admin, marketing, meetings and gaps between projects. Many full-time freelancers bill 20 to 30 hours in a 40-hour week. The assumption matters a lot: matching an $85,000 salary in the worked example needs $159.42 per hour at 20 billable hours a week, $127.54 at 25 hours, and $106.28 at 30 hours. Use your real tracked hours if you have them.</p></details>
+  <details><summary>Does the freelance rate from this calculator include taxes?</summary><p>Yes. The tax planning rate grosses up the revenue so that after tax you still match the salary plus benefits. As a US freelancer you pay self-employment tax of 15.3% on 92.35% of net earnings plus income tax, covering both the employee and employer shares an employer would normally split. Use the 1099 tax estimator for a fuller tax estimate, then bring the effective percentage back here.</p></details>
+  <details><summary>How do I convert a freelance hourly rate back to a salary?</summary><p>Multiply the rate by billable hours per week and working weeks to get annual revenue, apply the tax planning rate, subtract business costs, then divide by (1 plus the benefits percentage) to strip benefits back out. At $100 per hour, 25 billable hours a week, 46 weeks, $8,000 of costs, a 25% tax planning rate and 20% benefits, the equivalent W-2 salary is $65,208.33 — far below the $208,000 that rate times 2,080 would suggest.</p></details>
+</section>
+
+<section class="card">
+  <h2>More free tools for US freelancers</h2>
+  <div class="tools">
+    <a href="/w2-vs-1099-calculator.html"><b>W-2 vs 1099 Calculator</b><br>The full break-even comparison between a salary and a 1099 contract rate.</a>
+    <a href="/hourly-rate-calculator.html"><b>Hourly Rate Calculator</b><br>Work out the hourly rate you need from your income goal and billable hours.</a>
+    <a href="/day-rate-calculator.html"><b>Day Rate Calculator</b><br>Turn your converted hourly rate into day, half-day and weekly rates.</a>
+    <a href="/tax-estimator.html"><b>1099 Tax Estimator</b><br>Estimate the self-employment and income tax your rate has to cover.</a>
+    <a href="/quarterly-tax-calculator.html"><b>Quarterly Tax Calculator</b><br>Turn your annual tax estimate into quarterly payments.</a>
+    <a href="/income-goal-planner.html"><b>Income Goal Planner</b><br>Plan the revenue, hours and rate behind an annual income target.</a>
+    <a href="/platform-fee-calculator.html"><b>Platform Fee Calculator</b><br>See what Upwork, Fiverr and other marketplace fees do to your rate.</a>
+    <a href="/freelance-rates-2026-report.html"><b>Freelance Rates 2026 Report</b><br>Data on take-home pay, break-even rates and platform fees.</a>
+  </div>
+</section>
+
+<section class="card">
+  <div class="author">
+    <div class="avatar" aria-hidden="true">GM</div>
+    <div>
+      <h2 style="margin-top:0">Built by Gurdeep Maney</h2>
+      <p style="margin:0">I'm Gurdeep Maney, founder of USA Freelance Calculator — a free, connected toolkit that helps US freelancers price their work, plan taxes and hit income goals. Every calculator here is free, runs live in your browser, and needs no sign-up. <a href="/about.html">More about the toolkit</a>.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>USA Freelance Calculator — free tools for US freelancers. No ads, no sign-up. Figures verified December 2026 against IRS and SSA publications. Educational estimates only, not tax or financial advice.</p>
+    <p><a href="/">Home</a> · <a href="/hourly-rate-calculator.html">Hourly Rate Calculator</a> · <a href="/platform-fee-calculator.html">Platform Fee Calculator</a> · <a href="/tax-estimator.html">Tax Estimator</a> · <a href="/income-goal-planner.html">Income Goal Planner</a> · <a href="/budget-planner.html">Budget Planner</a> · <a href="/about.html">About</a> · <a href="https://blog.usafreelancecalculator.com">Blog</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var mode = "salary";
+  var $ = function(id){ return document.getElementById(id); };
+  var money = function(n){
+    if (!isFinite(n)) return "—";
+    return "$" + n.toLocaleString("en-US",{minimumFractionDigits:2, maximumFractionDigits:2});
+  };
+  var num = function(id){
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  };
+  function setMode(m){
+    mode = m;
+    $("mode-salary").setAttribute("aria-pressed", m==="salary" ? "true" : "false");
+    $("mode-rate").setAttribute("aria-pressed", m==="rate" ? "true" : "false");
+    $("field-salary").hidden = m !== "salary";
+    $("field-rate").hidden = m !== "rate";
+    calc();
+  }
+  function calc(){
+    var benPct = Math.min(100, Math.max(0, num("benefits"))) / 100;
+    var bhours = Math.min(80, Math.max(0, num("bhours")));
+    var weeks = Math.min(52, Math.max(0, num("weeks")));
+    var costs = num("costs");
+    var tax = Math.min(90, Math.max(0, num("tax"))) / 100;
+    var billableYear = bhours * weeks;
+    var extra = "";
+    if (mode === "salary"){
+      var salary = num("salary");
+      var benValue = salary * benPct;
+      var revenue = tax < 1 ? (salary + benValue + costs) / (1 - tax) : 0;
+      var hourly = billableYear > 0 ? revenue / billableYear : 0;
+      var naive = salary / 2080;
+      var mult = naive > 0 ? (hourly / naive) : 0;
+      $("res-main-k").textContent = "Required freelance hourly rate";
+      $("res-main").textContent = money(hourly) + "/hr";
+      $("res-second-k").textContent = "Equivalent day rate (8h)";
+      $("res-second").textContent = money(hourly * 8);
+      $("res-third-k").textContent = "Required annual revenue";
+      $("res-third").textContent = money(revenue);
+      extra = "To match a " + money(salary) + " salary you need " + money(revenue) + " of revenue: (" + money(salary) + " salary + " + money(benValue) + " benefits + " + money(costs) + " costs) ÷ (1 − " + (tax*100) + "% tax). Over " + bhours + " billable hours × " + weeks + " weeks = " + billableYear.toLocaleString("en-US") + " billable hours a year, that is " + money(hourly) + "/hr — " + money(hourly * bhours) + " a week, about " + money(hourly * billableYear / 12) + " a month. The naive salary ÷ 2,080 figure is only " + money(naive) + "/hr, so the true matching rate is about " + mult.toFixed(2) + "× that shortcut.";
+    } else {
+      var rate = num("rate");
+      var rev2 = rate * billableYear;
+      var totalComp = rev2 * (1 - tax) - costs;
+      var eqSalary = totalComp / (1 + benPct);
+      var naive2 = rate * 2080;
+      $("res-main-k").textContent = "Equivalent W-2 salary";
+      $("res-main").textContent = money(eqSalary);
+      $("res-second-k").textContent = "Total compensation equivalent";
+      $("res-second").textContent = money(totalComp);
+      $("res-third-k").textContent = "Annual revenue at this rate";
+      $("res-third").textContent = money(rev2);
+      extra = "At " + money(rate) + "/hr × " + bhours + " billable hours × " + weeks + " weeks = " + billableYear.toLocaleString("en-US") + " billable hours, revenue is " + money(rev2) + ". After " + (tax*100) + "% tax and " + money(costs) + " of costs, total compensation is " + money(totalComp) + "; stripping out " + (benPct*100) + "% benefits gives a W-2 salary equivalent of " + money(eqSalary) + " (about " + money(eqSalary / 12) + " a month). The naive rate × 2,080 figure, " + money(naive2) + ", ignores taxes, costs, benefits and non-billable time.";
+    }
+    $("res-extra").textContent = extra;
+  }
+  ["salary","rate","benefits","bhours","weeks","costs","tax"].forEach(function(id){
+    $(id).addEventListener("input", calc);
+  });
+  $("bhours").addEventListener("input", function(){ $("bhoursRange").value = $("bhours").value; });
+  $("bhoursRange").addEventListener("input", function(){ $("bhours").value = $("bhoursRange").value; calc(); });
+  $("mode-salary").addEventListener("click", function(){ setMode("salary"); });
+  $("mode-rate").addEventListener("click", function(){ setMode("rate"); });
+  calc();
+})();
+</script>
+</body>
+</html>
