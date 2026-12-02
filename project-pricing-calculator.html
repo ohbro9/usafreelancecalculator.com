@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freelance Project Pricing Calculator 2026</title>
+<meta name="description" content="Price a freelance project as a fixed fee: hours, hourly rate, complexity, contingency and platform fees, plus deposit and milestone splits. Free, no sign-up.">
+<link rel="canonical" href="https://usafreelancecalculator.com/project-pricing-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Freelance Project Pricing Calculator 2026 — Price Any Project as a Fixed Fee">
+<meta property="og:description" content="Turn estimated hours and your hourly rate into a fixed project price, with complexity and rush multipliers, contingency, platform-fee gross-up, a 50% deposit and milestone splits. Or check what a client's budget actually buys. Free, no sign-up.">
+<meta property="og:url" content="https://usafreelancecalculator.com/project-pricing-calculator.html">
+<meta property="og:site_name" content="USA Freelance Calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Freelance Project Pricing Calculator 2026">
+<meta name="twitter:description" content="Price a freelance project as a fixed fee: hours × rate × complexity × contingency, grossed up for platform fees, with deposit and milestone splits. Free calculator for US freelancers.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Freelance Project Pricing Calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (web browser)",
+  "url": "https://usafreelancecalculator.com/project-pricing-calculator.html",
+  "description": "Price a freelance project as a fixed fee from estimated hours and an hourly floor rate, with complexity and rush multipliers, contingency, and a platform-fee gross-up so the amount you keep matches your target. Includes a 50% deposit, a 30/40/30 milestone split, and a reverse mode that checks what a client's budget actually buys.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Fixed project price from hours, hourly rate, complexity/rush multiplier and contingency",
+    "Platform-fee gross-up (quote divided by 1 minus fee) with Upwork and Fiverr presets",
+    "50% deposit amount and 30/40/30 milestone split",
+    "Budget scope check: hours a client budget buys, shortfall or surplus in hours and dollars",
+    "Runs entirely in the browser; no sign-up"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I price a freelance project?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Start from your hourly floor rate, multiply by your estimated hours, then adjust for complexity or rush work, add a contingency for unknowns, and gross up for any platform fee. The formula is: quote = hours × hourly rate × complexity multiplier × (1 + contingency) ÷ (1 − platform fee). For example, 40 hours at $75/hour with a 1.25 complexity multiplier, 15% contingency and a 10% platform fee gives 40 × $75 × 1.25 × 1.15 ÷ 0.90 = $4,791.67 to quote, of which you keep $4,312.50 after the fee." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much contingency should I add to a project price?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Contingency covers the unknowns inside a fixed scope: extra revision rounds, unclear requirements, and integration surprises. A common planning range is 10 to 20 percent for well-defined work, and more when requirements are vague. On the worked example (40 hours at $75 with a 1.25 complexity multiplier and a 10% fee), 0% contingency quotes $4,166.67, 10% quotes $4,583.33, 15% quotes $4,791.67 and 20% quotes $5,000.00. Contingency is not padding for scope creep — new scope should be priced as a change order." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I account for Upwork or Fiverr fees in my project price?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Divide by (1 minus the fee), do not just add the fee percentage on top. To keep $1,500 after Fiverr's 20% seller fee you must quote $1,500 ÷ 0.80 = $1,875.00; adding 20% instead gives $1,800, which nets only $1,440 after the fee — $60 short. Upwork's freelancer service fee varies per contract between 0% and 15% (set when the contract starts), so use the fee your contract actually shows; this calculator includes a 10% Upwork example preset and a 20% Fiverr preset." }
+    },
+    {
+      "@type": "Question",
+      "name": "What multiplier should I use for complex or rush projects?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A multiplier prices difficulty and urgency that raw hours do not capture. This calculator offers presets of 1.0 for standard work, 1.25 for complex work (hard problems, many stakeholders, high revision risk) and 1.5 for rush work (compressed deadlines, evening and weekend hours), plus a custom value. On 40 hours at $75/hour with 15% contingency and a 10% fee, standard quotes $3,833.33, complex quotes $4,791.67 and rush quotes $5,750.00. Use one multiplier that reflects the dominant pressure, or combine a custom value if a project is both complex and rushed." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much deposit should I ask for on a freelance project?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A 50% deposit before work starts is a common structure for fixed-fee projects, with the balance on delivery. On the $4,791.67 worked example, a 50% deposit is $2,395.83. For larger projects, a 30/40/30 milestone split spreads the risk: $1,437.50 to start, $1,916.67 at the midpoint milestone and $1,437.50 on delivery. Whatever structure you choose, tie each payment to a written scope and a defined deliverable, and do not start the next milestone until the previous one is paid." }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the client's budget is lower than my project price?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Convert the budget into hours before you negotiate. A $3,000 budget at $75/hour with a 10% platform fee nets $2,700, which buys 36 hours — 4 hours short of a 40-hour estimate. Closing that gap takes a gross budget of $3,333.33, which is $333.33 more. Your options are to cut scope to fit 36 hours, raise the budget, phase the work, or walk away. Quietly absorbing the shortfall means working 4 hours free and still carrying the same delivery risk." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the project price include taxes?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The project price is revenue, not take-home pay. As a US freelancer you still owe self-employment tax (15.3% on 92.35% of net earnings for 2026) plus income tax on your profit, so the hourly rate you feed into this calculator should already be a floor rate that includes your tax planning — use the hourly rate calculator or salary converter to build one. Then use the 1099 tax estimator to plan what to set aside from each project payment." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{--ink:#16213a;--muted:#5b6b8c;--accent:#4f46e5;--accent2:#2563eb;--bg:#f6f8fc;--card:#ffffff;--line:#e2e8f5;--good:#0e9f6e;--navy:#101d38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header.site{background:var(--navy);color:#fff;padding:14px 0}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+  nav.tools{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
+  nav.tools a{color:#c7d2fe;text-decoration:none}
+  .hero{background:linear-gradient(135deg,#312e81,#2563eb);color:#fff;padding:30px 16px 24px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 16px}
+  .hero .wrap{padding:0}
+  h1{margin:6px 0 8px;font-size:30px;line-height:1.2}
+  .hero p{margin:0;max-width:640px;opacity:.92}
+  main{padding:22px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px;box-shadow:0 1px 3px rgba(22,33,58,.05)}
+  h2{font-size:21px;margin:4px 0 10px} h3{font-size:16px;margin:16px 0 6px}
+  .modes{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .modes button{border:1px solid var(--line);background:#eef2ff;color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+  .modes button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .presets{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+  .presets button{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:5px 10px;font-size:12.5px;cursor:pointer}
+  .presets button[aria-pressed="true"]{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:25px}}
+  label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:5px}
+  input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:16px}
+  input[type=range]{width:100%}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:4px}
+  .results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+  @media(max-width:640px){.results{grid-template-columns:1fr}}
+  .res{background:#eef2ff;border-radius:11px;padding:14px}
+  .res .k{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .res .v{font-size:24px;font-weight:700;margin-top:3px}
+  .res.main{background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff}.res.main .k{color:#dbe4ff}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right}
+  th:first-child,td:first-child{text-align:left} th{background:#eef2ff}
+  .note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;font-size:14px}
+  .faq details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:9px;background:#fff}
+  .faq summary{font-weight:600;cursor:pointer}.faq p{margin:8px 0 2px}
+  .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:640px){.tools{grid-template-columns:1fr}}
+  .tools a{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);background:#fff}
+  .tools a:hover{border-color:var(--accent)} .tools b{color:var(--accent2)}
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
+  footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
+  .verified{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">USA Freelance Calculator</a>
+    <nav class="tools">
+      <a href="/hourly-rate-calculator.html">Hourly Rate</a>
+      <a href="/platform-fee-calculator.html">Platform Fees</a>
+      <a href="/tax-estimator.html">Tax Estimator</a>
+      <a href="/income-goal-planner.html">Income Goal</a>
+      <a href="/budget-planner.html">Budget Planner</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>Freelance Project Pricing Calculator 2026</h1>
+    <p>Quote fixed-fee projects with confidence: turn estimated hours and your hourly floor rate into a project price, adjusted for complexity or rush work, protected by contingency, and grossed up so platform fees don't eat your target. Or flip it around and check what a client's budget actually buys. Free, no sign-up.</p>
+  </div>
+</section>
+<main>
+<div class="wrap">
+
+<section class="card" aria-labelledby="calc-h">
+  <h2 id="calc-h">Price a project, or check a budget</h2>
+  <div class="modes" role="group" aria-label="Calculator mode">
+    <button type="button" id="mode-price" aria-pressed="true">Hours → project price</button>
+    <button type="button" id="mode-budget" aria-pressed="false">Budget → scope check</button>
+  </div>
+
+  <div id="panel-price">
+    <div class="grid">
+      <div>
+        <label for="hours">Estimated project hours</label>
+        <input type="number" id="hours" value="40" min="0" step="any" inputmode="decimal">
+        <input type="range" id="hoursRange" min="1" max="200" step="1" value="40" aria-label="Estimated hours slider">
+        <div class="hint">Your honest bottom-up estimate: delivery, revisions in scope, meetings and project admin.</div>
+      </div>
+      <div>
+        <label for="rate">Your hourly floor rate ($/hr)</label>
+        <input type="number" id="rate" value="75" min="0" step="any" inputmode="decimal">
+        <div class="hint">The rate below which a project loses money. Build one with the <a href="/hourly-rate-calculator.html">hourly rate calculator</a>.</div>
+      </div>
+      <div>
+        <label for="mult">Complexity / rush multiplier (×)</label>
+        <input type="number" id="mult" value="1.25" min="0" step="0.05" inputmode="decimal">
+        <div class="presets" role="group" aria-label="Multiplier presets">
+          <button type="button" data-mult="1" aria-pressed="false">Standard ×1.0</button>
+          <button type="button" data-mult="1.25" aria-pressed="true">Complex ×1.25</button>
+          <button type="button" data-mult="1.5" aria-pressed="false">Rush ×1.5</button>
+        </div>
+        <div class="hint">Prices difficulty and urgency that raw hours miss. Or type a custom value (e.g. 1.4 for complex + rushed).</div>
+      </div>
+      <div>
+        <label for="cont">Contingency (%)</label>
+        <input type="number" id="cont" value="15" min="0" max="100" step="1" inputmode="decimal">
+        <div class="hint">Covers unknowns inside the agreed scope. 10–20% is a common planning range; new scope is a change order, not contingency.</div>
+      </div>
+      <div>
+        <label for="fee">Platform fee (%)</label>
+        <input type="number" id="fee" value="10" min="0" max="90" step="0.5" inputmode="decimal">
+        <div class="presets" role="group" aria-label="Platform fee presets">
+          <button type="button" data-fee="0" aria-pressed="false">Direct 0%</button>
+          <button type="button" data-fee="10" aria-pressed="true">Upwork 10%*</button>
+          <button type="button" data-fee="20" aria-pressed="false">Fiverr 20%</button>
+        </div>
+        <div class="hint">*Upwork's fee varies per contract (0–15%, set at contract start) — use your contract's actual fee. The quote is grossed up so you keep your target after the fee.</div>
+      </div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="res main"><div class="k">Gross price to quote</div><div class="v" id="res-quote">$4,791.67</div></div>
+      <div class="res"><div class="k">You keep after fee</div><div class="v" id="res-net">$4,312.50</div></div>
+      <div class="res"><div class="k">50% deposit</div><div class="v" id="res-deposit">$2,395.83</div></div>
+    </div>
+    <p class="hint" id="res-price-extra"></p>
+  </div>
+
+  <div id="panel-budget" hidden>
+    <div class="grid">
+      <div>
+        <label for="budget">Client's budget ($)</label>
+        <input type="number" id="budget" value="3000" min="0" step="any" inputmode="decimal">
+        <div class="hint">The gross amount the client will pay, before any platform fee is taken out.</div>
+      </div>
+      <div>
+        <label for="rate2">Your hourly floor rate ($/hr)</label>
+        <input type="number" id="rate2" value="75" min="0" step="any" inputmode="decimal">
+        <div class="hint">The same floor rate you would use to price the project yourself.</div>
+      </div>
+      <div>
+        <label for="fee2">Platform fee (%)</label>
+        <input type="number" id="fee2" value="10" min="0" max="90" step="0.5" inputmode="decimal">
+        <div class="presets" role="group" aria-label="Platform fee presets">
+          <button type="button" data-fee2="0" aria-pressed="false">Direct 0%</button>
+          <button type="button" data-fee2="10" aria-pressed="true">Upwork 10%*</button>
+          <button type="button" data-fee2="20" aria-pressed="false">Fiverr 20%</button>
+        </div>
+        <div class="hint">*Use the fee your contract actually shows (Upwork 0–15% per contract; Fiverr 20%).</div>
+      </div>
+      <div>
+        <label for="esthours">Your hour estimate for the scope</label>
+        <input type="number" id="esthours" value="40" min="0" step="any" inputmode="decimal">
+        <div class="hint">How long the requested scope honestly takes, so the check can compare budget against need.</div>
+      </div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="res main"><div class="k">Hours the budget buys</div><div class="v" id="res-bhours">36.00 hrs</div></div>
+      <div class="res"><div class="k">You keep after fee</div><div class="v" id="res-bnet">$2,700.00</div></div>
+      <div class="res"><div class="k">Gross budget needed</div><div class="v" id="res-bneed">$3,333.33</div></div>
+    </div>
+    <p class="hint" id="res-budget-extra"></p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Project prices at a glance</h2>
+  <p>At $75/hour, here is what project sizes quote at plain hours × rate versus a fully loaded price (×1.25 complexity, 15% contingency, 10% platform fee — a combined factor of about 1.60). The gap is not greed; it is difficulty, unknowns and the platform's cut, priced in advance instead of absorbed later:</p>
+  <table>
+    <thead><tr><th>Project size</th><th>Plain hours × rate</th><th>Fully loaded quote</th><th>You keep</th><th>50% deposit</th></tr></thead>
+    <tbody>
+      <tr><td>10 hours</td><td>$750.00</td><td>$1,197.92</td><td>$1,078.13</td><td>$598.96</td></tr>
+      <tr><td>20 hours</td><td>$1,500.00</td><td>$2,395.83</td><td>$2,156.25</td><td>$1,197.92</td></tr>
+      <tr><td>40 hours</td><td>$3,000.00</td><td>$4,791.67</td><td>$4,312.50</td><td>$2,395.83</td></tr>
+      <tr><td>80 hours</td><td>$6,000.00</td><td>$9,583.33</td><td>$8,625.00</td><td>$4,791.67</td></tr>
+    </tbody>
+  </table>
+  <p>Your floor rate matters just as much: the same fully loaded 40-hour project quotes $3,194.44 at $50/hour, $4,791.67 at $75/hour, $6,388.89 at $100/hour and $7,986.11 at $125/hour. Price from a floor rate you have actually calculated — not from what the last client paid.</p>
+</section>
+
+<section class="card">
+  <h2>Worked examples</h2>
+  <h3>Example 1 — A 40-hour complex project on Upwork</h3>
+  <p>You estimate <b>40 hours</b> at a floor rate of <b>$75/hour</b>. Base price = 40 × $75 = <b>$3,000.00</b>. The work is complex, so apply ×1.25: $3,000 × 1.25 = <b>$3,750.00</b>. Add 15% contingency for unknowns: $3,750 × 1.15 = <b>$4,312.50</b> — that is the amount you need to keep. Your Upwork contract fee is 10%, so gross up: $4,312.50 ÷ 0.90 = <b>$4,791.67 to quote</b>. The platform takes $479.17 and you keep exactly $4,312.50 — an effective $107.81 per estimated hour. Ask for a 50% deposit of <b>$2,395.83</b>, or split 30/40/30 into <b>$1,437.50 / $1,916.67 / $1,437.50</b>.</p>
+  <h3>Example 2 — The Fiverr fee trap: divide, don't add</h3>
+  <p>A 30-hour gig at $50/hour with no multiplier or contingency targets <b>$1,500.00</b> kept. Fiverr's seller fee is 20%, so the correct quote is $1,500 ÷ 0.80 = <b>$1,875.00</b> (Fiverr keeps $375.00, you keep $1,500.00). The common mistake — adding 20% on top — quotes $1,800, which nets only $1,800 × 0.80 = <b>$1,440.00</b>: $60 short on every order. Fees are taken out of the gross, so the gross-up must divide by (1 − fee), never multiply by (1 + fee).</p>
+  <h3>Example 3 — A $3,000 budget against a 40-hour scope</h3>
+  <p>A client offers <b>$3,000</b> for work you estimate at <b>40 hours</b>, your floor is $75/hour and the platform fee is 10%. After the fee you keep $3,000 × 0.90 = <b>$2,700.00</b>, which buys $2,700 ÷ $75 = <b>36.00 hours</b> — 4 hours short. Covering the full scope needs a gross budget of 40 × $75 ÷ 0.90 = <b>$3,333.33</b>, i.e. <b>$333.33 more</b>. Now the negotiation is concrete: trim the scope to 36 hours, phase the last 4 hours into a second milestone, or raise the budget. What you should not do is silently work the 4 hours free.</p>
+  <h3>How each lever moves the quote</h3>
+  <p>Same 40-hour, $75/hour project — one lever at a time:</p>
+  <table>
+    <thead><tr><th>Lever</th><th>Setting</th><th>You keep</th><th>Gross quote</th></tr></thead>
+    <tbody>
+      <tr><td>Multiplier (15% contingency, 10% fee)</td><td>Standard ×1.0</td><td>$3,450.00</td><td>$3,833.33</td></tr>
+      <tr><td></td><td>Complex ×1.25</td><td>$4,312.50</td><td>$4,791.67</td></tr>
+      <tr><td></td><td>Rush ×1.5</td><td>$5,175.00</td><td>$5,750.00</td></tr>
+      <tr><td>Contingency (×1.25, 10% fee)</td><td>0%</td><td>$3,750.00</td><td>$4,166.67</td></tr>
+      <tr><td></td><td>10%</td><td>$4,125.00</td><td>$4,583.33</td></tr>
+      <tr><td></td><td>20%</td><td>$4,500.00</td><td>$5,000.00</td></tr>
+      <tr><td>Platform fee (×1.25, 15% contingency)</td><td>0% direct</td><td>$4,312.50</td><td>$4,312.50</td></tr>
+      <tr><td></td><td>15%</td><td>$4,312.50</td><td>$5,073.53</td></tr>
+      <tr><td></td><td>20% Fiverr</td><td>$4,312.50</td><td>$5,390.63</td></tr>
+    </tbody>
+  </table>
+  <p>Notice the fee rows: what you keep never changes — only the gross quote moves. That is the gross-up doing its job.</p>
+</section>
+
+<section class="card">
+  <h2>How to price a freelance project, step by step</h2>
+  <ul>
+    <li><b>Estimate hours bottom-up, not top-down.</b> Break the scope into deliverables and estimate each piece, including the revision rounds and project admin inside the agreed scope. A single guessed number ("about a week") is where fixed-fee losses start. If you have past projects, calibrate against your tracked time.</li>
+    <li><b>Price from a floor rate, not a market guess.</b> Your floor rate is the hourly figure that covers your take-home target, business costs, taxes and non-billable time. Build it with the <a href="/hourly-rate-calculator.html">hourly rate calculator</a> (or the <a href="/salary-to-freelance-calculator.html">salary converter</a> if you are coming from a W-2 job), then let this page turn it into a project price.</li>
+    <li><b>Apply one honest multiplier.</b> Complex work (hard problems, many stakeholders, high revision risk) and rush work (compressed deadlines, weekend hours) cost more than the same hours done calmly. ×1.25 for complex and ×1.5 for rush are sensible presets; combine them into a custom value when both apply.</li>
+    <li><b>Add contingency for unknowns inside the scope.</b> 10–20% covers the surprises a fixed scope legitimately contains. It does not cover new scope — write into your proposal that anything beyond the agreed scope is priced as a change order before work starts.</li>
+    <li><b>Gross up for the platform fee by dividing.</b> Quote = target ÷ (1 − fee). Upwork's freelancer service fee is variable per contract (0–15%, fixed when the contract starts), and Fiverr takes 20% from sellers. Check the fee on your actual contract and use it here; the <a href="/platform-fee-calculator.html">platform fee calculator</a> compares fees in detail.</li>
+    <li><b>Take a deposit and milestone the rest.</b> 50% upfront, or 30/40/30 across start, midpoint and delivery, keeps both sides honest. Tie every payment to a written deliverable and do not start the next milestone unpaid.</li>
+    <li><b>Check every client budget in hours.</b> Run the budget through the scope-check mode before you reply. If the budget buys fewer hours than the scope needs, negotiate scope or budget with the exact shortfall in hand — it is a much easier conversation than defending a round number.</li>
+  </ul>
+  <div class="note"><b>Rule of thumb:</b> quote = hours × floor rate × multiplier × (1 + contingency) ÷ (1 − fee). Every term protects a different thing: hours protect your time, the multiplier protects difficulty, contingency protects unknowns, and the fee gross-up protects your target from the platform's cut. Skipping a term doesn't make the project cheaper to deliver — it just moves the cost onto you. Prefer day-based pricing? The <a href="/day-rate-calculator.html">day rate calculator</a> converts the same floor rate into day and half-day rates.</div>
+</section>
+
+<section class="card">
+  <h2>Methodology &amp; sources</h2>
+  <p><b>Hours → price mode:</b> base price = estimated hours × hourly floor rate; adjusted price = base × complexity/rush multiplier; net target (what you keep) = adjusted × (1 + contingency %); gross quote = net target ÷ (1 − platform fee %); fee amount = gross quote − net target; deposit = 50% of gross quote; milestone split = 30% / 40% / 30% of the gross quote (the final milestone absorbs any one-cent rounding so the three sum to the quote); effective kept rate = net target ÷ estimated hours. <b>Budget → scope mode:</b> net budget = client budget × (1 − fee %); hours the budget buys = net budget ÷ hourly floor rate; gross budget needed for your estimate = estimated hours × floor rate ÷ (1 − fee %); shortfall or surplus is reported in both hours (estimate − hours bought) and gross dollars (gross needed − budget). The two modes are consistent: quoting a project in mode 1 and feeding that quote into mode 2 returns exactly the estimated hours after contingency and multiplier are accounted for in the floor rate you choose. Results are rounded to the nearest cent for display.</p>
+  <p><b>Fee presets:</b> Upwork charges freelancers a variable service fee of <b>0–15% per contract</b>, set when the contract starts (the 10% preset here is an example — always use the fee shown on your contract). Fiverr charges sellers a <b>20% fee</b> on each order. Both are grossed up by dividing by (1 − fee), because the fee is deducted from the gross amount the client pays.</p>
+  <p>The project price is revenue, not take-home pay. For reference, US self-employment tax for 2026 is <b>15.3% on 92.35% of net earnings</b>, with the Social Security wage base at <b>$184,500</b> and a standard deduction of <b>$16,100</b> for single filers (Rev. Proc. 2025-32) — build that into your floor rate, then use the <a href="/tax-estimator.html">1099 tax estimator</a> to plan set-asides from each payment.</p>
+  <ul>
+    <li>Upwork — <a href="https://www.upwork.com/legal" rel="noopener">Upwork Terms of Service &amp; fee schedule</a> (freelancer service fee 0–15% per contract).</li>
+    <li>Fiverr — <a href="https://www.fiverr.com/terms_of_service" rel="noopener">Fiverr Terms of Service</a> (20% seller fee).</li>
+    <li>IRS — <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="noopener">Self-Employment Tax (Social Security and Medicare Taxes)</a> (15.3% rate; 92.35% factor).</li>
+    <li>Social Security Administration — 2026 Social Security wage base $184,500 (SSA Publication 05-10003, 2026 update).</li>
+    <li>IRS — Rev. Proc. 2025-32, tax inflation adjustments for tax year 2026 (standard deduction $16,100 single).</li>
+  </ul>
+  <p class="verified">Figures verified December 2026 against Upwork, Fiverr, IRS and SSA publications. This calculator gives planning estimates only and is not tax or financial advice. It does not model taxes on the project income (build those into your floor rate), payment-processing fees outside the platform fee you enter, late-payment risk, or the value of portfolio/referral benefits from a discounted project. Multipliers and contingency ranges are planning guidance, not market statistics.</p>
+</section>
+
+<section class="card faq">
+  <h2>Freelance project pricing FAQs</h2>
+  <details><summary>How do I price a freelance project?</summary><p>Start from your hourly floor rate, multiply by your estimated hours, then adjust for complexity or rush work, add a contingency for unknowns, and gross up for any platform fee. The formula is: quote = hours × hourly rate × complexity multiplier × (1 + contingency) ÷ (1 − platform fee). For example, 40 hours at $75/hour with a 1.25 complexity multiplier, 15% contingency and a 10% platform fee gives 40 × $75 × 1.25 × 1.15 ÷ 0.90 = $4,791.67 to quote, of which you keep $4,312.50 after the fee.</p></details>
+  <details><summary>How much contingency should I add to a project price?</summary><p>Contingency covers the unknowns inside a fixed scope: extra revision rounds, unclear requirements, and integration surprises. A common planning range is 10 to 20 percent for well-defined work, and more when requirements are vague. On the worked example (40 hours at $75 with a 1.25 complexity multiplier and a 10% fee), 0% contingency quotes $4,166.67, 10% quotes $4,583.33, 15% quotes $4,791.67 and 20% quotes $5,000.00. Contingency is not padding for scope creep — new scope should be priced as a change order.</p></details>
+  <details><summary>How do I account for Upwork or Fiverr fees in my project price?</summary><p>Divide by (1 minus the fee), do not just add the fee percentage on top. To keep $1,500 after Fiverr's 20% seller fee you must quote $1,500 ÷ 0.80 = $1,875.00; adding 20% instead gives $1,800, which nets only $1,440 after the fee — $60 short. Upwork's freelancer service fee varies per contract between 0% and 15% (set when the contract starts), so use the fee your contract actually shows; this calculator includes a 10% Upwork example preset and a 20% Fiverr preset.</p></details>
+  <details><summary>What multiplier should I use for complex or rush projects?</summary><p>A multiplier prices difficulty and urgency that raw hours do not capture. This calculator offers presets of 1.0 for standard work, 1.25 for complex work (hard problems, many stakeholders, high revision risk) and 1.5 for rush work (compressed deadlines, evening and weekend hours), plus a custom value. On 40 hours at $75/hour with 15% contingency and a 10% fee, standard quotes $3,833.33, complex quotes $4,791.67 and rush quotes $5,750.00. Use one multiplier that reflects the dominant pressure, or combine a custom value if a project is both complex and rushed.</p></details>
+  <details><summary>How much deposit should I ask for on a freelance project?</summary><p>A 50% deposit before work starts is a common structure for fixed-fee projects, with the balance on delivery. On the $4,791.67 worked example, a 50% deposit is $2,395.83. For larger projects, a 30/40/30 milestone split spreads the risk: $1,437.50 to start, $1,916.67 at the midpoint milestone and $1,437.50 on delivery. Whatever structure you choose, tie each payment to a written scope and a defined deliverable, and do not start the next milestone until the previous one is paid.</p></details>
+  <details><summary>What if the client's budget is lower than my project price?</summary><p>Convert the budget into hours before you negotiate. A $3,000 budget at $75/hour with a 10% platform fee nets $2,700, which buys 36 hours — 4 hours short of a 40-hour estimate. Closing that gap takes a gross budget of $3,333.33, which is $333.33 more. Your options are to cut scope to fit 36 hours, raise the budget, phase the work, or walk away. Quietly absorbing the shortfall means working 4 hours free and still carrying the same delivery risk.</p></details>
+  <details><summary>Does the project price include taxes?</summary><p>The project price is revenue, not take-home pay. As a US freelancer you still owe self-employment tax (15.3% on 92.35% of net earnings for 2026) plus income tax on your profit, so the hourly rate you feed into this calculator should already be a floor rate that includes your tax planning — use the hourly rate calculator or salary converter to build one. Then use the 1099 tax estimator to plan what to set aside from each project payment.</p></details>
+</section>
+
+<section class="card">
+  <h2>More free tools for US freelancers</h2>
+  <div class="tools">
+    <a href="/hourly-rate-calculator.html"><b>Hourly Rate Calculator</b><br>Build the floor rate this calculator prices from — income goal, costs, taxes and billable hours.</a>
+    <a href="/day-rate-calculator.html"><b>Day Rate Calculator</b><br>Prefer pricing by the day? Convert your floor rate into day, half-day and weekly rates.</a>
+    <a href="/upwork-fee-calculator.html"><b>Upwork Fee Calculator</b><br>See exactly what Upwork's per-contract fee takes from any amount, forward and reverse.</a>
+    <a href="/fiverr-fee-calculator.html"><b>Fiverr Fee Calculator</b><br>Fiverr's 20% seller fee and buyer fees, forward and reverse.</a>
+    <a href="/income-goal-planner.html"><b>Income Goal Planner</b><br>Plan the revenue, hours and rate behind an annual income target.</a>
+    <a href="/salary-to-freelance-calculator.html"><b>Salary to Freelance Rate Converter</b><br>Coming from a W-2 job? Convert your salary into the floor rate to price from.</a>
+    <a href="/platform-fee-calculator.html"><b>Platform Fee Calculator</b><br>Compare marketplace fees side by side before you choose where to sell.</a>
+    <a href="/freelance-rates-2026-report.html"><b>Freelance Rates 2026 Report</b><br>Data on take-home pay, break-even rates and platform fees.</a>
+  </div>
+</section>
+
+<section class="card">
+  <div class="author">
+    <div class="avatar" aria-hidden="true">GM</div>
+    <div>
+      <h2 style="margin-top:0">Built by Gurdeep Maney</h2>
+      <p style="margin:0">I'm Gurdeep Maney, founder of USA Freelance Calculator — a free, connected toolkit that helps US freelancers price their work, plan taxes and hit income goals. Every calculator here is free, runs live in your browser, and needs no sign-up. <a href="/about.html">More about the toolkit</a>.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>USA Freelance Calculator — free tools for US freelancers. No ads, no sign-up. Figures verified December 2026 against Upwork, Fiverr, IRS and SSA publications. Educational estimates only, not tax or financial advice.</p>
+    <p><a href="/">Home</a> · <a href="/hourly-rate-calculator.html">Hourly Rate Calculator</a> · <a href="/platform-fee-calculator.html">Platform Fee Calculator</a> · <a href="/tax-estimator.html">Tax Estimator</a> · <a href="/income-goal-planner.html">Income Goal Planner</a> · <a href="/budget-planner.html">Budget Planner</a> · <a href="/about.html">About</a> · <a href="https://blog.usafreelancecalculator.com">Blog</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var mode = "price";
+  var $ = function(id){ return document.getElementById(id); };
+  var money = function(n){
+    if (!isFinite(n)) return "—";
+    return "$" + n.toLocaleString("en-US",{minimumFractionDigits:2, maximumFractionDigits:2});
+  };
+  var r2 = function(n){ return Math.round(n * 100) / 100; };
+  var num = function(id){
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  };
+  function setMode(m){
+    mode = m;
+    $("mode-price").setAttribute("aria-pressed", m==="price" ? "true" : "false");
+    $("mode-budget").setAttribute("aria-pressed", m==="budget" ? "true" : "false");
+    $("panel-price").hidden = m !== "price";
+    $("panel-budget").hidden = m !== "budget";
+    calc();
+  }
+  function markPresets(attr, value){
+    var btns = document.querySelectorAll("button[data-" + attr + "]");
+    for (var i = 0; i < btns.length; i++){
+      btns[i].setAttribute("aria-pressed", parseFloat(btns[i].getAttribute("data-" + attr)) === value ? "true" : "false");
+    }
+  }
+  function calcPrice(){
+    var hours = num("hours");
+    var rate = num("rate");
+    var mult = num("mult");
+    var cont = Math.min(100, Math.max(0, num("cont"))) / 100;
+    var fee = Math.min(90, Math.max(0, num("fee"))) / 100;
+    var base = hours * rate;
+    var adjusted = base * mult;
+    var net = adjusted * (1 + cont);
+    var gross = fee < 1 ? net / (1 - fee) : 0;
+    var feeAmt = gross - net;
+    var deposit = gross * 0.5;
+    var m1 = r2(gross * 0.3), m2 = r2(gross * 0.4), m3 = r2(r2(gross) - m1 - m2);
+    var eff = hours > 0 ? net / hours : 0;
+    $("res-quote").textContent = money(gross);
+    $("res-net").textContent = money(net);
+    $("res-deposit").textContent = money(deposit);
+    $("res-price-extra").textContent =
+      "Base " + money(base) + " (" + hours + " hrs × " + money(rate) + "/hr) × " + mult + " multiplier = " + money(adjusted) +
+      ", plus " + (cont*100) + "% contingency = " + money(net) + " to keep. Grossed up for a " + (fee*100) + "% platform fee (÷ " + (1-fee).toFixed(2) + "): quote " + money(gross) +
+      " — the platform takes " + money(feeAmt) + " and you keep " + money(net) + ", an effective " + money(eff) + "/hr over your estimated hours. " +
+      "Milestone split 30/40/30: " + money(m1) + " to start, " + money(m2) + " at the midpoint, " + money(m3) + " on delivery. Balance after deposit: " + money(gross - deposit) + ".";
+  }
+  function calcBudget(){
+    var budget = num("budget");
+    var rate = num("rate2");
+    var fee = Math.min(90, Math.max(0, num("fee2"))) / 100;
+    var est = num("esthours");
+    var net = budget * (1 - fee);
+    var hoursBought = rate > 0 ? net / rate : 0;
+    var grossNeed = fee < 1 ? (est * rate) / (1 - fee) : 0;
+    var gap = grossNeed - budget;
+    var hdiff = est - hoursBought;
+    $("res-bhours").textContent = hoursBought.toFixed(2) + " hrs";
+    $("res-bnet").textContent = money(net);
+    $("res-bneed").textContent = money(grossNeed);
+    var verdict;
+    if (Math.abs(hdiff) < 0.005){
+      verdict = "The budget exactly covers your " + est + "-hour estimate at " + money(rate) + "/hr — no shortfall, no surplus.";
+    } else if (hdiff > 0){
+      verdict = "Shortfall: the budget buys " + hoursBought.toFixed(2) + " hours but the scope needs " + est + " — you are " + hdiff.toFixed(2) + " hours short, which takes " + money(gap) + " more gross budget (" + money(grossNeed) + " total). Cut scope to " + hoursBought.toFixed(2) + " hours, phase the rest, or raise the budget — do not absorb the gap unpaid.";
+    } else {
+      verdict = "Surplus: the budget buys " + hoursBought.toFixed(2) + " hours against a " + est + "-hour estimate — " + Math.abs(hdiff).toFixed(2) + " hours (" + money(Math.abs(gap)) + " gross) to spare. You can add scope, build in extra revision rounds, or bank the margin as contingency.";
+    }
+    $("res-budget-extra").textContent =
+      "After a " + (fee*100) + "% platform fee you keep " + money(net) + " of the " + money(budget) + " budget (fee: " + money(budget - net) + "). At " + money(rate) + "/hr that buys " + hoursBought.toFixed(2) + " hours. " + verdict;
+  }
+  function calc(){ if (mode === "price") calcPrice(); else calcBudget(); }
+  ["hours","rate","mult","cont","fee","budget","rate2","fee2","esthours"].forEach(function(id){
+    $(id).addEventListener("input", calc);
+  });
+  $("hours").addEventListener("input", function(){ $("hoursRange").value = $("hours").value; });
+  $("hoursRange").addEventListener("input", function(){ $("hours").value = $("hoursRange").value; calc(); });
+  $("mult").addEventListener("input", function(){ markPresets("mult", parseFloat($("mult").value)); });
+  $("fee").addEventListener("input", function(){ markPresets("fee", parseFloat($("fee").value)); });
+  $("fee2").addEventListener("input", function(){ markPresets("fee2", parseFloat($("fee2").value)); });
+  var wire = function(attr, inputId){
+    var btns = document.querySelectorAll("button[data-" + attr + "]");
+    for (var i = 0; i < btns.length; i++){
+      (function(btn){
+        btn.addEventListener("click", function(){
+          $(inputId).value = btn.getAttribute("data-" + attr);
+          markPresets(attr, parseFloat(btn.getAttribute("data-" + attr)));
+          calc();
+        });
+      })(btns[i]);
+    }
+  };
+  wire("mult", "mult"); wire("fee", "fee"); wire("fee2", "fee2");
+  $("mode-price").addEventListener("click", function(){ setMode("price"); });
+  $("mode-budget").addEventListener("click", function(){ setMode("budget"); });
+  calc();
+})();
+</script>
+</body>
+</html>
