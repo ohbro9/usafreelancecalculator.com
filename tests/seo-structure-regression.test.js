@@ -374,11 +374,11 @@ check('tax FAQ scopes the 2026 QBI minimum and distinguishes it from a refund', 
   assert.match(text, /deduction from taxable income, not a \$400 tax credit or refund/);
   assert.match(text, /one business and excludes QBI loss carryovers/);
 });
-check('tax FAQ distinguishes 2027 filing from unsupported 2027 income', () => {
+check('tax FAQ distinguishes filing in 2027 from planning for tax year 2027', () => {
   const text = normalizeText(taxFAQ);
   assert.match(text, /Which tax year should I choose when filing in 2027\?/);
   assert.match(text, /Choose 2026.*income earned during 2026.*return filed in 2027/);
-  assert.match(text, /does not estimate taxes on income earned during 2027/);
+  assert.match(text, /Select 2027 Planning.*income earned during 2027.*return filed in 2028/);
 });
 check('tax FAQ links its recommended cash-planning destination', () => {
   assert.match(taxFAQ, /href="budget-planner\.html">Budget Planner<\/a>/);
