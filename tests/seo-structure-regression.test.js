@@ -55,21 +55,21 @@ const pageSpecs = [
     key: 'home',
     path: 'index.html',
     canonical: `${SITE}/`,
-    title: 'Freelance Calculator for US Freelancers | 5 Connected Tools',
-    h1: '5 Connected Freelance Calculators for Rates, Fees, Taxes, Goals & Budgeting',
+    title: 'Freelance Calculator for US Freelancers | 5 Free Tools',
+    h1: 'Freelance Calculator for US Freelancers: 5 Connected Tools',
   },
   {
     key: 'budget',
     path: 'budget-planner.html',
     canonical: `${SITE}/budget-planner.html`,
-    title: 'Freelance Budget Calculator for Irregular Income | Free Tool',
+    title: 'Freelance Budget Calculator: Irregular Income & Runway',
     h1: 'Freelance Budget Calculator',
   },
   {
     key: 'hourly',
     path: 'hourly-rate-calculator.html',
     canonical: `${SITE}/hourly-rate-calculator.html`,
-    title: 'Freelance Hourly Rate Calculator | Calculate What to Charge',
+    title: 'Freelance Hourly Rate Calculator (2026) | USAFC',
     h1: 'Freelance Hourly Rate Calculator',
   },
   {
@@ -83,14 +83,14 @@ const pageSpecs = [
     key: 'tax',
     path: 'tax-estimator.html',
     canonical: `${SITE}/tax-estimator.html`,
-    title: 'Freelance Tax Calculator 2026 | Estimate Taxes & Take-Home',
-    h1: 'Freelance Tax Calculator for US Freelancers',
+    title: '1099 Tax Calculator 2026: SE Tax + Quarterly Payments',
+    h1: '1099 Tax Calculator 2026',
   },
   {
     key: 'income',
     path: 'income-goal-planner.html',
     canonical: `${SITE}/income-goal-planner.html`,
-    title: 'Freelance Income Goal Calculator | Find Your Required Rate',
+    title: 'Freelance Income Goal Calculator | USAFC',
     h1: 'Freelance Income Goal Calculator',
   },
 ];
@@ -130,8 +130,11 @@ check('home and hourly H1 are distinct', () => {
 const homeHtml = pages.get('home').html;
 check('home description owns five-tool hub intent', () => {
   const description = metaContent(homeHtml, 'description');
-  assert.match(description, /5\s+connected/i);
+  assert.match(description, /freelance calculator toolkit/i);
   assert.match(description, /US\s+freelancers/i);
+  for (const tool of [/hourly rate/i, /Upwork\/Fiverr fees/i, /1099 taxes/i, /income goals/i, /budget/i]) {
+    assert.match(description, tool);
+  }
 });
 check('home includes all five calculator links', () => {
   for (const href of [
@@ -266,13 +269,13 @@ check('platform links official PeoplePerHour source', () => {
   assert.ok(platformHtml.includes('https://support.peopleperhour.com/hc/en-us/articles/205218337-Freelancer-commission-fees'));
 });
 
-check('platform description matches the approved P1 snippet exactly', () => {
+check('platform description matches the current SEO snippet exactly', () => {
   const descriptionTags = Array.from(platformHtml.matchAll(/<meta\b[^>]*>/gi), ([tag]) => parseAttrs(tag))
     .filter(attrs => (attrs.name || '').toLowerCase() === 'description');
   assert.equal(descriptionTags.length, 1, 'platform page has exactly one SEO meta description');
   assert.equal(
     descriptionTags[0].content,
-    'Compare Upwork, Fiverr or custom fees. See what you keep before tax or work backward from a target payout. Free, no signup. PDF/PNG export.'
+    'See what you keep after Upwork, Fiverr &amp; payout fees — or reverse-calculate what to charge. Free freelance platform fee calculator, updated 2026.'
   );
 });
 check('platform supporting heading: how it works', () => {
@@ -300,8 +303,9 @@ check('tax description owns 2026 freelancer tax intent', () => {
   const description = metaContent(taxHtml, 'description');
   assert.match(description, /2026/);
   assert.match(description, /self-employment/i);
+  assert.match(description, /federal income tax/i);
   assert.match(description, /quarterly/i);
-  assert.match(description, /take-home/i);
+  assert.match(description, /1099/i);
 });
 check('tax supporting heading: how it works', () => {
   assert.match(taxHtml, /<h2\b[^>]*>[^<]*How (?:the )?Freelance Tax Calculator Works[^<]*<\/h2>/i);
@@ -434,12 +438,10 @@ check('income links to related calculators', () => {
   }
 });
 
-function propertyMetaContent(html, property) {
-  for (const match of html.matchAll(/<meta\b[^>]*>/gi)) {
-    const attrs = parseAttrs(match[0]);
-    if ((attrs.property || '').toLowerCase() === property.toLowerCase()) return normalizeText(attrs.content || '');
-  }
-  return '';
+function propertyMetaContents(html, property) {
+  return Array.from(html.matchAll(/<meta\b[^>]*>/gi), ([tag]) => parseAttrs(tag))
+    .filter(attrs => (attrs.property || '').toLowerCase() === property.toLowerCase())
+    .map(attrs => normalizeText(attrs.content || ''));
 }
 
 const socialSpecs = [
@@ -448,9 +450,9 @@ const socialSpecs = [
 ];
 for (const item of socialSpecs) {
   check(`${item.key} social metadata`, () => {
-    assert.equal(propertyMetaContent(item.html, 'og:title'), item.title);
-    assert.ok(propertyMetaContent(item.html, 'og:description').length > 0, 'og:description is present');
-    assert.equal(propertyMetaContent(item.html, 'og:url'), item.canonical);
+    assert.deepEqual(propertyMetaContents(item.html, 'og:title'), [item.title]);
+    assert.ok(propertyMetaContents(item.html, 'og:description')[0], 'og:description is present');
+    assert.deepEqual(propertyMetaContents(item.html, 'og:url'), [item.canonical]);
     assert.ok(metaContent(item.html, 'twitter:card').length > 0, 'twitter:card is present');
     assert.equal(metaContent(item.html, 'twitter:title'), item.title);
     assert.ok(metaContent(item.html, 'twitter:description').length > 0, 'twitter:description is present');
