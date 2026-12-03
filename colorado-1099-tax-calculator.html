@@ -126,6 +126,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
+.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
   <script defer src="/assets/js/site-analytics.js"></script>
 </head>
@@ -187,22 +188,27 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
+  </div>
 
   <h3>Payment schedule</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Colorado (DR 0104EP)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Colorado (DR 0104EP)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
+  </div>
   <p class="hint">Federal and Colorado estimates share the same four due dates. Colorado estimates are required if you expect to owe more than $1,000 of Colorado tax after withholding and credits; your payments plus withholding must reach the smaller of 70% of this year's Colorado tax or 100% of last year's (110% if last year's federal AGI was over $150,000; last year must have been a 12-month year with a Colorado return filed). Underpayment is penalized per installment on Form DR 0204 at the 8% discounted rate for 2026. The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in. Denver's occupational privilege tax is filed separately with the Denver Treasury and is not part of the Colorado quarterly payment.</p>
 </section>
 
 <section class="card">
   <h2>Colorado tax at a glance (single filer, no W-2 income, outside Denver)</h2>
   <p>Same calculator, six profit levels. Colorado tax is 4.40% of federal taxable income — watch the Colorado effective rate climb from 1.73% of profit at $30,000 toward the 4.40% headline as the federal standard deduction dilutes, while the federal layer does most of the damage at every level:</p>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Colorado tax, Combined total">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Colorado tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">CO quarterly</th></tr></thead>
     <tbody>
@@ -214,6 +220,7 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$9,640.99</td><td class="num">$86,064.50</td><td class="num">34.43%</td><td class="num">$2,410.25</td></tr>
     </tbody>
   </table>
+  </div>
   <p>Three patterns matter. First, the federal layer dominates at every level — at $75,000 it is $17,101.47 of the $19,459.94 total — because the 15.3% self-employment tax applies from the first dollar. Second, Colorado's base does quiet work: because the state taxes federal taxable income, the $16,100 federal standard deduction shelters Colorado tax as well, so state tax is $0 until single-filer profit passes roughly $17,324 and the state's effective rate is only 1.73% of profit at $30,000 and 3.14% at $75,000. Third, Colorado sits mid-pack among the states compared here: California's 1–2% starter brackets and $153 exemption credit win at low incomes ($222.09 at $30,000 against Colorado's $518.34) before Colorado's flat rate on a sheltered base pulls ahead above about $64,360 of profit; North Carolina (3.99% on a wider base) undercuts Colorado above about $52,400 of profit and Pennsylvania (3.07% from the first dollar) above about $69,509. Arizona, at 2.5% on the same base, is cheaper at every income; Georgia and Illinois are dearer at every income. Note the estimates switch: at $30,000 of profit, Colorado tax of $518.34 is under the $1,000 trigger, so no Colorado estimates are required — they switch on at roughly $41,779 of profit, and the quarterly column is shown for planning throughout.</p>
 </section>
 
