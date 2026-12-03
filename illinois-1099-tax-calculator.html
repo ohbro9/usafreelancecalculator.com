@@ -127,6 +127,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
+.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
   <script defer src="/assets/js/site-analytics.js"></script>
 </head>
@@ -186,22 +187,27 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
+  </div>
 
   <h3>Payment schedule</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Illinois (IL-1040-ES)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Illinois (IL-1040-ES)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
+  </div>
   <p class="hint">Federal and Illinois estimates share the same four due dates. Illinois estimates are required when your expected Illinois tax exceeds $1,000 after withholding and credits. Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>Illinois tax at a glance (single filer, no dependents, no W-2 income)</h2>
   <p>Same calculator, six profit levels. Illinois tax is 4.95% of federal AGI minus one $2,925 exemption — note how the Illinois effective rate creeps toward 4.95% as income rises and the exemption dilutes, while the combined rate is driven mostly by the federal layer:</p>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Illinois tax, Combined total">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Illinois tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">Illinois quarterly</th></tr></thead>
     <tbody>
@@ -213,6 +219,7 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$11,498.27</td><td class="num">$87,921.78</td><td class="num">35.17%</td><td class="num">$2,874.57</td></tr>
     </tbody>
   </table>
+  </div>
   <p>Three patterns matter. First, the federal layer dominates at every level — at $75,000 it is $17,101.47 of the $20,406.91 total — because the 15.3% self-employment tax applies from the first dollar. Second, Illinois's flat rate is deceptive at the bottom: with no standard deduction, Illinois takes $1,235.30 at $30,000 of profit where California takes $222.09, and the two states do not cross until roughly $87,000 of profit (at $250,000 Illinois is $7,506.71 cheaper). Third, the $250,000 row still includes the $2,925 exemption: the cliff is measured on federal AGI, which the half-SE deduction holds to $235,213.31 at that profit. The exemption survives until profit passes roughly $265,000 — see Example 4.</p>
 </section>
 
