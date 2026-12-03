@@ -74,8 +74,14 @@ test('direct visits and invalid referrers do not break analytics initialization'
   }
 });
 
-test('every published HTML page can load the shared analytics script', () => {
-  const pages = fs.readdirSync(root).filter(name => name.endsWith('.html'));
+test('the widget for third-party embeds does not load website analytics', () => {
+  const html = fs.readFileSync(path.join(root, 'embed-hourly-calculator.html'), 'utf8');
+  assert.doesNotMatch(html, /site-analytics\.js/);
+});
+
+test('every published website page outside the embed widget can load the shared analytics script', () => {
+  const pages = fs.readdirSync(root)
+    .filter(name => name.endsWith('.html') && name !== 'embed-hourly-calculator.html');
   pages.push('app/index.html');
   for (const relative of pages) {
     const html = fs.readFileSync(path.join(root, relative), 'utf8');
