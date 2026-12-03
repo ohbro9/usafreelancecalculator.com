@@ -265,3 +265,82 @@ test('money grammar rejects malformed prior-year tax and non-decimal blur conver
   assert.equal(parse('0'),0);assert.equal(parse('1,000.50'),1000.5);
   assert.equal(tax.getQuarterlyPlan({currentYearTax:30000,withholding:0,status:'single',mode:'safe_harbor',priorYearEligible:true,priorYearTotalTax:'0x0',priorYearAGI:'0'}).annualTarget,27000);
 });
+
+test('2027 official bracket endpoints and base standard deductions', () => {
+  // Rev. Proc. 2026-35 §3.01 Tables 1–3 and §3.15(1).
+  const fixtures = [
+    ['single', 16600, [12800, 52025, 109125, 208325, 264550, 661375], 199237.75],
+    ['mfj', 33200, [25600, 104050, 218250, 416650, 529100, 793650], 213290.50],
+    ['hoh', 24925, [18250, 69650, 109100, 208300, 264550, 661350], 197360],
+  ];
+  const rules = tax.TAX[2027];
+  for (const [status, deduction, thresholds, topBaseTax] of fixtures) {
+    assert.equal(rules.stdDed[status], deduction);
+    assert.deepEqual(Array.from(rules.brackets[status].slice(0, -1), row => row[0]), thresholds);
+    near(helper('marginalTax')(thresholds.at(-1), rules.brackets[status]), topBaseTax, status);
+  }
+});
+
+test('2027 Schedule SE shares the SSA wage cap with owner wages only', () => {
+  const calc = helper('getSelfEmploymentTax');
+  const rules = tax.TAX[2027].SE;
+  const single = calc(20000, 190000, 190000, 'single', rules);
+  near(single.seStandard, 820.83, '$285.20 Social Security plus $535.63 Medicare');
+  near(single.amedTax, 76.23, '$8,470 of combined earnings above $200,000');
+  near(single.halfSE, 410.415, 'deductible half excludes Additional Medicare');
+  const joint = calc(20000, 0, 240000, 'mfj', rules);
+  near(joint.seStandard, 2825.91, 'spouse wages do not use the owner cap');
+  near(joint.amedTax, 76.23, 'spouse wages count for Additional Medicare');
+});
+
+test('2027 QBI threshold, phase-in and indexed active minimum are independent of brackets', () => {
+  // Rev. Proc. 2026-35 §3.28 uses $208,300 for Single and HoH.
+  for (const status of ['single', 'hoh', 'mfj']) {
+    const [threshold, range] = status === 'mfj' ? [416600, 150000] : [208300, 75000];
+    const limits = tax.getQBIThresholds(2027, status);
+    assert.deepEqual([limits.threshold, limits.phaseRange], [threshold, range]);
+    const base = {year: 2027, status, qbiBase: 200000, wages: 40000, businessType: 'general'};
+    near(tax.getQBIDeduction({...base, taxableBeforeQBI: threshold}).deduction, 40000, 'at threshold');
+    near(tax.getQBIDeduction({...base, taxableBeforeQBI: threshold + range / 2}).deduction, 30000, 'halfway in');
+    near(tax.getQBIDeduction({...base, taxableBeforeQBI: threshold + range}).deduction, 20000, 'fully phased in');
+  }
+  const active = {year: 2027, status: 'single', taxableBeforeQBI: 10000, materiallyParticipates: true};
+  near(tax.getQBIDeduction({...active, qbiBase: 1029}).deduction, 205.80, 'below indexed minimum');
+  assert.equal(tax.getQBIDeduction({...active, qbiBase: 1030}).deduction, 415);
+  assert.equal(tax.getQBIDeduction({...active, qbiBase: 1030, materiallyParticipates: false}).deduction, 206);
+});
+
+test('2027 child credit and refund caps retain the ordinary earned-income limit and phaseout', () => {
+  const context = {year: 2027, status: 'single', totalDependents: 1, otherDependents: 0, phaseoutBase: 60000};
+  const full = tax.getDependentTaxCredits({...context, federalBeforeCredits: 3000, earnedIncome: 60000});
+  assert.equal(full.nonrefundableCTC, 2300);
+  assert.equal(full.federalTaxAfterCredits, 700);
+  const capped = tax.getDependentTaxCredits({...context, federalBeforeCredits: 0, earnedIncome: 15000});
+  assert.equal(capped.actcEstimate, 1800);
+  const incomeLimited = tax.getDependentTaxCredits({...context, federalBeforeCredits: 0, earnedIncome: 10000});
+  assert.equal(incomeLimited.actcEstimate, 1125);
+  const phased = tax.getDependentTaxCredits({...context, phaseoutBase: 200001, federalBeforeCredits: 3000, earnedIncome: 60000});
+  assert.equal(phased.nonrefundableCTC, 2250);
+});
+
+test('2027 models statutory SALT and charity amounts, section 68 and retirement limits', () => {
+  assert.equal(tax.getSALTLimit(2027, 'single', 510050), 40804);
+  assert.equal(tax.getSALTLimit(2027, 'mfj', 520050), 37804);
+  assert.equal(tax.getSALTLimit(2027, 'hoh', 700000), 10000);
+  const itemized = tax.getItemizedDeduction({year: 2027, status: 'single', charity: 2000, agiProxy: 100000});
+  assert.equal(itemized.charityDeduction, 1500);
+  assert.equal(tax.getUsedDeduction({year: 2027, status: 'mfj', standardDeduction: 33200, qualifyingCashGifts: 3000}).usedDeduction, 35200);
+  const reduce = helper('getSection68Reduction');
+  near(reduce({year: 2027, status: 'hoh', itemizedTotal: 10000, agi: 665050}), 200, 'HoH top bracket');
+  assert.equal(reduce({year: 2027, status: 'single', itemizedTotal: 10000, agi: 661375}), 0);
+  assert.equal(helper('getRetirementMax')('401k', 2027), 25500);
+  assert.equal(helper('getRetirementMax')('sep', 2027), 75000);
+});
+
+test('2027 projected installments follow the statutory calendar and 2028 federal holiday', () => {
+  assert.deepEqual(Array.from(helper('getQuarterlyDates')(2027)), [
+    'Apr 15, 2027', 'Jun 15, 2027', 'Sep 15, 2027', 'Jan 18, 2028',
+  ]);
+  const plan = tax.getQuarterlyPlan({currentYearTax: 30000, withholding: 5000, priorYearTotalTax: 20000, priorYearAGI: 150001, priorYearEligible: true, status: 'single'});
+  assert.equal(plan.quarterly, 4250);
+});

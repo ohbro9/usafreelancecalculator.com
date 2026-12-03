@@ -577,6 +577,155 @@ test('review: section 68 desktop and mobile exports remain readable native files
     if(process.env.TAX_ARTIFACT_DIR)await page.screenshot({path:path.join(process.env.TAX_ARTIFACT_DIR,`section68-${profile}.png`),fullPage:true});
   }
 });
+
+test('2027 Planning uses independent low and middle income examples in every offered filing status', async page => {
+  await page.setViewportSize({width:360,height:800});
+  assert.equal(await page.locator('#yr2026').getAttribute('aria-pressed'), 'true');
+  await page.getByRole('button', {name:'2027 Planning',exact:true}).click();
+  assert.match(await page.locator('#taxYearContext').innerText(), /2027 income.*filed in 2028/);
+  await page.locator('#incomeInput').fill('100000');
+  await page.locator('#expInput').fill('20000');
+  for (const [status, federalTax] of [['single',5287.82528],['mfj',3438.22528],['hoh',4379.62528]]) {
+    await page.locator('#filingStatus').selectOption(status);
+    await frames(page);
+    const result = await page.evaluate(() => window._lastResult);
+    assert.equal(result.year,2027);
+    near(result.seStandard,11303.64); // $80,000 × 92.35% × 15.3%.
+    near(result.federalTax,federalTax);
+    near(result.totalTax,11303.64 + federalTax);
+  }
+  // Focus first so the existing currency unformatting runs before replacing the value.
+  await page.locator('#incomeInput').focus();
+  await page.locator('#incomeInput').fill('15000');
+  await page.locator('#expInput').focus();
+  await page.locator('#expInput').fill('0');
+  await page.evaluate(() => {
+    document.getElementById('dependentsInput').value = '1';
+    calculate();
+  });
+  const low = await page.evaluate(() => window._lastResult);
+  assert.equal(low.federalTax,0);
+  near(low.seStandard,2119.4325);
+  near(low.actcEstimate,1716.0425625); // 15% × ($15,000 − half SE − $2,500).
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),true);
+});
+
+test('2027 Planning persists and uses 2026 prior-return inputs without taking 2025 amounts', async page => {
+  await seed(page);
+  await page.evaluate(() => {
+    document.getElementById('priorYearTaxInput').value = '5000';
+    document.getElementById('priorYearAGIInput').value = '50000';
+    document.getElementById('priorYearEligibleInput').checked = true;
+    document.getElementById('quarterlyModeInput').value = 'safe_harbor';
+    calculate();
+  });
+  assert.equal(await page.evaluate(() => window._lastResult.quarterly),1250);
+  await page.locator('#yr2027').click();
+  await frames(page);
+  assert.equal(await page.locator('#priorYearReference').textContent(),'2026');
+  assert.equal(await page.locator('#priorYearTaxInput').inputValue(),'');
+  assert.equal(await page.locator('#priorYearEligibleInput').isChecked(),false);
+  await page.evaluate(() => {
+    document.getElementById('priorYearTaxInput').value = '6000';
+    document.getElementById('priorYearAGIInput').value = '160000';
+    document.getElementById('priorYearEligibleInput').checked = true;
+    scheduleCalc();
+  });
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('fte_v1_state'))?.priorYearTotalTax === '6000');
+  await page.reload({waitUntil:'domcontentloaded'});
+  assert.equal(await page.locator('#yr2027').getAttribute('aria-pressed'),'true');
+  near(await page.evaluate(() => window._lastResult.quarterly),1650);
+  await page.locator('#yr2026').click();
+  await frames(page);
+  assert.equal(await page.evaluate(() => window._lastResult.quarterly),1250);
+  await page.locator('#yr2027').click();
+  await frames(page);
+  near(await page.evaluate(() => window._lastResult.quarterly),1650);
+  await page.evaluate(() => resetAll());
+  await page.locator('#yr2027').click();
+  assert.equal(await page.locator('#priorYearTaxInput').inputValue(),'');
+  assert.equal(await page.locator('#priorYearEligibleInput').isChecked(),false);
+});
+
+test('2027 Planning selection is explicit and stale saved years fall back to 2026', async page => {
+  await page.evaluate(() => localStorage.setItem('fte_v1_state', JSON.stringify({
+    year: 2028, incomeInput: '100000', quarterlyMode: 'safe_harbor',
+    priorYearTotalTax: '1000', priorYearAGI: '10000', priorYearEligible: true,
+  })));
+  await page.reload({waitUntil:'domcontentloaded'});
+  assert.equal(await page.locator('#yr2026').getAttribute('aria-pressed'),'true');
+  const r = await page.evaluate(() => window._lastResult);
+  assert.equal(r.year,2026);
+  assert.equal(r.incomeAnnual,100000);
+  assert.equal(r.quarterlyPriorYearRequired,null);
+});
+
+test('2027 Planning handoff retains gross provenance and the estimator tax year', async page => {
+  await page.locator('#yr2027').click();
+  await page.waitForFunction(() => JSON.parse(localStorage.getItem('fte_v1_state'))?.year === 2027);
+  // A new Platform Fees amount updates income while the estimator retains the user's year.
+  await seedIncomingHandoff(page, {period:'year', kind:'pre_tax_after_fees'});
+  const {result} = await assertImportedIncome(page,48000);
+  assert.equal(result.year,2027);
+  await Promise.all([
+    page.waitForURL('**/income-goal-planner.html#goalInputCard'),
+    page.locator('#sntNextBtn').click(),
+  ]);
+  const session = await page.evaluate(() => UFCToolkit.readSession());
+  assert.equal(session.assumptions.taxYear,2027);
+  assert.equal(session.assumptions.taxPlanning,true);
+  assert.equal(session.handoff.kind,'pre_tax_after_fees');
+  assert.equal(session.normalized.annualPreTaxAfterFees,48000);
+  near(session.normalized.annualTaxEstimate,result.totalTax);
+});
+
+test('2027 Planning copy and native reports show the correct year and projected Q4', async page => {
+  await seed(page,80000);
+  await mockCopy(page);
+  const copy = await page.evaluate(() => {
+    setYear(2027);
+    copySummary(); // Same frame as the year change.
+    return window.copiedText;
+  });
+  const projectedDates = /PROJECTED FEDERAL PAYMENT DATES[\s\S]*Jan 18, 2028/i;
+  assert.match(copy,/2027 Planning/);
+  assert.match(copy,projectedDates);
+  assert.doesNotMatch(copy,/Jan 15, 2027/);
+  assert.equal(await page.locator('#qtrD4').textContent(),'Jan 18, 2028');
+  assert.match(await page.locator('#qtrNote').textContent(),/2027 Form 1040-ES when published/);
+  if (!process.env.TAX_EXPORT_LIB_DIR) return false;
+  await page.addScriptTag({path:path.join(process.env.TAX_EXPORT_LIB_DIR,'jspdf/dist/jspdf.umd.min.js')});
+  await page.addScriptTag({path:path.join(process.env.TAX_EXPORT_LIB_DIR,'html2canvas/dist/html2canvas.min.js')});
+  await page.evaluate(() => {
+    const render = window.html2canvas;
+    window.html2canvas = (element, options) => {
+      window.actualPDFText = element.innerText;
+      return render(element, options);
+    };
+    const fillText = CanvasRenderingContext2D.prototype.fillText;
+    window.actualPNGText = [];
+    CanvasRenderingContext2D.prototype.fillText = function(text, ...args) {
+      window.actualPNGText.push(text);
+      return fillText.call(this, text, ...args);
+    };
+  });
+  for (const [kind, extension, filename, magic] of [
+    ['Image','png','tax-estimate-2027.png','89504e470d0a1a0a'],
+    ['PDF','pdf','tax-estimate-2027-annual.pdf','255044462d'],
+  ]) {
+    const download = page.waitForEvent('download');
+    await page.evaluate(kind => window['download'+kind](),kind);
+    const artifact = await download;
+    assert.equal(artifact.suggestedFilename(),filename);
+    const data = fs.readFileSync(await artifact.path());
+    assert.equal(data.subarray(0,magic.length / 2).toString('hex'),magic);
+    if (process.env.TAX_ARTIFACT_DIR) await artifact.saveAs(path.join(process.env.TAX_ARTIFACT_DIR,filename));
+    const reportText = await page.evaluate(extension => extension === 'png' ? window.actualPNGText.join('\n') : window.actualPDFText,extension);
+    assert.match(reportText,/2027 Planning/i);
+    assert.match(reportText,projectedDates);
+    assert.doesNotMatch(reportText,/Jan 15, 2027/);
+  }
+});
 (async () => {
   const server = http.createServer((req,res) => {
     const file = path.resolve(root, '.' + new URL(req.url,'http://localhost').pathname);
