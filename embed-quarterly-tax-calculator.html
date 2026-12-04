@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quarterly Tax Calculator 2026 (Free Embed) | USA Freelance Calculator</title>
+<meta name="description" content="Free embeddable quarterly tax calculator for freelancers: 2026 federal + self-employment tax, quarterly payment and penalty-safe minimum. No signup, runs in your browser.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f4f6fb;color:#17203a;line-height:1.5;padding:16px}
+  .wrap{max-width:560px;margin:0 auto}
+  .card{background:#fff;border:1px solid #e2e8f5;border-radius:16px;padding:22px;box-shadow:0 6px 24px rgba(23,32,58,.07)}
+  h1{font-size:20px;line-height:1.25;margin-bottom:6px}
+  .sub{font-size:13.5px;color:#5b6b8c;margin-bottom:16px}
+  label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+  .hint{font-weight:400;color:#8494b3;font-size:12px}
+  input[type=number],select{width:100%;padding:10px 12px;border:1px solid #cfdaef;border-radius:10px;font-size:15px;background:#fbfcff}
+  input[type=number]:focus,select:focus{outline:2px solid #2f6bff;border-color:#2f6bff}
+  input[type=range]{width:100%}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .result{background:linear-gradient(135deg,#123a8f,#2f6bff);color:#fff;border-radius:14px;padding:18px;margin-top:18px;text-align:center}
+  .result .rate{font-size:34px;font-weight:800;line-height:1.1}
+  .result .day{font-size:14px;opacity:.92;margin-top:4px}
+  .result .gross{font-size:12.5px;opacity:.85;margin-top:8px}
+  .lines{margin-top:14px;font-size:13.5px}
+  .lines .row{display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px dashed #e2e8f5}
+  .lines .row b{font-variant-numeric:tabular-nums}
+  .bar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:12px;background:#e8edf7}
+  .bar .keep{background:#22c55e}
+  .bar .fee{background:#f97316}
+  .bar-label{font-size:12px;color:#5b6b8c;text-align:center;margin-top:6px}
+  .modes{display:flex;gap:8px;margin-bottom:4px}
+  .modes button{flex:1;background:#eef2fb;color:#17203a;border:1px solid #cfdaef}
+  .modes button[aria-pressed="true"]{background:#2f6bff;color:#fff;border-color:#2f6bff}
+  .radio-row{display:flex;gap:14px;font-size:13.5px;margin-top:4px}
+  .radio-row label{display:flex;gap:5px;align-items:center;font-weight:500;margin:0}
+  .attr{font-size:12px;color:#8494b3;text-align:center;margin-top:12px}
+  .attr a{color:#2f6bff;text-decoration:none;font-weight:600}
+  .embed-box{margin-top:18px}
+  .embed-box h2{font-size:16px;margin-bottom:6px}
+  .embed-box p{font-size:13.5px;color:#5b6b8c;margin-bottom:10px}
+  textarea{width:100%;height:110px;padding:10px;border:1px solid #cfdaef;border-radius:10px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;background:#0f1730;color:#dbe7ff}
+  button{background:#2f6bff;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:14px;font-weight:700;cursor:pointer;margin-top:10px}
+  button:active{transform:translateY(1px)}
+  .note{font-size:12px;color:#8494b3;margin-top:14px}
+  @media(max-width:480px){.grid{grid-template-columns:1fr}.result .rate{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Quarterly Tax Calculator 2026</h1>
+    <p class="sub">Estimate your federal + self-employment tax and the quarterly payment to stay penalty-safe. Free, no signup, calculated live in your browser.</p>
+
+    <div class="grid">
+      <div>
+        <label for="year">Tax year</label>
+        <select id="year">
+          <option value="2026" selected>2026 (Q4 due Jan 15, 2027)</option>
+          <option value="2027">2027</option>
+        </select>
+      </div>
+      <div>
+        <label>Filing status</label>
+        <div class="radio-row">
+          <label><input type="radio" name="status" value="single" checked> Single</label>
+          <label><input type="radio" name="status" value="mfj"> Married</label>
+          <label><input type="radio" name="status" value="hoh"> Head of household</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <label for="gross">Gross freelance income <span class="hint">($ for the year)</span></label>
+        <input type="number" id="gross" value="60000" min="0" step="500">
+      </div>
+      <div>
+        <label for="expenses">Business expenses <span class="hint">($ deductible)</span></label>
+        <input type="number" id="expenses" value="0" min="0" step="500">
+      </div>
+    </div>
+
+    <div class="result" aria-live="polite">
+      <div class="rate" id="quarterlyOut">$3,247.27</div>
+      <div class="day" id="quarterlySub">per quarter — your full estimate</div>
+      <div class="gross" id="deadlineOut">Next deadline: Fri, Jan 15, 2027 (4th payment, tax year 2026)</div>
+    </div>
+
+    <div class="lines">
+      <div class="row"><span>Net self-employment profit</span><b id="netOut">$60,000.00</b></div>
+      <div class="row"><span>Self-employment tax (15.3% on 92.35%)</span><b id="seOut">$8,477.73</b></div>
+      <div class="row"><span>Federal income tax</span><b id="incOut">$4,511.34</b></div>
+      <div class="row"><span>Total estimated tax</span><b id="totalOut">$12,989.07</b></div>
+      <div class="row"><span>Penalty-safe minimum (90% of this year's tax)</span><b id="harborOut">$2,922.54 / quarter</b></div>
+    </div>
+
+    <p class="attr">Calculator by <a href="https://usafreelancecalculator.com/quarterly-tax-calculator.html" target="_blank" rel="noopener">USA Freelance Calculator</a> — free tools for US freelancers</p>
+  </div>
+
+  <div class="card embed-box" id="embedSection">
+    <h2>Embed this calculator free</h2>
+    <p>Bloggers and site owners: add this calculator to your page with one snippet. It is free, needs no signup, and updates live. Please keep the attribution link so readers can find the full toolkit.</p>
+    <textarea id="snippet" readonly>&lt;iframe src="https://usafreelancecalculator.com/embed-quarterly-tax-calculator.html" width="100%" height="640" style="border:0;max-width:560px" loading="lazy" title="Quarterly Tax Calculator 2026"&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href="https://usafreelancecalculator.com/quarterly-tax-calculator.html"&gt;USA Freelance Calculator&lt;/a&gt;&lt;/p&gt;</textarea>
+    <button id="copyBtn" type="button">Copy embed code</button>
+    <p class="note">How it works: self-employment tax is 15.3% (12.4% Social Security up to the wage base + 2.9% Medicare) on 92.35% of net profit; half of it is deducted before federal income tax. The penalty-safe minimum is 90% of this year's tax. Planning estimate only — not tax advice. For W-2 withholding, prior-year safe harbors and the full payment schedule, use the <a href="https://usafreelancecalculator.com/quarterly-tax-calculator.html">complete Quarterly Tax Calculator</a>.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+/*CALC-BEGIN*/
+var TAX_DATA = {
+  2026: {
+    std: {single:16100, mfj:32200, hoh:24150},
+    wageBase: 184500,
+    brackets: {
+      single: [[0.10,12400],[0.12,50400],[0.22,105700],[0.24,201775],[0.32,256225],[0.35,640600],[0.37,Infinity]],
+      mfj:    [[0.10,24800],[0.12,100800],[0.22,211400],[0.24,403550],[0.32,512450],[0.35,768700],[0.37,Infinity]],
+      hoh:    [[0.10,17700],[0.12,67450],[0.22,105700],[0.24,201750],[0.32,256200],[0.35,640600],[0.37,Infinity]]
+    },
+    due: [
+      {label:"1st", period:"Jan 1 – Mar 31, 2026", due:"Wed, Apr 15, 2026", iso:"2026-04-15"},
+      {label:"2nd", period:"Apr 1 – May 31, 2026", due:"Mon, Jun 15, 2026", iso:"2026-06-15"},
+      {label:"3rd", period:"Jun 1 – Aug 31, 2026", due:"Tue, Sep 15, 2026", iso:"2026-09-15"},
+      {label:"4th", period:"Sep 1 – Dec 31, 2026", due:"Fri, Jan 15, 2027", iso:"2027-01-15"}
+    ]
+  },
+  2027: {
+    std: {single:16600, mfj:33200, hoh:24925},
+    wageBase: 192300,
+    brackets: {
+      single: [[0.10,12800],[0.12,52025],[0.22,109125],[0.24,208325],[0.32,264550],[0.35,661375],[0.37,Infinity]],
+      mfj:    [[0.10,25600],[0.12,104050],[0.22,218250],[0.24,416650],[0.32,529100],[0.35,793650],[0.37,Infinity]],
+      hoh:    [[0.10,18250],[0.12,69650],[0.22,109100],[0.24,208300],[0.32,264550],[0.35,661350],[0.37,Infinity]]
+    },
+    due: [
+      {label:"1st", period:"Jan 1 – Mar 31, 2027", due:"Thu, Apr 15, 2027", iso:"2027-04-15"},
+      {label:"2nd", period:"Apr 1 – May 31, 2027", due:"Tue, Jun 15, 2027", iso:"2027-06-15"},
+      {label:"3rd", period:"Jun 1 – Aug 31, 2027", due:"Wed, Sep 15, 2027", iso:"2027-09-15"},
+      {label:"4th", period:"Sep 1 – Dec 31, 2027", due:"Tue, Jan 18, 2028", iso:"2028-01-18"}
+    ]
+  }
+};
+var ADDL_THRESHOLD = {single:200000, mfj:250000, hoh:200000};
+
+function incomeTax(taxable, brackets){
+  var tax = 0, prev = 0;
+  for (var i = 0; i < brackets.length; i++){
+    var rate = brackets[i][0], top = brackets[i][1];
+    if (taxable <= prev) break;
+    tax += rate * (Math.min(taxable, top) - prev);
+    prev = top;
+  }
+  return tax;
+}
+
+function computeTax(inp){
+  var d = TAX_DATA[inp.year];
+  var net = Math.max(inp.gross - inp.expenses, 0);
+  var seBase = net * 0.9235;
+  var ss = 0, med = 0, addl = 0;
+  if (seBase >= 400){
+    var ssTaxable = Math.min(seBase, Math.max(d.wageBase - inp.w2, 0));
+    ss = 0.124 * ssTaxable;
+    med = 0.029 * seBase;
+    var excess = Math.max(inp.w2 + seBase - ADDL_THRESHOLD[inp.status], 0);
+    addl = 0.009 * Math.min(seBase, excess);
+  }
+  var seTax = ss + med + addl;
+  var halfSe = 0.5 * (ss + med);
+  var agi = net + inp.w2 - halfSe;
+  var taxable = Math.max(agi - d.std[inp.status], 0);
+  var itax = incomeTax(taxable, d.brackets[inp.status]);
+  var total = itax + seTax;
+  var viaEst = Math.max(total - inp.withholding, 0);
+  var quarterly = viaEst / 4;
+  var harbor90 = 0.9 * total;
+  var harbor = harbor90, harborKind = "90% of this year's tax";
+  if (inp.priorTax > 0){
+    var priorHarbor = inp.priorTax * (inp.priorHigh ? 1.10 : 1.00);
+    if (priorHarbor < harbor){ harbor = priorHarbor; harborKind = (inp.priorHigh ? "110%" : "100%") + " of last year's tax"; }
+  }
+  var harborQuarterly = Math.max(harbor - inp.withholding, 0) / 4;
+  return {
+    net: net, seBase: seBase, ss: ss, med: med, addl: addl, seTax: seTax,
+    halfSe: halfSe, agi: agi, taxable: taxable, incomeTax: itax, total: total,
+    viaEst: viaEst, quarterly: quarterly, harbor: harbor, harborKind: harborKind,
+    harborQuarterly: harborQuarterly,
+    setAsidePct: inp.gross > 0 ? 100 * total / inp.gross : 0,
+    effPct: net > 0 ? 100 * total / net : 0
+  };
+}
+/*CALC-END*/
+
+function fmt2(x){ return "$" + x.toLocaleString("en-US", {minimumFractionDigits:2, maximumFractionDigits:2}); }
+function num(id){ var v = parseFloat(document.getElementById(id).value); return isNaN(v) || v < 0 ? 0 : v; }
+
+function render(){
+  var year = parseInt(document.getElementById("year").value, 10);
+  var status = document.querySelector('input[name="status"]:checked').value;
+  var inp = { year: year, status: status, gross: num("gross"), expenses: num("expenses"),
+              w2: 0, withholding: 0, priorTax: 0, priorHigh: false };
+  var r = computeTax(inp);
+  document.getElementById("quarterlyOut").textContent = fmt2(r.quarterly);
+  document.getElementById("quarterlySub").textContent = r.total < 1000 ?
+    "per quarter — under the $1,000 threshold, quarterly payments likely not required" :
+    "per quarter — your full estimate for " + year;
+  document.getElementById("netOut").textContent = fmt2(r.net);
+  document.getElementById("seOut").textContent = fmt2(r.seTax);
+  document.getElementById("incOut").textContent = fmt2(r.incomeTax);
+  document.getElementById("totalOut").textContent = fmt2(r.total);
+  document.getElementById("harborOut").textContent = fmt2(r.harborQuarterly) + " / quarter";
+  var today = new Date(); today.setHours(0,0,0,0);
+  var nextDue = null;
+  [2026, 2027].forEach(function(y){
+    TAX_DATA[y].due.forEach(function(p){
+      var dt = new Date(p.iso + "T00:00:00");
+      if (dt >= today && !nextDue) nextDue = {y:y, p:p};
+    });
+  });
+  document.getElementById("deadlineOut").textContent = nextDue ?
+    "Next deadline: " + nextDue.p.due + " (" + nextDue.p.label + " payment, tax year " + nextDue.y + ")" :
+    "Quarterly due dates: Apr 15 · Jun 15 · Sep 15 · Jan 15";
+}
+["year","gross","expenses"].forEach(function(id){
+  document.getElementById(id).addEventListener("input", render);
+  document.getElementById(id).addEventListener("change", render);
+});
+document.querySelectorAll('input[name="status"]').forEach(function(el){ el.addEventListener("change", render); });
+render();
+
+  // When embedded in an iframe on another site, hide the embed-code promo section.
+  if(window.self!==window.top){document.getElementById('embedSection').style.display='none';}
+  var btn=document.getElementById('copyBtn'),snip=document.getElementById('snippet');
+  btn.addEventListener('click',function(){
+    snip.select();
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(snip.value);}
+    else{document.execCommand('copy');}
+    btn.textContent='Copied \u2713';setTimeout(function(){btn.textContent='Copy embed code';},2000);
+  });
+})();
+</script>
+</body>
+</html>
