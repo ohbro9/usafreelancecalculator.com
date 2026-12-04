@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Wisconsin 1099 Tax Calculator 2026</title>
-<meta name="description" content="Estimate federal + Wisconsin tax for freelancers: SE tax, 3.50%–7.65% WI brackets, sliding standard deduction, $700 exemptions, set-aside % and quarterly payments. Free.">
+<meta name="description" content="Estimate federal + Wisconsin freelance tax: SE tax, 3.50%–7.65% brackets, sliding standard deduction, set-aside % and quarterly payments. Free.">
 <link rel="canonical" href="https://usafreelancecalculator.com/wisconsin-1099-tax-calculator.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Wisconsin 1099 Tax Calculator 2026 — Federal + 3.50%–7.65% State Tax">
@@ -152,9 +152,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
-.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
-  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -211,27 +209,22 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
-  </div>
 
   <h3>Payment schedule</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Wisconsin (Form 1-ES)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Wisconsin (Form 1-ES)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
-  </div>
   <p class="hint">The IRS and Wisconsin share all four due dates. Wisconsin estimates are required if you expect to owe $500 or more of Wisconsin tax after withholding and credits — a single freelancer crosses that line at about $30,128.62 of profit. The safe harbor is the lesser of 90% of this year's Wisconsin tax or 100% of last year's (Wisconsin has no 110% tier); underpayment interest runs at 12% a year on Schedule U. If you file your 2026 Form 1 and pay the balance by January 31, 2027, the payment counts as a timely January 15 installment provided you owed nothing for the September or earlier installments (January 31, 2027 is a Sunday, so e-file rather than mailing at the last minute). The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or credits; withholding reduces what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>Wisconsin tax at a glance (single filer, no dependents, no W-2 income)</h2>
   <p>Same calculator, six profit levels. Wisconsin tax is computed on federal AGI minus the sliding standard deduction and a $700 exemption — watch the deduction melt from $13,028.73 at $30,000 of profit to $0 by $150,000, which is why Wisconsin's own slice climbs from 1.65% of profit toward 4.73% even though the bracket rate never passes 5.30% in this range:</p>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Wisconsin tax, Combined total">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Wisconsin tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">WI quarterly</th></tr></thead>
     <tbody>
@@ -243,7 +236,6 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$11,825.67</td><td class="num">$88,249.18</td><td class="num">35.30%</td><td class="num">$2,956.42</td></tr>
     </tbody>
   </table>
-  </div>
   <p>Three patterns matter. First, Wisconsin beats its expensive neighbors at freelance incomes: it undercuts Minnesota at every level ($495.31 against $673.06 at $30,000; $11,825.67 against $15,966.45 at $250,000) and Illinois until about $152,400 of profit. Second, the flat-tax states pull away as income rises: Wisconsin passes North Carolina near $43,400, Pennsylvania near $58,800, Georgia near $86,400 and Michigan near $99,300 — at $250,000 Wisconsin charges $11,825.67 against North Carolina's $8,876.29 and Michigan's $10,374.25. Third, California is cheaper than Wisconsin at low incomes and dearer above about $69,100 of profit: $222.09 against $495.31 at $30,000 (California's standard deduction shelters the bottom), $2,774.57 against $2,628.99 at $75,000, then $19,004.98 against $11,825.67 at $250,000 as its 9.3–12.3% brackets take over. Against the no-income-tax states the gap is the whole Wisconsin bill: $2,628.99 a year at $75,000.</p>
 </section>
 

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Minnesota 1099 Tax Calculator 2026</title>
-<meta name="description" content="Estimate federal + Minnesota tax for freelancers: SE tax, 5.35%–9.85% MN brackets, $15,300 standard deduction, $5,300 dependent exemption, set-aside % and quarterly payments. Free.">
+<meta name="description" content="Estimate federal + Minnesota freelance tax: SE tax, 5.35%–9.85% MN brackets, $15,300 standard deduction, set-aside % and quarterly payments. Free.">
 <link rel="canonical" href="https://usafreelancecalculator.com/minnesota-1099-tax-calculator.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Minnesota 1099 Tax Calculator 2026 — Federal + 5.35%–9.85% State Tax">
@@ -152,9 +152,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
-.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
-  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -211,27 +209,22 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
-  </div>
 
   <h3>Payment schedule</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Minnesota (estimated tax)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Minnesota (estimated tax)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
-  </div>
   <p class="hint">The IRS and Minnesota share all four due dates. Minnesota estimates are required if you expect to owe $500 or more of Minnesota tax after withholding and refundable credits — a single freelancer crosses that line at about $26,519.33 of profit. The safe harbor is the lesser of 90% of this year's Minnesota tax or 100% of last year's (110% if last year's federal AGI topped $150,000); underpayment is charged at 7% for 2026 on Schedule M15. If you file your 2026 Form M1 and pay the balance by January 31, 2027, Minnesota treats that payment as made on January 15 for penalty purposes (January 31, 2027 is a Sunday, so e-file rather than mailing at the last minute). The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or credits; withholding and refundable credits count as paid evenly through the year and reduce what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>Minnesota tax at a glance (single filer, no dependents, no W-2 income)</h2>
   <p>Same calculator, six profit levels. Minnesota tax is computed on federal AGI minus the $15,300 standard deduction — watch Minnesota's own slice climb from 2.24% of profit at $30,000 toward 6.39% at $250,000 as the brackets steepen and the standard deduction dilutes, while the federal layer does most of the damage at every level:</p>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Minnesota tax, Combined total">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Minnesota tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">MN quarterly</th></tr></thead>
     <tbody>
@@ -243,7 +236,6 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$15,966.45</td><td class="num">$92,389.96</td><td class="num">36.96%</td><td class="num">$3,991.61</td></tr>
     </tbody>
   </table>
-  </div>
   <p>Three patterns matter. First, Minnesota is expensive early: its 5.35% first bracket and $15,300 standard deduction leave it dearer than California below about $91,300 of profit ($673.06 against $222.09 at $30,000) and dearer than Georgia, New Jersey and North Carolina from the low $20,000s. Second, the flat-tax states pull away as income rises: Minnesota passes Michigan near $61,500, New York State near $71,200, Virginia near $72,700, Illinois near $80,200 and Massachusetts near $91,200 — at $250,000 Minnesota charges $15,966.45 against Illinois' $11,498.27 and Massachusetts' $12,180.00. Third, the top end flips back: California's 9.3–12.3% brackets overtake Minnesota above about $91,300 ($19,004.98 against $15,966.45 at $250,000), New York City is dearer at every level ($5,236.27 against $3,216.30 at $75,000), and New York State only becomes cheaper than Minnesota again above roughly $1.15 million, where its 10.9% top rate and benefit recapture outrun Minnesota's 9.85%. Against the no-income-tax states the gap is the whole Minnesota bill: $3,216.30 a year at $75,000 — the same gap a freelancer faces across the border in South Dakota, which levies no personal income tax.</p>
 </section>
 
