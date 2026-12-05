@@ -23,7 +23,11 @@
   "operatingSystem": "Any (web browser)",
   "url": "https://usafreelancecalculator.com/upwork-fee-calculator.html",
   "description": "Calculate Upwork's Freelancer Service Fee (0–15% per contract since May 2025) on any contract amount or hourly rate, see what you actually keep, work out what to charge to hit a target take-home, and compare with Fiverr's 20% seller commission.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
   "featureList": [
     "Upwork service fee and take-home from a contract amount",
     "Hourly rate × hours mode with effective hourly rate after fees",
@@ -31,7 +35,17 @@
     "Comparison with Fiverr's 20% seller commission",
     "Monthly and yearly fee totals at your billing volume",
     "Runs entirely in the browser; no sign-up"
-  ]
+  ],
+  "dateModified": "2026-12-05",
+  "author": {
+    "@type": "Person",
+    "name": "Gurdeep Maney"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "USA Freelance Calculator",
+    "url": "https://usafreelancecalculator.com/"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -151,6 +165,7 @@
     <div class="brand">USA Freelance Calculator</div>
     <h1>Upwork Fee Calculator 2026</h1>
     <p>How much does Upwork take from your contract — and what should you charge so the fee doesn't eat your rate? Enter your numbers; everything updates live. Free, no sign-up.</p>
+    <p style="font-size:13px;color:#dbeafe;margin-top:8px">Last updated December 5, 2026 · By Gurdeep Maney · Free, no sign-up</p>
   </div>
 </header>
 <main>
@@ -199,8 +214,20 @@
   <p class="hint" id="res-extra"></p>
 </section>
 
-<section class="card">
-  <h2>Upwork vs Fiverr on the same work</h2>
+<nav class="card" aria-label="On this page" style="padding:16px 20px">
+    <h2 style="font-size:17px;margin:0 0 8px">On this page</h2>
+    <ul style="margin:0;padding-left:18px;line-height:1.7">
+      <li><a href="#calc-h">Calculate your Upwork fee</a></li>
+      <li><a href="#upwork-vs-fiverr-on-the-same-work">Upwork vs Fiverr on the same work</a></li>
+      <li><a href="#how-do-upwork-fees-work-in-2026">How do Upwork fees work in 2026?</a></li>
+      <li><a href="#what-does-the-upwork-fee-look-like-on-real-contracts">What does the Upwork fee look like on real contracts?</a></li>
+      <li><a href="#how-do-you-price-so-fees-don-t-eat-your-rate">How do you price so fees don&#x27;t eat your rate?</a></li>
+      <li><a href="#methodology-sources">Methodology &amp; sources</a></li>
+      <li><a href="#upwork-fee-faqs">Upwork fee FAQs</a></li>
+    </ul>
+  </nav>
+  <section class="card">
+  <h2 id="upwork-vs-fiverr-on-the-same-work">Upwork vs Fiverr on the same work</h2>
   <p>Fiverr keeps a flat <b>20%</b> of every completed order (sellers receive 80%). Upwork's 0–15% fee is lower on every contract — here is the same amount on both platforms, using your fee setting above:</p>
   <table>
     <thead><tr><th>Platform</th><th>Fee</th><th>Fee amount</th><th>You receive</th></tr></thead>
@@ -223,7 +250,7 @@
 </section>
 
 <section class="card">
-  <h2>How Upwork fees work in 2026</h2>
+  <h2 id="how-do-upwork-fees-work-in-2026">How do Upwork fees work in 2026?</h2>
   <p>Upwork changed its freelancer fee model in <b>May 2025</b>. Before that, freelancers paid a flat 10% (and before 2023, a tiered 20%/10%/5% scale based on lifetime billings with a client). Today the <b>Freelancer Service Fee ranges from 0% to 15% per contract</b>, according to Upwork's official help center. The key mechanics:</p>
   <ul>
     <li><b>You see your fee before you commit.</b> The percentage is shown when you submit a proposal or when a client sends you an offer, and it stays visible in your contract details and transaction summaries.</li>
@@ -250,7 +277,7 @@
 </section>
 
 <section class="card">
-  <h2>Worked examples</h2>
+  <h2 id="what-does-the-upwork-fee-look-like-on-real-contracts">What does the Upwork fee look like on real contracts?</h2>
   <h3>Example 1 — Fixed-price contract</h3>
   <p>A client pays <b>$1,000</b> for a project and your contract fee is <b>10%</b>. Upwork's fee is $1,000 × 10% = <b>$100</b>, and you receive <b>$900</b>. At a 15% fee you would receive $850; on Fiverr's 20% you would receive $800.</p>
   <h3>Example 2 — Hourly contract</h3>
@@ -269,7 +296,7 @@
 </section>
 
 <section class="card">
-  <h2>How to price so fees don't eat your rate</h2>
+  <h2 id="how-do-you-price-so-fees-don-t-eat-your-rate">How do you price so fees don't eat your rate?</h2>
   <ol>
     <li><b>Start from your target take-home.</b> Decide what an hour of your work must actually pay you after fees, taxes and unpaid time — our <a href="/hourly-rate-calculator.html">hourly rate calculator</a> works that out from your income goal and billable hours.</li>
     <li><b>Gross up by the contract's fee.</b> Divide your target by (1 − fee). Need $75/hour after a 10% fee? Charge $83.33. At 15%? Charge $88.24. Need $100/hour? Charge $111.11 at 10%, $117.65 at 15%.</li>
@@ -281,7 +308,7 @@
 </section>
 
 <section class="card">
-  <h2>Methodology &amp; sources</h2>
+  <h2 id="methodology-sources">Methodology &amp; sources</h2>
   <p>This calculator applies three formulas: <b>fee = amount × fee%</b>; <b>you receive = amount × (1 − fee%)</b>; <b>price to charge = target ÷ (1 − fee%)</b>. Hourly mode multiplies rate × hours first, then applies the same formulas, and reports your effective hourly rate as amount received ÷ hours. The Fiverr comparison uses Fiverr's flat 20% seller commission (sellers receive 80% of completed orders). Results are rounded to the nearest cent for display; Upwork notes that cent-level rounding can make actual payouts differ by a cent or two.</p>
   <ul>
     <li>Upwork Help Center — <a href="https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee" rel="noopener">Learn about the Freelancer Service Fee</a> (0–15% per contract, locked at contract start, refund and exception rules; checked December 1, 2026).</li>
@@ -291,7 +318,7 @@
 </section>
 
 <section class="card faq">
-  <h2>Upwork fee FAQs</h2>
+  <h2 id="upwork-fee-faqs">Upwork fee FAQs</h2>
   <details><summary>How much does Upwork take from freelancers in 2026?</summary><p>Since May 2025, Upwork's Freelancer Service Fee ranges from 0% to 15% per contract. The exact percentage is shown when you submit a proposal or receive an offer, and it is locked in for the life of that contract. Contracts formed before May 2025 keep the old flat 10% fee. On a $1,000 contract at a 10% fee, Upwork takes $100 and you receive $900.</p></details>
   <details><summary>Is Upwork's fee still 10%?</summary><p>Only on contracts formed before May 2025, and typically on Enterprise contracts. New marketplace contracts carry a variable fee of 0–15%, set by Upwork based on factors such as the type of work and marketplace conditions. Always check the fee percentage shown on your offer or proposal — that is the rate that will apply to that contract.</p></details>
   <details><summary>How do I calculate what I'll receive after Upwork's fee?</summary><p>Multiply the contract amount by your fee percentage to get the fee, then subtract it. For example, $500 at a 15% fee means a $75 fee and $425 received. In formula form: you receive amount × (1 − fee). This calculator does it live for any amount and any fee between 0% and 15%.</p></details>
@@ -305,7 +332,7 @@
 </section>
 
 <section class="card">
-  <h2>More free tools for US freelancers</h2>
+  <h2 id="more-free-tools-for-us-freelancers">More free tools for US freelancers</h2>
   <div class="tools">
     <a href="/platform-fee-calculator.html"><b>Platform Fee Calculator</b><br>Compare Upwork, Fiverr and other marketplace fees side by side.</a>
     <a href="/hourly-rate-calculator.html"><b>Hourly Rate Calculator</b><br>Work out the rate you actually need to charge to hit your income goal.</a>

@@ -23,7 +23,11 @@
   "operatingSystem": "Any (web browser)",
   "url": "https://usafreelancecalculator.com/quarterly-tax-calculator.html",
   "description": "Estimate quarterly estimated tax payments for self-employed and 1099 freelancers: self-employment tax (15.3% on 92.35% of net profit, 2026 Social Security wage base $184,500), federal income tax with 2026 brackets and standard deductions, safe-harbor payment amounts and the full 2026/2027 due-date schedule.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
   "featureList": [
     "Quarterly estimated tax payment for 2026 and 2027",
     "Self-employment tax with Social Security wage-base cap and Additional Medicare Tax",
@@ -31,7 +35,17 @@
     "Percentage of every payment to set aside for taxes",
     "Payment schedule with IRS due dates",
     "Runs entirely in the browser; no sign-up"
-  ]
+  ],
+  "dateModified": "2026-12-05",
+  "author": {
+    "@type": "Person",
+    "name": "Gurdeep Maney"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "USA Freelance Calculator",
+    "url": "https://usafreelancecalculator.com/"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -187,6 +201,7 @@ footer.site a{color:#e0e7ff}
   <div class="wrap">
     <h1>Quarterly Tax Calculator for Self-Employed &amp; 1099 Freelancers</h1>
     <p>How much quarterly tax should you pay? Enter your expected profit and get your estimated payment for each quarter — self-employment tax, federal income tax, the penalty-safe harbor amount, and every IRS due date. Free, live, no sign-up.</p>
+    <p style="font-size:13px;color:#dbeafe;margin-top:8px">Last updated December 5, 2026 · By Gurdeep Maney · Free, no sign-up</p>
     <div class="badges">
       <span>2026 &amp; 2027 IRS figures verified Dec 1, 2026</span>
       <span>Next deadline: Jan 15, 2027 (Q4 2026)</span>
@@ -198,7 +213,7 @@ footer.site a{color:#e0e7ff}
 <main class="wrap">
 
 <section class="card" id="calculator">
-  <h2>Estimate your quarterly payment</h2>
+  <h2 id="estimate-your-quarterly-payment">Estimate your quarterly payment</h2>
   <div class="grid">
     <div>
       <label for="year">Tax year</label>
@@ -272,8 +287,21 @@ footer.site a{color:#e0e7ff}
   </div>
 </section>
 
-<section class="card">
-  <h2>How quarterly taxes work</h2>
+<nav class="card" aria-label="On this page" style="padding:16px 20px">
+    <h2 style="font-size:17px;margin:0 0 8px">On this page</h2>
+    <ul style="margin:0;padding-left:18px;line-height:1.7">
+      <li><a href="#estimate-your-quarterly-payment">Estimate your quarterly payment</a></li>
+      <li><a href="#how-do-quarterly-taxes-work">How do quarterly taxes work?</a></li>
+      <li><a href="#who-has-to-pay-quarterly-taxes">Who has to pay quarterly taxes?</a></li>
+      <li><a href="#what-do-quarterly-payments-look-like-at-60-000-and-80-000-of">What do quarterly payments look like at $60,000 and $80,000 of profit?</a></li>
+      <li><a href="#what-is-the-safe-harbor-rule-for-quarterly-taxes">What is the safe harbor rule for quarterly taxes?</a></li>
+      <li><a href="#methodology-and-sources">Methodology and sources</a></li>
+      <li><a href="#quarterly-tax-questions-answered">Quarterly tax questions, answered</a></li>
+      <li><a href="#plan-the-rest-of-your-freelance-money">Plan the rest of your freelance money</a></li>
+    </ul>
+  </nav>
+  <section class="card">
+  <h2 id="how-do-quarterly-taxes-work">How do quarterly taxes work?</h2>
   <p>The US tax system is pay-as-you-go. Employees pay tax through paycheck withholding; when nobody withholds tax from your income — freelance, contract and 1099 work — you pay it yourself in four installments called <b>estimated tax</b> payments. Each payment covers the income you earned in that period, and the four payments are credited against your final bill when you file your return.</p>
   <p>Two different taxes are bundled into every payment:</p>
   <ul>
@@ -284,7 +312,7 @@ footer.site a{color:#e0e7ff}
 </section>
 
 <section class="card">
-  <h2>Who has to pay quarterly taxes?</h2>
+  <h2 id="who-has-to-pay-quarterly-taxes">Who has to pay quarterly taxes?</h2>
   <p>The IRS general rule (Form 1040-ES) is that you must make estimated payments if <b>both</b> of these apply:</p>
   <ol>
     <li>You expect to owe at least <b>$1,000</b> for the year after withholding and refundable credits.</li>
@@ -308,11 +336,11 @@ footer.site a{color:#e0e7ff}
 </section>
 
 <section class="card">
-  <h2>Worked examples</h2>
+  <h2 id="what-do-quarterly-payments-look-like-at-60-000-and-80-000-of">What do quarterly payments look like at $60,000 and $80,000 of profit?</h2>
   <h3>Example 1 — Single freelancer, $60,000 net profit, 2026</h3>
   <p>Gross receipts of $75,000 minus $15,000 of expenses leaves $60,000 of net profit.</p>
   <div class="tablewrap">
-  <table>
+  <table><thead><tr><th scope="col">Item</th><th scope="col" class="num">Amount</th></tr></thead>
     <tbody>
       <tr><td>Self-employment tax: $60,000 × 92.35% × 15.3%</td><td class="num">$8,477.73</td></tr>
       <tr><td>Half-SE-tax deduction</td><td class="num">−$4,238.87</td></tr>
@@ -330,7 +358,7 @@ footer.site a{color:#e0e7ff}
   <h3>Example 2 — Head of household, $80,000 profit + $50,000 W-2 job, 2027</h3>
   <p>With $95,000 of freelance receipts, $15,000 of expenses, a $50,000 W-2 job withholding $6,000, and last year's total tax of $14,000:</p>
   <div class="tablewrap">
-  <table>
+  <table><thead><tr><th scope="col">Item</th><th scope="col" class="num">Amount</th></tr></thead>
     <tbody>
       <tr><td>Self-employment tax on $80,000 profit</td><td class="num">$11,303.64</td></tr>
       <tr><td>Federal income tax (combined income)</td><td class="num">$14,543.10</td></tr>
@@ -345,7 +373,7 @@ footer.site a{color:#e0e7ff}
 </section>
 
 <section class="card">
-  <h2>Safe harbor and the underpayment penalty</h2>
+  <h2 id="what-is-the-safe-harbor-rule-for-quarterly-taxes">What is the safe harbor rule for quarterly taxes?</h2>
   <p>If you pay too little during the year, the IRS charges an <b>underpayment penalty</b> — it works like interest on the shortfall, running from each due date until you pay or file. It is computed on <b>Form 2210</b> at the federal underpayment rate (the federal short-term rate plus 3 percentage points, reset each quarter). You avoid it entirely by paying, through withholding plus estimates, at least the <b>smaller</b> of:</p>
   <ul>
     <li><b>90% of this year's tax</b>, or</li>
@@ -356,7 +384,7 @@ footer.site a{color:#e0e7ff}
 </section>
 
 <section class="card">
-  <h2>Methodology and sources</h2>
+  <h2 id="methodology-and-sources">Methodology and sources</h2>
   <p>Figures verified December 1, 2026. This calculator estimates <b>federal</b> tax only:</p>
   <ul>
     <li><b>Self-employment tax:</b> 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net profit; Social Security part capped at the wage base ($184,500 in 2026, $192,300 in 2027) and reduced by any W-2 wages; 0.9% Additional Medicare Tax above $200,000 (single/head of household) or $250,000 (joint). No SE tax if net earnings are under $400. Half of the SE tax (excluding the additional 0.9%) is deducted from income.</li>
@@ -369,7 +397,7 @@ footer.site a{color:#e0e7ff}
 </section>
 
 <section class="card faq">
-  <h2>Quarterly tax questions, answered</h2>
+  <h2 id="quarterly-tax-questions-answered">Quarterly tax questions, answered</h2>
 
   <h3>How much quarterly tax should I pay as a self-employed freelancer?</h3>
   <p>Estimate your full-year federal tax first — self-employment tax plus income tax — then divide by four. For example, a single freelancer with $60,000 of net profit in 2026 owes about $12,989 in total federal tax ($8,478 self-employment tax + $4,511 income tax), so each quarterly payment is about $3,247. Paying at least 90% of that ($2,923 per quarter) keeps you penalty-safe under the current-year safe harbor.</p>
@@ -403,7 +431,7 @@ footer.site a{color:#e0e7ff}
 </section>
 
 <section class="card">
-  <h2>Plan the rest of your freelance money</h2>
+  <h2 id="plan-the-rest-of-your-freelance-money">Plan the rest of your freelance money</h2>
   <div class="related">
     <a href="/tax-estimator.html"><b>1099 Tax Estimator</b><br>Your full-year self-employment and income tax picture.</a>
     <a href="/california-1099-tax-calculator.html"><b>California 1099 Tax Calculator</b><br>In California? Add FTB state tax and the 30/40/0/30 installment schedule.</a>

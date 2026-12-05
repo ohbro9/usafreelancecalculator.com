@@ -24,7 +24,7 @@
       "description": "BLS-based freelance hourly rate estimates for 20 US professions in 2026, converted from BLS OEWS May 2025 median wages with a transparent salary-replacement formula.",
       "url": "https://usafreelancecalculator.com/freelance-hourly-rates-by-profession-2026.html",
       "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-05",
       "author": {
         "@type": "Person",
         "name": "Gurdeep Maney",
@@ -212,6 +212,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
   <div class="wrap">
     <h1>Freelance Hourly Rates by Profession 2026</h1>
     <p class="byline">By Gurdeep Maney, founder of USA Freelance Calculator · Published December 2026 · BLS May 2025 wage data</p>
+    <p style="font-size:13px;color:#dbeafe;margin-top:8px">Last updated December 5, 2026 · By Gurdeep Maney · Free, no sign-up</p>
     <p><strong>What this page is:</strong> a sourced starting point for pricing freelance work in 20 professions. Each estimate starts from the U.S. Bureau of Labor Statistics (BLS) median wage for the closest occupation, then converts that employee wage into the freelance rate needed to replace it — benefits, taxes and unpaid time included. The formula is shown in full so you can adjust it. These are modeled estimates, not a survey of advertised rates and not a guarantee of what any client will pay.</p>
     <div class="badges">
       <span>BLS OEWS May 2025</span><span>20 professions</span><span>Formula shown</span><span>Free to quote with attribution</span>
@@ -222,7 +223,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 <main class="wrap">
 
 <section class="card">
-  <h2>Headline numbers</h2>
+  <h2 id="headline-numbers">Headline numbers</h2>
   <p>Free to quote with attribution to this page. All freelance figures below exclude business costs and platform fees (see methodology for the add-ons).</p>
   <div class="stats">
     <div class="stat">
@@ -244,8 +245,21 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
   </div>
 </section>
 
-<section class="card">
-  <h2>Find your profession</h2>
+<nav class="card" aria-label="On this page" style="padding:16px 20px">
+    <h2 style="font-size:17px;margin:0 0 8px">On this page</h2>
+    <ul style="margin:0;padding-left:18px;line-height:1.7">
+      <li><a href="#headline-numbers">Headline numbers</a></li>
+      <li><a href="#find-your-profession">Find your profession</a></li>
+      <li><a href="#freelance-hourly-rates-by-profession-the-table">Freelance hourly rates by profession — the table</a></li>
+      <li><a href="#what-moves-the-rate-for-each-profession">What moves the rate for each profession?</a></li>
+      <li><a href="#methodology-exactly-how-every-number-is-computed">Methodology — exactly how every number is computed</a></li>
+      <li><a href="#how-do-you-set-your-rate-from-this-table">How do you set your rate from this table?</a></li>
+      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+      <li><a href="#how-to-cite-this-data">How to cite this data</a></li>
+    </ul>
+  </nav>
+  <section class="card">
+  <h2 id="find-your-profession">Find your profession</h2>
   <p>Pick a profession to see its estimate. The full table below contains the same numbers and works without JavaScript.</p>
   <div class="picker">
     <div>
@@ -280,7 +294,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 </section>
 
 <section class="card">
-  <h2>Freelance hourly rates by profession — the table</h2>
+  <h2 id="freelance-hourly-rates-by-profession-the-table">Freelance hourly rates by profession — the table</h2>
   <p><strong>How to read it:</strong> "BLS median wage" is what employees in the occupation earn per hour (BLS OEWS, May 2025). "Typical freelance range" converts the BLS 25th–75th percentile wages — the middle half of the occupation — with the same formula, so it describes a typical spread, not a minimum or maximum. "Freelance median estimate" converts the median wage. Sorted highest to lowest. Freelance figures are rounded to the nearest dollar and exclude business costs and platform fees.</p>
   <div class="tablewrap">
   <table>
@@ -315,7 +329,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 </section>
 
 <section class="card">
-  <h2>What moves the rate, profession by profession</h2>
+  <h2 id="what-moves-the-rate-for-each-profession">What moves the rate for each profession?</h2>
   <p>The table gives a defensible middle. Where you sit inside (or outside) the range depends on specialization, proof of results, and how the work is bought. Notes for the professions readers ask about most:</p>
   <h3>Software developers ($146–$239/hr)</h3>
   <p>Stack scarcity and system responsibility move this rate most: legacy migrations, security-sensitive work, and owning architecture command the top of the range, while well-specified feature work sits lower. BLS wages exclude equity, so compare against total compensation, not salary alone, when a client anchors on an employee package.</p>
@@ -336,7 +350,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 </section>
 
 <section class="card">
-  <h2>Methodology — exactly how every number is computed</h2>
+  <h2 id="methodology-exactly-how-every-number-is-computed">Methodology — exactly how every number is computed</h2>
   <p><span class="updated">BLS May 2025 figures · verified December 2026</span></p>
   <h3>Step 1 — the BLS wage</h3>
   <p>Wages come from the BLS Occupational Employment and Wage Statistics (OEWS) program, May 2025 estimates (released May 15, 2026): national 25th percentile, median, and 75th percentile hourly wages for each occupation. BLS annual wages are the hourly wage × 2,080. OEWS surveys employers and covers wage and salary employees only — the self-employed are not counted, and wages include base pay, commissions and production bonuses but exclude overtime premiums, benefits, and equity.</p>
@@ -388,7 +402,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 </section>
 
 <section class="card">
-  <h2>How to set your rate from this table</h2>
+  <h2 id="how-do-you-set-your-rate-from-this-table">How do you set your rate from this table?</h2>
   <ol>
     <li><strong>Start from the range, then locate yourself honestly.</strong> Portfolio strength, specialization, and proof of outcomes — not years alone — decide where in the 25th–75th spread you belong. Beginners pricing at the median without proof usually stall; specialists pricing at the median leave money on the table.</li>
     <li><strong>Add your costs and fees.</strong> Add annual business costs ÷ 862.5, then gross up for any platform fee. A graphic designer at $88/hr with $8,000 of costs on Fiverr needs ($88 + $9.28) ÷ 0.80 ≈ $122/hr listed to keep the table rate.</li>
@@ -412,7 +426,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 </section>
 
 <section class="card">
-  <h2>Frequently asked questions</h2>
+  <h2 id="frequently-asked-questions">Frequently asked questions</h2>
     <details><summary><strong>What is the average freelance hourly rate in the US in 2026?</strong></summary><p>There is no single average, because rates differ sharply by profession. Across the 20 professions in this table, the median freelance estimate is $106/hr, ranging from $60/hr for tutors to $232/hr for marketing managers. As a cross-check, the BLS all-occupations median wage of $24.51/hr (May 2025) converts to a $71/hr freelance replacement rate under this page&#x27;s assumptions, before business costs and platform fees. These are modeled estimates, not a survey of advertised freelance rates.</p></details>
     <details><summary><strong>How much should a freelance graphic designer charge per hour in 2026?</strong></summary><p>Using the BLS May 2025 median wage for Graphic Designers ($30.27/hr, SOC 27-1024) and this page&#x27;s conversion, the typical freelance range is $68–$114/hr with a median estimate of $88/hr, before business costs and platform fees. Brand and packaging specialists, designers with a strong portfolio in a profitable niche, and rush work sit above that range; production-only work and beginners sit below it.</p></details>
     <details><summary><strong>Why is the freelance estimate about 2.9× the employee wage?</strong></summary><p>Because a billable freelance hour has to carry more than a paid employee hour. The conversion multiplies the BLS wage by 1.60 to replace a 20% benefits load and gross up for a 25% tax-planning set-aside, then by 1.81 because a full-time freelancer billing 25 hours a week for 46 weeks (1,150 billable hours) must recover a 2,080-hour paid year in far fewer billable hours. 1.60 × 1.81 = 2.89. A 1.35× multiplier only approximates the employer&#x27;s loaded cost per hour worked; applied to billable hours it would leave the freelancer far short of replacing the salary.</p></details>
@@ -423,7 +437,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 </section>
 
 <section class="card">
-  <h2>How to cite this data</h2>
+  <h2 id="how-to-cite-this-data">How to cite this data</h2>
   <p>Journalists, bloggers and researchers are welcome to quote the table and headline numbers with attribution:</p>
   <h3>HTML</h3>
   <pre class="code"><code>&lt;p&gt;Source: &lt;a href="https://usafreelancecalculator.com/freelance-hourly-rates-by-profession-2026.html"&gt;Freelance Hourly Rates by Profession 2026 — USA Freelance Calculator&lt;/a&gt; (estimates converted from BLS OEWS May 2025 wages; methodology on page).&lt;/p&gt;</code></pre>
@@ -432,7 +446,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
 </section>
 
 <section class="card">
-  <h2>After the rate: keep more of it</h2>
+  <h2 id="after-the-rate-keep-more-of-it">After the rate: keep more of it</h2>
   <p>A market rate is only the starting point — platform fees decide what you actually keep. Run your rate through the fee math before you quote:</p>
   <ul>
     <li><a href="/upwork-fee-calculator.html">Upwork Fee Calculator</a> — Upwork's 0–15% per-contract fee, forward and reverse</li>
@@ -445,7 +459,7 @@ select{font-size:1rem;padding:10px 12px;border:1.5px solid var(--line);border-ra
   <div class="authorbox">
     <div class="avatar" aria-hidden="true">GM</div>
     <div>
-      <h2 style="margin:0 0 6px">About the author</h2>
+      <h2 style="margin:0 0 6px" id="about-the-author">About the author</h2>
       <p style="margin:0"><strong>Gurdeep Maney</strong> is the founder of USA Freelance Calculator, a free connected toolkit that helps US freelancers price work, compare platform fees, and plan 1099 taxes — no ads, no signup, calculations run live in your browser. <a href="/about.html">More about the site</a>.</p>
     </div>
   </div>

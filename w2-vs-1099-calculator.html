@@ -23,7 +23,11 @@
   "operatingSystem": "Any (web browser)",
   "url": "https://usafreelancecalculator.com/w2-vs-1099-calculator.html",
   "description": "Convert a W-2 salary to the break-even 1099 hourly rate that replaces employer payroll tax (2026 FICA: 6.2% Social Security up to $184,500 plus 1.45% Medicare), health insurance, 401(k) match, other benefits and business expenses, divided by realistic billable hours.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
   "featureList": [
     "Break-even 1099 hourly rate from a W-2 salary",
     "W-2 true hourly rate (total compensation per working hour)",
@@ -31,7 +35,17 @@
     "Equivalent W-2 salary for a 1099 hourly offer",
     "Billable-hours sensitivity table",
     "Runs entirely in the browser; no sign-up"
-  ]
+  ],
+  "dateModified": "2026-12-05",
+  "author": {
+    "@type": "Person",
+    "name": "Gurdeep Maney"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "USA Freelance Calculator",
+    "url": "https://usafreelancecalculator.com/"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -179,6 +193,7 @@ footer.site a{color:#fff}
   <div class="wrap">
     <h1>W-2 vs 1099 Calculator: What Hourly Rate Matches Your Salary?</h1>
     <p>This free <strong>W-2 vs 1099 calculator</strong> converts a salary into the break-even <strong>1099 hourly rate</strong> that truly replaces it — after the employer payroll tax, health insurance, 401(k) match and paid time off a salary quietly includes. An $85,000 salary is $40.87 an hour on paper (salary ÷ 2,080), but the contract rate that leaves you equally well off is about <strong>$70.27 an hour</strong> at 1,500 billable hours a year.</p>
+    <p style="font-size:13px;color:#dbeafe;margin-top:8px">Last updated December 5, 2026 · By Gurdeep Maney · Free, no sign-up</p>
     <p>Enter your salary and benefits below, or flip it around: paste a 1099 offer and see the W-2 salary it really equals. Everything runs in your browser — nothing is uploaded or stored.</p>
     <div class="badges">
       <span>2026 tax figures</span><span>Free · no sign-up</span><span>Live results</span><span>Part of the 5-tool freelance toolkit</span>
@@ -189,7 +204,7 @@ footer.site a{color:#fff}
 <main class="wrap">
 <div class="grid">
   <section class="card" aria-label="Calculator inputs">
-    <h2>Your W-2 job</h2>
+    <h2 id="your-w-2-job">Your W-2 job</h2>
     <label for="salary">W-2 annual salary
       <span class="hint">Gross salary before tax, as on the offer letter.</span></label>
     <div class="inrow"><span class="pre">$</span><input type="number" id="salary" value="85000" min="0" step="500" inputmode="decimal"></div>
@@ -227,8 +242,20 @@ footer.site a{color:#fff}
     <p class="note">Results update as you type. The defaults reproduce the $85,000 worked example below.</p>
   </section>
 
+  <nav class="card" aria-label="On this page" style="padding:16px 20px">
+    <h2 style="font-size:17px;margin:0 0 8px">On this page</h2>
+    <ul style="margin:0;padding-left:18px;line-height:1.7">
+      <li><a href="#your-w-2-job">Your W-2 job</a></li>
+      <li><a href="#your-break-even-1099-rate">Your break-even 1099 rate</a></li>
+      <li><a href="#how-do-you-convert-a-salary-to-a-1099-rate">How do you convert a salary to a 1099 rate?</a></li>
+      <li><a href="#what-1099-rate-matches-a-60-000-85-000-or-100-000-salary">What 1099 rate matches a $60,000, $85,000 or $100,000 salary?</a></li>
+      <li><a href="#is-the-1-3-1-5-rule-accurate">Is the 1.3–1.5× rule accurate?</a></li>
+      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+      <li><a href="#methodology-sources-and-limits">Methodology, sources and limits</a></li>
+    </ul>
+  </nav>
   <section class="card" aria-label="Results">
-    <h2>Your break-even 1099 rate</h2>
+    <h2 id="your-break-even-1099-rate">Your break-even 1099 rate</h2>
     <div class="big" aria-live="polite"><span id="beRate">$70.27</span> <small>per billable hour</small></div>
     <p class="note" id="beSub">Day rate $562.15 (8 billable hours) · <span id="beHours">1,500</span> billable hours/year</p>
 
@@ -266,7 +293,7 @@ footer.site a{color:#fff}
 </div>
 
 <section class="card">
-  <h2>How to convert a salary to a 1099 rate: the formula</h2>
+  <h2 id="how-do-you-convert-a-salary-to-a-1099-rate">How do you convert a salary to a 1099 rate?</h2>
   <p>A salary and a contract rate are not the same kind of number. A salary arrives wrapped in things the employer pays for — half of Social Security and Medicare tax, health insurance, a retirement match, paid time off — and it is paid for every working day whether or not there is client work. A 1099 rate is business revenue: it is paid only for hours a client accepts, and out of it you must fund everything the employer used to fund, plus the cost of running the business. The conversion therefore has three steps:</p>
   <div class="formula">
     <code>Revenue to replace = salary + employer FICA + benefits + business expenses</code><br>
@@ -279,12 +306,11 @@ footer.site a{color:#fff}
 </section>
 
 <section class="card">
-  <h2>Worked examples: $60,000, $85,000 and $100,000 salaries</h2>
+  <h2 id="what-1099-rate-matches-a-60-000-85-000-or-100-000-salary">What 1099 rate matches a $60,000, $85,000 or $100,000 salary?</h2>
   <p>All three examples use the same planning assumptions so the salaries are comparable: $7,500 a year of employer-paid health insurance, a 4% 401(k) match, $3,000 of business expenses, and 1,500 billable hours a year (30 billable hours a week × 50 weeks). Change any assumption in the calculator above and every figure updates.</p>
 
   <h3>Example 1 — a $60,000 salary</h3>
-  <div class="tablewrap"><table>
-    <tr><th>Step</th><th class="num">Amount</th></tr>
+  <div class="tablewrap"><table><thead><tr><th>Step</th><th class="num">Amount</th></tr></thead><tbody>
     <tr><td>Salary</td><td class="num">$60,000.00</td></tr>
     <tr><td>Employer FICA (7.65% — salary is below the $184,500 wage base)</td><td class="num">+$4,590.00</td></tr>
     <tr><td>Health insurance (employer share)</td><td class="num">+$7,500.00</td></tr>
@@ -293,12 +319,11 @@ footer.site a{color:#fff}
     <tr><td>Business expenses</td><td class="num">+$3,000.00</td></tr>
     <tr class="total"><td>Revenue the contract must bring in</td><td class="num">$77,490.00</td></tr>
     <tr><td>÷ 1,500 billable hours</td><td class="num"><strong>$51.66 / hr</strong></td></tr>
-  </table></div>
+  </tbody></table></div>
   <p>The naive conversion says $28.85 an hour ($60,000 ÷ 2,080). The honest break-even is <strong>$51.66 an hour</strong> — 1.79× the naive figure, or a $413.28 day rate. Per working hour the job itself pays $37.25 ($74,490 ÷ 2,000 hours actually worked).</p>
 
   <h3>Example 2 — an $85,000 salary, and a $75/hr offer</h3>
-  <div class="tablewrap"><table>
-    <tr><th>Step</th><th class="num">Amount</th></tr>
+  <div class="tablewrap"><table><thead><tr><th>Step</th><th class="num">Amount</th></tr></thead><tbody>
     <tr><td>Salary</td><td class="num">$85,000.00</td></tr>
     <tr><td>Employer FICA (7.65%)</td><td class="num">+$6,502.50</td></tr>
     <tr><td>Health insurance (employer share)</td><td class="num">+$7,500.00</td></tr>
@@ -307,12 +332,11 @@ footer.site a{color:#fff}
     <tr><td>Business expenses</td><td class="num">+$3,000.00</td></tr>
     <tr class="total"><td>Revenue the contract must bring in</td><td class="num">$105,402.50</td></tr>
     <tr><td>÷ 1,500 billable hours</td><td class="num"><strong>$70.27 / hr</strong></td></tr>
-  </table></div>
+  </tbody></table></div>
   <p>Break-even: <strong>$70.27 an hour</strong> ($562.15 a day), 1.72× the $40.87 naive rate. Now suppose a client offers <strong>$75 an hour</strong>. At 1,500 billable hours that is $112,500 of revenue — $7,097.50 a year above break-even. Solving the same equation backward, $75/hr under these assumptions equals a W-2 salary of about <strong>$91,357</strong>. The contract wins, but by a margin of $4.73 an hour, not by the $34 an hour the headline numbers suggest. If billable hours slipped to 1,200, the same $75 offer would fall <em>below</em> break-even ($87.84) — which is why the hours assumption deserves more scrutiny than the rate.</p>
 
   <h3>Example 3 — a $100,000 salary</h3>
-  <div class="tablewrap"><table>
-    <tr><th>Step</th><th class="num">Amount</th></tr>
+  <div class="tablewrap"><table><thead><tr><th>Step</th><th class="num">Amount</th></tr></thead><tbody>
     <tr><td>Salary</td><td class="num">$100,000.00</td></tr>
     <tr><td>Employer FICA (7.65%)</td><td class="num">+$7,650.00</td></tr>
     <tr><td>Health insurance (employer share)</td><td class="num">+$7,500.00</td></tr>
@@ -321,36 +345,34 @@ footer.site a{color:#fff}
     <tr><td>Business expenses</td><td class="num">+$3,000.00</td></tr>
     <tr class="total"><td>Revenue the contract must bring in</td><td class="num">$122,150.00</td></tr>
     <tr><td>÷ 1,500 billable hours</td><td class="num"><strong>$81.43 / hr</strong></td></tr>
-  </table></div>
+  </tbody></table></div>
   <p>Break-even: <strong>$81.43 an hour</strong> ($651.47 a day), 1.69× the $48.08 naive rate. The job pays $59.58 per hour actually worked. Note the pattern across the three examples: the multiplier <em>falls</em> as salary rises (1.79× → 1.72× → 1.69×), because the fixed $7,500 health premium and $3,000 of expenses are spread over a larger salary. Above the $184,500 Social Security wage base it falls further, since the employer's 6.2% stops growing.</p>
 </section>
 
 <section class="card">
-  <h2>The 1.3–1.5× rule, explained honestly</h2>
+  <h2 id="is-the-1-3-1-5-rule-accurate">Is the 1.3–1.5× rule accurate?</h2>
   <p>Contractors are often told to charge "1.3 to 1.5 times" the equivalent W-2 hourly rate. The rule is not wrong, but it hides its most important assumption: <strong>billable hours</strong>. Watch what happens to the $100,000 example as billable hours change — the revenue target never moves, only the denominator does:</p>
-  <div class="tablewrap"><table>
-    <tr><th>Billable hours / year</th><th class="num">Break-even rate</th><th class="num">Multiplier vs $48.08</th></tr>
+  <div class="tablewrap"><table><thead><tr><th>Billable hours / year</th><th class="num">Break-even rate</th><th class="num">Multiplier vs $48.08</th></tr></thead><tbody>
     <tr><td>1,000</td><td class="num">$122.15</td><td class="num">2.54×</td></tr>
     <tr><td>1,200</td><td class="num">$101.79</td><td class="num">2.12×</td></tr>
     <tr><td>1,500</td><td class="num">$81.43</td><td class="num">1.69×</td></tr>
     <tr><td>1,800</td><td class="num">$67.86</td><td class="num">1.41×</td></tr>
     <tr><td>2,080 (every hour billed — unrealistic)</td><td class="num">$58.73</td><td class="num">1.22×</td></tr>
-  </table></div>
+  </tbody></table></div>
   <p>The famous 1.3–1.5× band corresponds to billing roughly 1,700–1,900 hours a year — near-full utilization with almost no unpaid time. That describes a contractor with a steady anchor client, not a freelancer who spends a third of the week on proposals, calls and admin. At a more typical 1,200–1,500 billable hours, the honest multiplier for these examples is 1.7–2.1×. Benefits move it too: family health coverage or a richer match pushes the multiplier up; a bare-bones benefits package pulls it down. Use the rule as a sanity check if you like — then run your own numbers.</p>
 
   <h3>Utilization sensitivity for the $85,000 example</h3>
-  <div class="tablewrap"><table>
-    <tr><th>Billable hours / year</th><th class="num">Break-even 1099 rate</th><th class="num">Multiplier vs $40.87</th><th>What it looks like</th></tr>
+  <div class="tablewrap"><table><thead><tr><th>Billable hours / year</th><th class="num">Break-even 1099 rate</th><th class="num">Multiplier vs $40.87</th><th>What it looks like</th></tr></thead><tbody>
     <tr><td>1,000</td><td class="num">$105.40</td><td class="num">2.58×</td><td>Part-time or heavy business development</td></tr>
     <tr><td>1,200</td><td class="num">$87.84</td><td class="num">2.15×</td><td>~62% billable share of a 40-hr week, 48 weeks</td></tr>
     <tr><td>1,500</td><td class="num">$70.27</td><td class="num">1.72×</td><td>30 billable hrs/week, 50 weeks (calculator default)</td></tr>
     <tr><td>1,800</td><td class="num">$58.56</td><td class="num">1.43×</td><td>High utilization, minimal unpaid time</td></tr>
-  </table></div>
+  </tbody></table></div>
   <p>Not sure how many hours you really bill? Our guide to <a href="https://blog.usafreelancecalculator.com/2026/10/1099-vs-w2-contractor-hourly-rate.html">calculating your contractor rate from a W-2 salary</a> walks through estimating billable capacity with a short time audit, and the <a href="/hourly-rate-calculator.html">Freelance Hourly Rate Calculator</a> turns a rate and a schedule into monthly and yearly earnings.</p>
 </section>
 
 <section class="card">
-  <h2>Frequently asked questions</h2>
+  <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
   <details>
     <summary>How do I convert a W-2 salary to a 1099 hourly rate?</summary>
@@ -394,7 +416,7 @@ footer.site a{color:#fff}
 </section>
 
 <section class="card">
-  <h2>Methodology, sources and limits</h2>
+  <h2 id="methodology-sources-and-limits">Methodology, sources and limits</h2>
   <p><span class="updated">2026 figures · checked December 2026</span></p>
   <p>This calculator uses the <strong>employer-cost replacement method</strong>. It totals what a W-2 job costs the employer and delivers to the employee — salary, employer payroll tax, health insurance, retirement match and other benefits — adds the contractor's business expenses, and divides by realistic billable hours. The equivalent-salary result solves the same equation backward for the salary that a given 1099 offer would replace, including the Social Security wage-base cap and a percentage-based 401(k) match.</p>
   <p><strong>2026 figures used, with sources:</strong></p>
@@ -411,7 +433,7 @@ footer.site a{color:#fff}
   <a class="cta secondary" href="/income-goal-planner.html">Plan from an income goal instead</a>
 </section>
 <section class="card">
-  <h2>More free tools for US freelancers</h2>
+  <h2 id="more-free-tools-for-us-freelancers">More free tools for US freelancers</h2>
   <p>Once you know your break-even 1099 rate, price the work itself:</p>
   <ul>
     <li><a href="/freelance-developer-hourly-rate-calculator.html">Freelance Developer Hourly Rate Calculator</a> — web vs software rate bands and dev project pricing</li>

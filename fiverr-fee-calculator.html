@@ -23,7 +23,11 @@
   "operatingSystem": "Any (web browser)",
   "url": "https://usafreelancecalculator.com/fiverr-fee-calculator.html",
   "description": "Calculate Fiverr's 20% seller commission on any gig price, extras and tips: fee per order, amount received, monthly and yearly earnings at your order volume, reverse pricing (what to charge to keep a target amount), and a comparison with Upwork's fee.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
   "featureList": [
     "Fiverr 20% commission per order, including extras and tips",
     "Amount you actually receive per order",
@@ -31,7 +35,17 @@
     "Reverse mode: what to charge to keep a target amount",
     "Fiverr vs Upwork fee comparison",
     "Runs entirely in the browser; no sign-up"
-  ]
+  ],
+  "dateModified": "2026-12-05",
+  "author": {
+    "@type": "Person",
+    "name": "Gurdeep Maney"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "USA Freelance Calculator",
+    "url": "https://usafreelancecalculator.com/"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -191,6 +205,7 @@ footer.site a{color:#fff}
   <div class="wrap">
     <h1>Fiverr Fee Calculator</h1>
     <p>Fiverr keeps <strong>20% of every completed order</strong> — including Gig Extras and tips — and you receive the other 80%. This free Fiverr commission calculator doubles as a Fiverr earnings calculator: it shows exactly what you keep per gig, what that adds up to each month, and what to charge so the fee never eats your target.</p>
+    <p style="font-size:13px;color:#dbeafe;margin-top:8px">Last updated December 5, 2026 · By Gurdeep Maney · Free, no sign-up</p>
     <p><span class="updated">Fee figures verified against Fiverr's Help Center · December 1, 2026</span></p>
     <div class="badges">
       <span>Free · no sign-up</span>
@@ -205,7 +220,7 @@ footer.site a{color:#fff}
 <div class="wrap">
 
   <div class="card" id="calculator">
-    <h2>Calculate your Fiverr earnings</h2>
+    <h2 id="calculate-your-fiverr-earnings">Calculate your Fiverr earnings</h2>
     <div class="grid">
       <div>
         <label for="price">Gig price (order amount)
@@ -268,7 +283,18 @@ footer.site a{color:#fff}
   </div>
 
   <div class="card">
-    <h2>How much does Fiverr take? The quick table</h2>
+    <nav class="card" aria-label="On this page" style="padding:16px 20px">
+    <h2 style="font-size:17px;margin:0 0 8px">On this page</h2>
+    <ul style="margin:0;padding-left:18px;line-height:1.7">
+      <li><a href="#calculate-your-fiverr-earnings">Calculate your Fiverr earnings</a></li>
+      <li><a href="#how-much-does-fiverr-take-the-quick-table">How much does Fiverr take? The quick table</a></li>
+      <li><a href="#how-do-fiverr-fees-work">How do Fiverr fees work?</a></li>
+      <li><a href="#how-do-you-price-so-fiverr-s-20-stops-mattering">How do you price so Fiverr&#x27;s 20% stops mattering?</a></li>
+      <li><a href="#methodology-sources">Methodology &amp; sources</a></li>
+      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+    </ul>
+  </nav>
+  <h2 id="how-much-does-fiverr-take-the-quick-table">How much does Fiverr take? The quick table</h2>
     <p>Fiverr's commission is a flat 20% of the purchase amount, so the math is the same at every price point: multiply the order total by 0.8 to get what lands in your Fiverr balance.</p>
     <div class="tablewrap">
     <table>
@@ -288,7 +314,7 @@ footer.site a{color:#fff}
   </div>
 
   <div class="card">
-    <h2>How Fiverr fees work</h2>
+    <h2 id="how-do-fiverr-fees-work">How do Fiverr fees work?</h2>
     <h3>The seller commission: 20% of everything</h3>
     <p>Fiverr's Help Center puts it plainly: <em>"For every order you complete, you earn 80% of the purchase amount, including Gig Extras and tips."</em> There is no volume discount and no lower rate at higher seller levels — a New Seller and a Top Rated seller both keep 80%. The 20% is deducted automatically when the order completes; you never see it as a separate bill.</p>
     <h3>The buyer service fee is separate — and not your problem</h3>
@@ -305,7 +331,7 @@ footer.site a{color:#fff}
   </div>
 
   <div class="card">
-    <h2>Pricing strategy: make the 20% irrelevant</h2>
+    <h2 id="how-do-you-price-so-fiverr-s-20-stops-mattering">How do you price so Fiverr's 20% stops mattering?</h2>
     <p>The fee only hurts when you price as if it doesn't exist. Sellers who do well on Fiverr treat the 20% as a known cost and build it into the sticker price:</p>
     <ul>
       <li><strong>Price backwards from your target.</strong> Decide what the work must pay you — say $100 for a two-hour job, a $50 effective hourly rate. Divide by 0.8: your gig price is $125. The buyer sees $125; you keep your $100. Use the reverse mode above, and sanity-check the hourly math with the <a href="/hourly-rate-calculator.html">Hourly Rate Calculator</a>.</li>
@@ -321,7 +347,7 @@ footer.site a{color:#fff}
   </div>
 
   <div class="card">
-    <h2>Methodology &amp; sources</h2>
+    <h2 id="methodology-sources">Methodology &amp; sources</h2>
     <p>This calculator applies Fiverr's published seller commission exactly as Fiverr states it: freelancers earn <strong>80% of the purchase amount, including Gig Extras and tips</strong>, so the commission is 20% of the order total (gig price + extras + tips). Amounts received are computed as order total × 0.8; reverse pricing divides your target by 0.8. Monthly and yearly figures multiply the per-order amount by your order volume and by 12. The Upwork column uses a 10% baseline for comparison; Upwork's actual freelancer fee varies by contract.</p>
     <p>The calculator does not deduct payout-method fees, Early Payout's optional 1%, currency conversion, or taxes — those depend on your country, payout choice and tax situation. Earnings shown are before taxes, matching how Fiverr presents them.</p>
     <ul class="sources">
@@ -333,7 +359,7 @@ footer.site a{color:#fff}
   </div>
 
   <div class="card">
-    <h2>Frequently asked questions</h2>
+    <h2 id="frequently-asked-questions">Frequently asked questions</h2>
     <details><summary>How much does Fiverr take from sellers?</summary><p>Fiverr keeps 20% of every completed order. Fiverr's Help Center states that for every order you complete, you earn 80% of the purchase amount, including Gig Extras and tips. On a $100 gig you receive $80 and Fiverr keeps $20.</p></details>
     <details><summary>Does Fiverr take a fee from tips and gig extras?</summary><p>Yes. The 20% commission applies to the full purchase amount, which includes Gig Extras and tips. A $100 order with a $20 tip totals $120, so you receive $96 and Fiverr keeps $24.</p></details>
     <details><summary>What should I charge on Fiverr to keep $100?</summary><p>Divide the amount you want to keep by 0.8. To keep $100 you must charge $125, because Fiverr keeps 20% of $125 ($25), leaving you $100. The general rule: multiply your target by 1.25.</p></details>
@@ -347,7 +373,7 @@ footer.site a{color:#fff}
   </div>
 
   <div class="card">
-    <h2>Keep your numbers connected</h2>
+    <h2 id="keep-your-numbers-connected">Keep your numbers connected</h2>
     <p>Platform fees are only one line in a freelance budget. Run the amount you actually receive through the rest of the toolkit:</p>
     <ul>
       <li><a href="/hourly-rate-calculator.html">Hourly Rate Calculator</a> — what your Fiverr income means per billable hour</li>
