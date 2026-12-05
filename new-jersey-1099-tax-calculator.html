@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>New Jersey 1099 Tax Calculator 2026</title>
-<meta name="description" content="Estimate federal + New Jersey tax for freelancers: SE tax, 1.4%–10.75% NJ brackets, $1,000/$1,500 exemptions, set-aside % and NJ-1040-ES payments. Free.">
+<meta name="description" content="New Jersey 1099 tax calculator 2026: $75k profit → $19,697 total tax (1.4%–10.75% brackets). SE tax, set-aside % and NJ-1040-ES payments. Free.">
 <link rel="canonical" href="https://usafreelancecalculator.com/new-jersey-1099-tax-calculator.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="New Jersey 1099 Tax Calculator 2026 — Federal + 1.4%–10.75% State Tax">
@@ -151,9 +151,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
-.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
-  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -210,27 +208,22 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
-  </div>
 
   <h3>Payment schedule</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), New Jersey (NJ-1040-ES)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">New Jersey (NJ-1040-ES)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
-  </div>
   <p class="hint">The IRS and New Jersey share all four due dates. New Jersey estimates (Form NJ-1040-ES) are required if you expect to owe more than $400 of New Jersey tax after withholding and credits — a single freelancer crosses that line at roughly $27,857 of profit. The safe harbor is the lesser of 80% of this year's New Jersey tax or 100% of last year's (no 110% high-income tier); underpayment is charged as interest on Form NJ-2210 at the prime rate plus 3% (10.00% for 2026). Skip the January 15 installment if you file your 2026 return and pay the full balance by February 15, 2027 (February 16 in 2027, because the 15th is Presidents Day). The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>New Jersey tax at a glance (single filer, no dependents, no W-2 income)</h2>
   <p>Same calculator, six profit levels. New Jersey tax is computed on gross income minus the $1,000 personal exemption — watch New Jersey's effective rate climb from 1.46% of profit at $30,000 toward 5.49% at $250,000 as the brackets steepen, while the federal layer does most of the damage at every level:</p>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, New Jersey tax, Combined total">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">New Jersey tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">NJ quarterly</th></tr></thead>
     <tbody>
@@ -242,7 +235,6 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$13,735.05</td><td class="num">$90,158.56</td><td class="num">36.06%</td><td class="num">$3,433.76</td></tr>
     </tbody>
   </table>
-  </div>
   <p>Three patterns matter. First, the federal layer dominates at every level — at $75,000 it is $17,101.47 of the $19,697.47 total — because the 15.3% self-employment tax applies from the first dollar. Second, New Jersey's graduated brackets are gentler than the 10.75% headline suggests: the 5.525% rate starts at $40,000 of taxable income ($41,000.00 of single-filer profit) and the 6.37% rate at $75,000 ($76,000.00 of profit), and because New Jersey taxes profit itself — no half-SE deduction dilutes the base — New Jersey's effective rate converges on 6.37% of profit (1.46% at $30,000, 3.46% at $75,000, 5.49% at $250,000). New Jersey tax is $0 until gross income passes the $10,000 filing threshold — then it jumps: at $10,001 of profit the tax is $126.01 on $9,001.00 of taxable income, a cliff worth knowing about if you are near the line. Third, New Jersey sits in the cheaper half of our comparison at typical freelance incomes but crosses its neighbors as income grows: at $30,000 it charges $437.50 — more than California's $222.09 and Arizona's $294.51, but less than North Carolina's $603.71, Georgia's $642.74, Pennsylvania's $921.00 (state-only), New York's $908.55 and Illinois's $1,235.30. By $75,000 New Jersey ($2,596.00) has edged past Pennsylvania state-only ($2,302.50) and Colorado ($2,358.46) while still undercutting California ($2,774.57), New York ($3,166.88) and Illinois ($3,305.43); by $250,000 it ($13,735.05) undercuts California ($19,004.98) by $5,269.93 and New York ($14,327.79) by $592.74. The crossovers: New Jersey passes Pennsylvania (state-only) near $63,045 of profit and California near $67,785 (New Jersey cheaper above), is cheaper than Georgia only between roughly $22,892 and $83,199 of profit, passes Michigan near $91,472, Illinois near $115,565 and Virginia near $134,069; North Carolina and Colorado stay cheaper at every level from $20,000 to $300,000, and New York only becomes cheaper above roughly $2.53 million of profit.</p>
 </section>
 

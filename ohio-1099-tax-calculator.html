@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ohio 1099 Tax Calculator 2026</title>
-<meta name="description" content="Ohio 1099 tax calculator: federal SE tax + Ohio tax with the $250,000 business income deduction + Columbus, Cleveland or Cincinnati city tax. Free.">
+<meta name="description" content="Ohio 1099 tax calculator 2026: Ohio state tax is $0 on $75k profit thanks to the $250,000 business income deduction. Columbus/Cleveland/Cincinnati tax included. Free.">
 <link rel="canonical" href="https://usafreelancecalculator.com/ohio-1099-tax-calculator.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ohio 1099 Tax Calculator 2026 — Federal + Ohio Business Income Deduction + City Tax">
@@ -129,10 +129,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
-.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
-@media(max-width:360px){.results{grid-template-columns:minmax(0,1fr)}}
 </style>
-  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -206,20 +203,16 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
-  </div>
 
   <h3>Payment schedule</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Ohio (IT 1040ES)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Ohio (IT 1040ES)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
-  </div>
   <p class="hint">Federal and Ohio estimates share the same four due dates. Ohio estimates are required only if your expected Ohio tax after withholding and credits is more than $500; the safe harbor is the smaller of 90% of this year's Ohio tax or 100% of last year's, with underpayment charged as interest on Form IT/SD 2210 (7% for 2026). When the business income deduction brings your Ohio AGI to $0 — true for most freelancers below roughly $267,000 of profit — no Ohio estimates and no IT 1040 return are due at all, though a city return is still required. The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in.</p>
   <div id="local-schedule"></div>
 </section>
@@ -227,7 +220,6 @@
 <section class="card">
   <h2>Ohio tax at a glance (single filer, no dependents, no W-2 income, Columbus 2.5% city tax)</h2>
   <p>Same calculator, six profit levels, with Columbus's 2.5% municipal tax switched on. The Ohio column is the story: it reads $0.00 all the way to $250,000 of profit, because the business income deduction deducts every dollar of business income included in federal AGI (at $250,000 of profit that is $235,213.31 — federal AGI after the half-SE deduction — still under the $250,000 cap). Ohio state tax only appears once profit passes roughly $267,000. What grows instead is the city column, a flat 2.5% of profit with no deduction of any kind:</p>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Ohio state tax, Columbus tax (2.5%)">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Ohio state tax</th><th class="num">Columbus tax (2.5%)</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">Ohio quarterly</th></tr></thead>
     <tbody>
@@ -239,7 +231,6 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$0.00</td><td class="num">$6,250.00</td><td class="num">$82,673.51</td><td class="num">33.07%</td><td class="num">$0.00</td></tr>
     </tbody>
   </table>
-  </div>
   <p>Three patterns matter. First, the federal layer dominates — at $75,000 it is $17,101.47 of the $18,976.47 total — because the 15.3% self-employment tax applies from the first dollar and Ohio adds nothing. Second, Ohio state-only is as cheap as a no-income-tax state at every level in this table: switch the city selector to "No municipal tax" and Ohio's totals are identical to Texas, Florida and Washington ($17,101.47 at $75,000; $82,673.51 at $250,000). Third, the city you pick moves the answer more than the state does: at $75,000, Cincinnati's 1.8% gives $18,451.47 — just $9.96 above Arizona's $18,441.51 — while Columbus and Cleveland give $18,976.47, still $899.57 under California ($19,876.04), $1,177.50 under Pennsylvania with a typical 1% local tax ($20,153.97) and $3,361.28 under New York City ($22,337.75). City estimates at these levels run $168.75, $337.50, $421.88, $562.50, $843.75 and $1,406.25 per installment (22.5% of the annual city tax, four times, with the last 10% due with the city return). Past roughly $267,000 of profit the Ohio column finally wakes up: at $300,000 the state charges $979.31 (Example 3).</p>
 </section>
 
@@ -570,12 +561,12 @@
       if (r.muniProfit >= 200){
         var mdates = ["Wed, Apr 15, 2026", "Mon, Jun 15, 2026", "Tue, Sep 15, 2026", "Tue, Dec 15, 2026"];
         ls += "<h3>" + cityName + " municipal tax estimates (" + rateLabel(r.muniRate) + " on freelance profit)</h3>";
-        ls += '<div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Local payment schedule">' + "<table><thead><tr><th>Due date</th><th class=\"num\">City tax agency</th></tr></thead><tbody>";
+        ls += "<table><thead><tr><th>Due date</th><th class=\"num\">City tax agency</th></tr></thead><tbody>";
         for (var j = 0; j < 4; j++){
           ls += "<tr><td>" + mdates[j] + "</td><td class=\"num\">" + money(r.muniInstallment) + "</td></tr>";
         }
         ls += "<tr class=\"total\"><td>Paid by Dec 15 (90% of city tax on profit)</td><td class=\"num\">" + money(4 * r.muniInstallment) + "</td></tr>";
-        ls += "</tbody></table></div>";
+        ls += "</tbody></table>";
         ls += "<p class=\"hint\">Ohio city estimates are four installments of 22.5% of the annual tax (90% by December 15), with the remaining " + money(r.muniBalance) + " due with the city return on Thu, Apr 15, 2027. The safe harbor is 90% of this year's city tax or 100% of last year's. The amounts cover the tax on your freelance profit" +
           (w2 > 0 ? "; the " + money(r.muniWages) + " on your W-2 wages is withheld by your employer" : "") +
           ". Estimates are required because the expected city tax on profit is $200 or more. Pay through your city's agency — RITA for most municipalities, CCA for the Cleveland area, or the city itself in Columbus and Cincinnati.</p>";

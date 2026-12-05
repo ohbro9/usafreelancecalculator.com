@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Massachusetts 1099 Tax Calculator 2026</title>
-<meta name="description" content="Estimate federal + Massachusetts tax for freelancers: SE tax, flat 5% MA rate, $4,400 exemption, 4% surtax and Form 1-ES payments. Free, no sign-up.">
+<meta name="description" content="Massachusetts 1099 tax calculator 2026: $75k profit → $20,531 total tax (flat 5% MA rate, $2,000 SE-tax deduction cap). Form 1-ES payments. Free.">
 <link rel="canonical" href="https://usafreelancecalculator.com/massachusetts-1099-tax-calculator.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Massachusetts 1099 Tax Calculator 2026 — Federal + Flat 5% State Tax">
@@ -151,9 +151,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
-.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
-  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -211,27 +209,22 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
-  </div>
 
   <h3>Payment schedule</h3>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Massachusetts (Form 1-ES)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Massachusetts (Form 1-ES)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
-  </div>
   <p class="hint">Federal and Massachusetts estimates share the same four due dates — April 15, June 15 and September 15, 2026 and January 15, 2027 (the Department of Revenue's web page lists the second 2026 Massachusetts installment as June 16; the printed 2026 Form 1-ES says June 15, so pay by June 15 and you are on time under either). Massachusetts estimates are required if you expect to owe more than $400 of Massachusetts tax on income not subject to withholding; your payments plus withholding must reach the smaller of 80% of this year's Massachusetts tax or 100% of last year's (last year must have been a 12-month year with a Massachusetts return filed; there is no 110% tier). Underpayment is charged as interest at the Department's quarterly rate (8% in the first quarter of 2026). The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>Massachusetts tax at a glance (single filer, no W-2 income, no dependents)</h2>
   <p>Same calculator, six profit levels. Massachusetts tax is 5.00% of profit minus a fixed $6,400 of shelter ($2,000 employment-tax deduction + $4,400 personal exemption) — watch the Massachusetts effective rate climb from 3.93% of profit at $30,000 toward the 5.00% headline as that fixed shelter dilutes, while the federal layer does most of the damage at every level:</p>
-  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Massachusetts tax, Combined total">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Massachusetts tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">MA quarterly</th></tr></thead>
     <tbody>
@@ -243,7 +236,6 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$12,180.00</td><td class="num">$88,603.51</td><td class="num">35.44%</td><td class="num">$3,045.00</td></tr>
     </tbody>
   </table>
-  </div>
   <p>Three patterns matter. First, the federal layer dominates at every level — at $75,000 it is $17,101.47 of the $20,531.47 total — because the 15.3% self-employment tax applies from the first dollar. Second, Massachusetts' base is wide from the start: with no standard deduction and the employment-tax deduction capped at $2,000, the state already takes 3.93% of profit at $30,000 (against Colorado's 1.73% and California's $222.09 at the same income) and 4.57% at $75,000; the only true shelter at the bottom is no-tax status, which zeroes Massachusetts tax below about $9,316 of single-filer profit. Third, Massachusetts is expensive in the middle but overtaken at the top: it is dearer than Illinois above about $43,835 of profit and second only to New York City at $75,000, yet California's progressive brackets pass it above about $91,280, New York's above about $126,263 and Virginia's above about $143,728 — by $250,000 Massachusetts ($88,603.51) undercuts California by $6,824.98 and New York by $2,147.79, while Georgia, North Carolina, Colorado and Arizona stay cheaper at every level shown. Note the estimates switch: Massachusetts tax passes the $400 trigger at exactly $14,400 of single-filer profit, so every row in this table needs Form 1-ES payments.</p>
 </section>
 
