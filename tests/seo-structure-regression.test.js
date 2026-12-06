@@ -55,7 +55,7 @@ const pageSpecs = [
     key: 'home',
     path: 'index.html',
     canonical: `${SITE}/`,
-    title: 'Freelance Calculator for US Freelancers | 5 Free Tools',
+    title: 'Freelance Calculator for US Freelancers | 41 Free Tools',
     h1: 'Freelance Calculator for US Freelancers: 5 Connected Tools',
   },
   {
@@ -130,7 +130,7 @@ check('home and hourly H1 are distinct', () => {
 const homeHtml = pages.get('home').html;
 check('home description owns five-tool hub intent', () => {
   const description = metaContent(homeHtml, 'description');
-  assert.match(description, /freelance calculator toolkit/i);
+  assert.match(description, /41 free calculators/i);
   assert.match(description, /US\s+freelancers/i);
   for (const tool of [/hourly rate/i, /Upwork\/Fiverr fees/i, /1099 taxes/i, /income goals/i, /budget/i]) {
     assert.match(description, tool);

@@ -128,6 +128,7 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
+.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
   <script defer src="/assets/js/site-analytics.js"></script>
 </head>
@@ -207,16 +208,20 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
+  </div>
 
   <h3>Payment schedule</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Pennsylvania (REV-414)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Pennsylvania (REV-414)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
+  </div>
   <p class="hint">Federal and Pennsylvania estimates share the same four due dates. Pennsylvania estimates are required if your expected state tax after withholding and credits is $430 or more for 2026 ($14,000 of income not subject to withholding; the threshold rises to $17,000 for 2027); the safe harbor is the smaller of 90% of this year's Pennsylvania tax or 100% of last year's Pennsylvania taxable income × 3.07%, with underpayment charged as interest on Form REV-1630 (7% for 2026). The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in.</p>
   <div id="local-schedule"></div>
 </section>
@@ -224,6 +229,7 @@
 <section class="card">
   <h2>Pennsylvania tax at a glance (single filer, no dependent children, no W-2 income, typical 1% local EIT)</h2>
   <p>Same calculator, six profit levels, with the typical 1% local earned income tax switched on. Watch the Pennsylvania column: the state tax is exactly 3.07% of profit at every level — $921.00 at $30,000, $7,675.00 at $250,000 — because Pennsylvania has no standard deduction to dilute it. In North Carolina and Georgia the state effective rate climbs toward the headline rate as income grows; in Pennsylvania it starts there:</p>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Pennsylvania tax, Local EIT (1%)">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Pennsylvania tax</th><th class="num">Local EIT (1%)</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">PA quarterly</th></tr></thead>
     <tbody>
@@ -235,6 +241,7 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$7,675.00</td><td class="num">$2,500.00</td><td class="num">$86,598.51</td><td class="num">34.64%</td><td class="num">$1,918.75</td></tr>
     </tbody>
   </table>
+  </div>
   <p>Three patterns matter. First, the federal layer still dominates — at $75,000 it is $17,101.47 of the $20,153.97 total — because the 15.3% self-employment tax applies from the first dollar. Second, Pennsylvania's missing standard deduction bites hardest at the bottom: at $30,000 of profit the state charges $921.00, more than North Carolina ($603.71), Georgia ($642.74), California ($222.09) and even New York ($908.55) — only Illinois ($1,235.30) charges more, despite Pennsylvania having the lowest headline rate of the group. Third, the low rate wins back as profit rises, but only on a state-only basis: Pennsylvania's state tax passes Georgia's at roughly $47,800 of profit, California's at roughly $65,400 and North Carolina's at roughly $79,700. Add the typical 1% EIT and the combined state-plus-local layer is 4.07% of profit, which stays above North Carolina's state tax at every level — by $780.14 at $75,000 and $1,298.71 at $250,000. Where you live inside Pennsylvania matters as much as the state rate: switch the local selector above to Pittsburgh or Philadelphia to see the same profit cost $21,653.97 or $24,004.85 at the $75,000 level.</p>
 </section>
 
@@ -549,22 +556,22 @@
     if (localMode === "eit1" || localMode === "pittsburgh" || localMode === "custom"){
       var ldates = ["Thu, Apr 30, 2026", "Fri, Jul 31, 2026", "Sat, Oct 31, 2026", "Sun, Jan 31, 2027"];
       ls += "<h3>Local earned income tax estimates (" + rateLabel(r.local.rate) + " on freelance profit)</h3>";
-      ls += "<table><thead><tr><th>Due date</th><th class=\"num\">Local collector</th></tr></thead><tbody>";
+      ls += "<div class='state-tax-table-scroll' role='region' tabindex='0' aria-label='Pennsylvania local estimated payment schedule'><table><thead><tr><th>Due date</th><th class=\"num\">Local collector</th></tr></thead><tbody>";
       for (var j = 0; j < 4; j++){
         ls += "<tr><td>" + ldates[j] + "</td><td class=\"num\">" + money(r.local.quarterly) + "</td></tr>";
       }
       ls += "<tr class=\"total\"><td>Total on profit</td><td class=\"num\">" + money(r.local.onProfit) + "</td></tr>";
-      ls += "</tbody></table>";
+      ls += "</tbody></table></div>";
       ls += "<p class=\"hint\">Local EIT estimates go to your Act 32 tax collector on the standard quarterly dates above, with an annual local return due April 15. The amounts cover the tax on your freelance profit" +
         (w2 > 0 ? "; the " + money(r.local.onWages) + " on your W-2 wages is withheld by your employer (at the higher of your resident and worksite rates)" : "") +
         ". Your exact combined municipality + school district rate comes from your PSD code — use the custom-rate option if it is not 1%.</p>";
     } else if (localMode === "philly"){
       ls += "<h3>Philadelphia payment schedule</h3>";
-      ls += "<table><thead><tr><th>Due date</th><th class=\"num\">Philadelphia DOR</th></tr></thead><tbody>";
+      ls += "<div class='state-tax-table-scroll' role='region' tabindex='0' aria-label='Pennsylvania local estimated payment schedule'><table><thead><tr><th>Due date</th><th class=\"num\">Philadelphia DOR</th></tr></thead><tbody>";
       ls += "<tr><td>Wed, Apr 15, 2026 — NPT estimate (25% of prior-year NPT)</td><td class=\"num\">" + money(r.local.nptInstallment) + "</td></tr>";
       ls += "<tr><td>Mon, Jun 15, 2026 — NPT estimate (25% of prior-year NPT)</td><td class=\"num\">" + money(r.local.nptInstallment) + "</td></tr>";
       ls += "<tr><td>Wed, Apr 15, 2026 — BIRT estimate (100% of prior-year BIRT, with return)</td><td class=\"num\">" + money(r.local.birt) + "</td></tr>";
-      ls += "</tbody></table>";
+      ls += "</tbody></table></div>";
       ls += "<p class=\"hint\">Philadelphia estimates are based on the prior year's tax, so the amounts above use this year's computed NPT (after the 60% BIRT credit) and BIRT as stand-ins. The NPT return is due April 15 even at a loss, and the balance settles with the return; from your second year you may instead pay BIRT in four 25% quarterly installments (Apr 15 / Jun 15 / Sep 15 / Jan 15). Wage tax on W-2 wages is withheld by your employer" +
         (r.spPct > 0 ? " (the 1.5% reduced rate is applied here directly; in practice it is claimed as a refund with Schedule SP attached)" : "") + ".</p>";
     }

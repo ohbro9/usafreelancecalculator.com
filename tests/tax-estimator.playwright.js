@@ -648,7 +648,9 @@ test('2027 Planning persists and uses 2026 prior-return inputs without taking 20
 });
 
 test('2027 Planning selection is explicit and stale saved years fall back to 2026', async page => {
-  await page.evaluate(() => localStorage.setItem('fte_v1_state', JSON.stringify({
+  // Seed in the new document before application boot rather than racing
+  // the outgoing page's debounced autosave during reload.
+  await page.addInitScript(() => localStorage.setItem('fte_v1_state', JSON.stringify({
     year: 2028, incomeInput: '100000', quarterlyMode: 'safe_harbor',
     priorYearTotalTax: '1000', priorYearAGI: '10000', priorYearEligible: true,
   })));
