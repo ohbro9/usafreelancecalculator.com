@@ -61,7 +61,7 @@
     {
       "@type": "Question",
       "name": "When are quarterly estimated taxes due in 2026 and 2027?",
-      "acceptedAnswer": { "@type": "Answer", "text": "For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. For tax year 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day, so the deadline moves to the next business day). The periods are uneven: the second payment covers only April and May income." }
+      "acceptedAnswer": { "@type": "Answer", "text": "For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. Projected for tax year 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day, so the deadline moves to the next business day). The periods are uneven: the second payment covers only April and May income." }
     },
     {
       "@type": "Question",
@@ -182,6 +182,7 @@ footer.site a{color:#e0e7ff}
 .related a:hover{text-decoration:none;border-color:var(--accent)}
 .related b{color:var(--navy)}
 </style>
+  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -219,7 +220,7 @@ footer.site a{color:#e0e7ff}
       <label for="year">Tax year</label>
       <select id="year">
         <option value="2026" selected>2026 (Q4 due Jan 15, 2027)</option>
-        <option value="2027">2027</option>
+        <option value="2027">2027 Planning</option>
       </select>
 
       <label for="gross">Expected gross self-employment income <span class="hint">Everything clients will pay you this year, before expenses.</span></label>
@@ -249,19 +250,20 @@ footer.site a{color:#e0e7ff}
 
       <fieldset>
         <legend>Prior year (optional, for safe harbor)</legend>
-        <label for="priorTax">Total tax on last year's return <span class="hint">Form 1040, line 24. Leave 0 to use the 90% current-year harbor only.</span></label>
-        <div class="inrow"><span class="pre">$</span><input type="number" id="priorTax" value="0" min="0" step="100"></div>
+        <label for="priorTax">Total tax on last year's return <span class="hint">Use the prior-year amount from the Form 1040-ES worksheet for an eligible full-year return. Leave blank if unknown.</span></label>
+        <div class="inrow"><span class="pre">$</span><input type="number" id="priorTax" min="0" step="0.01"></div>
+        <label class="checkline"><input type="checkbox" id="priorZeroEligible"> I had no federal tax liability for the full 12-month prior tax year and was a U.S. citizen or resident alien for that entire year (enter 0 above).</label>
         <label class="checkline"><input type="checkbox" id="priorHigh"> Last year's AGI was over $150,000 (safe harbor becomes 110% of last year's tax)</label>
       </fieldset>
     </div>
 
     <div>
-      <p class="small" style="margin-top:0">Suggested payment each quarter</p>
+      <p class="small" style="margin-top:0">Amount to set aside each quarter to cover the full balance</p>
       <p class="big"><span id="quarterlyOut">$3,247</span> <small>/ quarter</small></p>
       <div class="verdict neutral" id="verdictOut"></div>
       <div class="stats">
         <div class="stat"><div class="k">Total estimated tax</div><div class="v" id="totalOut">—</div><div class="s" id="totalSub">for the year</div></div>
-        <div class="stat"><div class="k">Penalty-safe minimum</div><div class="v" id="harborOut">—</div><div class="s" id="harborSub">per quarter</div></div>
+        <div class="stat"><div class="k">Estimated required minimum</div><div class="v" id="harborOut">—</div><div class="s" id="harborSub">per quarter</div></div>
         <div class="stat"><div class="k">Set aside from every payment</div><div class="v" id="setAsideOut">—</div><div class="s">of gross receipts</div></div>
         <div class="stat"><div class="k">Effective tax rate</div><div class="v" id="effOut">—</div><div class="s">of net profit</div></div>
       </div>
@@ -278,11 +280,11 @@ footer.site a{color:#e0e7ff}
       <h3>Your payment schedule</h3>
       <div class="tablewrap">
       <table>
-        <thead><tr><th>Payment</th><th>Income period</th><th>Due date</th><th class="num">Amount</th></tr></thead>
+        <thead><tr><th>Payment</th><th>Income period</th><th>Due date</th><th class="num">Full-balance amount</th></tr></thead>
         <tbody id="scheduleOut"></tbody>
       </table>
       </div>
-      <p class="small">Pay online free via IRS Direct Pay or your IRS online account (choose "Estimated Tax", Form 1040-ES, and the tax year), through EFTPS, or by check with the Form 1040-ES voucher. Keep every confirmation number.</p>
+      <p class="small">For individual payments, use <a href="https://www.irs.gov/payments/direct-pay">IRS Direct Pay</a> or your <a href="https://www.irs.gov/payments/online-account-for-individuals">IRS Online Account</a>. Select Estimated Tax, Form 1040-ES, and the correct tax year. See <a href="https://www.irs.gov/payments">IRS payment options</a> for alternatives. Keep your confirmation number.</p>
     </div>
   </div>
 </section>
@@ -323,7 +325,7 @@ footer.site a{color:#e0e7ff}
   <h3>Due dates — the "quarters" are not equal</h3>
   <div class="tablewrap">
   <table>
-    <thead><tr><th>Payment</th><th>Income earned</th><th>Tax year 2026</th><th>Tax year 2027</th></tr></thead>
+    <thead><tr><th>Payment</th><th>Income earned</th><th>Tax year 2026</th><th>Tax year 2027 (projected)</th></tr></thead>
     <tbody>
       <tr><td>1st</td><td>January 1 – March 31</td><td>Wed, April 15, 2026</td><td>Thu, April 15, 2027</td></tr>
       <tr><td>2nd</td><td>April 1 – May 31</td><td>Mon, June 15, 2026</td><td>Tue, June 15, 2027</td></tr>
@@ -332,7 +334,7 @@ footer.site a{color:#e0e7ff}
     </tbody>
   </table>
   </div>
-  <p class="small">*January 15, 2028 falls on a Saturday and January 17 is Martin Luther King Jr. Day, so the deadline moves to the next business day. The same weekend/holiday rule applies every year. You can skip the January payment if you file your return by February 1, 2027 and pay the full balance with it. Dates per the IRS estimated-tax schedule and Form 1040-ES.</p>
+  <p class="small">*January 15, 2028 falls on a Saturday and January 17 is Martin Luther King Jr. Day, so the deadline moves to the next business day. The same weekend/holiday rule applies every year. You can skip the January payment if you file your return by February 1, 2027 and pay the full balance with it. 2026 dates follow Form 1040-ES. The 2027 dates are projected using the regular statutory schedule and weekend/holiday rule.</p>
 </section>
 
 <section class="card">
@@ -389,7 +391,7 @@ footer.site a{color:#e0e7ff}
   <ul>
     <li><b>Self-employment tax:</b> 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net profit; Social Security part capped at the wage base ($184,500 in 2026, $192,300 in 2027) and reduced by any W-2 wages; 0.9% Additional Medicare Tax above $200,000 (single/head of household) or $250,000 (joint). No SE tax if net earnings are under $400. Half of the SE tax (excluding the additional 0.9%) is deducted from income.</li>
     <li><b>Income tax:</b> 2026 brackets and standard deductions per IRS Revenue Procedure 2025-32 (IR-2025-103): standard deduction $16,100 single / $32,200 joint / $24,150 head of household; single brackets 10% to $12,400, 12% to $50,400, 22% to $105,700, 24% to $201,775, 32% to $256,225, 35% to $640,600, 37% above (joint thresholds double except the top; head-of-household thresholds per the Rev. Proc. tables). 2027 per Revenue Procedure 2026-35 (IR-2026-133): standard deduction $16,600 / $33,200 / $24,925; single brackets 10% to $12,800, 12% to $52,025, 22% to $109,125, 24% to $208,325, 32% to $264,550, 35% to $661,375.</li>
-    <li><b>Estimated-tax rules:</b> the $1,000 threshold, 90% / 100% / 110% safe harbors, due dates and the January-payment exception follow Form 1040-ES and the IRS estimated-tax guidance. The suggested payment is (total tax − withholding) ÷ 4; the penalty-safe minimum uses the safe-harbor amount instead.</li>
+    <li><b>Estimated-tax rules:</b> the $1,000 threshold, 90% / 100% / 110% safe harbors, due dates and the January-payment exception follow Form 1040-ES and the IRS estimated-tax guidance. The full-balance set-aside is (total tax − withholding) ÷ 4. The estimated required minimum uses the safe-harbor rules for equal installments. The model does not account for refundable credits, estimated payments already made, or uneven income.</li>
     <li><b>Not included:</b> state and local taxes, the 20% QBI deduction, tax credits, itemized deductions, AMT, capital-gains rates, and the extra standard-deduction amounts for age 65+ or blindness. Excluding QBI and credits makes the estimate conservative — your actual bill may be lower.</li>
   </ul>
   <p>Sources: <a href="https://www.irs.gov/faqs/estimated-tax">IRS — Estimated tax (due dates, who must pay, safe harbors)</a> · <a href="https://www.irs.gov/pub/irs-pdf/f1040es.pdf">Form 1040-ES (2026), Estimated Tax for Individuals</a> · <a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill?product-updates=july-2024">IR-2025-103 / Rev. Proc. 2025-32 (2026 brackets &amp; standard deduction)</a> · <a href="https://www.ssa.gov/pubs/EN-05-10003.pdf">SSA 2026 Update (Social Security wage base $184,500)</a>. 2027 figures: Rev. Proc. 2026-35 / IR-2026-133 (Nov 5, 2026) and the SSA 2027 wage base of $192,300 announced October 14, 2026.</p>
@@ -403,7 +405,7 @@ footer.site a{color:#e0e7ff}
   <p>Estimate your full-year federal tax first — self-employment tax plus income tax — then divide by four. For example, a single freelancer with $60,000 of net profit in 2026 owes about $12,989 in total federal tax ($8,478 self-employment tax + $4,511 income tax), so each quarterly payment is about $3,247. Paying at least 90% of that ($2,923 per quarter) keeps you penalty-safe under the current-year safe harbor.</p>
 
   <h3>When are quarterly estimated taxes due in 2026 and 2027?</h3>
-  <p>For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. For tax year 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day, so the deadline moves to the next business day). The periods are uneven: the second payment covers only April and May income.</p>
+  <p>For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. Projected for tax year 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day, so the deadline moves to the next business day). The periods are uneven: the second payment covers only April and May income.</p>
 
   <h3>Who has to pay quarterly estimated taxes?</h3>
   <p>Generally, you must make estimated payments if both apply: you expect to owe at least $1,000 for the year after withholding and refundable credits, and your withholding and credits will be less than the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000). Most freelancers and 1099 contractors meet both tests because nothing is withheld from their pay.</p>
@@ -538,7 +540,7 @@ function computeTax(inp){
   var taxable = Math.max(agi - d.std[inp.status], 0);
   var itax = incomeTax(taxable, d.brackets[inp.status]);
   var total = itax + seTax;
-  var viaEst = Math.max(total - inp.withholding, 0);
+  var viaEst = Math.round(Math.max(total - inp.withholding, 0) * 100) / 100;
   var quarterly = viaEst / 4;
   var harbor90 = 0.9 * total;
   var harbor = harbor90, harborKind = "90% of this year's tax";
@@ -546,12 +548,23 @@ function computeTax(inp){
     var priorHarbor = inp.priorTax * (inp.priorHigh ? 1.10 : 1.00);
     if (priorHarbor < harbor){ harbor = priorHarbor; harborKind = (inp.priorHigh ? "110%" : "100%") + " of last year's tax"; }
   }
+  var priorZero = inp.priorTax === 0 && inp.priorZeroEligible;
   var harborQuarterly = Math.max(harbor - inp.withholding, 0) / 4;
+  var noPaymentReason = viaEst === 0 ? "covered"
+    : viaEst < 1000 ? "under-threshold"
+    : priorZero ? "prior-zero"
+    : harborQuarterly === 0 ? "safe-harbor-covered" : null;
+  if (noPaymentReason) {
+    harborQuarterly = 0;
+    if (noPaymentReason === "under-threshold") harborKind = "balance under the $1,000 threshold";
+    if (noPaymentReason === "prior-zero") harborKind = "eligible prior-year zero liability";
+    if (noPaymentReason === "covered") harborKind = "full balance covered by withholding";
+  }
   return {
     net: net, seBase: seBase, ss: ss, med: med, addl: addl, seTax: seTax,
     halfSe: halfSe, agi: agi, taxable: taxable, incomeTax: itax, total: total,
     viaEst: viaEst, quarterly: quarterly, harbor: harbor, harborKind: harborKind,
-    harborQuarterly: harborQuarterly,
+    harborQuarterly: harborQuarterly, noPaymentReason: noPaymentReason,
     setAsidePct: inp.gross > 0 ? 100 * total / inp.gross : 0,
     effPct: net > 0 ? 100 * total / net : 0
   };
@@ -565,11 +578,14 @@ function num(id){ var v = parseFloat(document.getElementById(id).value); return 
 function render(){
   var year = parseInt(document.getElementById("year").value, 10);
   var status = document.querySelector('input[name="status"]:checked').value;
+  var priorValue = document.getElementById("priorTax").value.trim();
   var inp = {
     year: year, status: status,
     gross: num("gross"), expenses: num("expenses"),
     w2: num("w2"), withholding: num("withholding"),
-    priorTax: num("priorTax"), priorHigh: document.getElementById("priorHigh").checked
+    priorTax: priorValue !== "" && Number.isFinite(Number(priorValue)) && Number(priorValue) >= 0 ? Number(priorValue) : null,
+    priorHigh: document.getElementById("priorHigh").checked,
+    priorZeroEligible: document.getElementById("priorZeroEligible").checked
   };
   var r = computeTax(inp);
   var d = TAX_DATA[year];
@@ -578,33 +594,34 @@ function render(){
   document.getElementById("quarterlyOut").textContent = fmt(r.quarterly);
   document.getElementById("totalOut").textContent = fmt(r.total);
   document.getElementById("totalSub").textContent = "for " + year + (inp.withholding > 0 ? " (" + fmt(r.viaEst) + " via estimates)" : "");
-  document.getElementById("harborOut").textContent = fmt(r.harborQuarterly);
+  document.getElementById("harborOut").textContent = fmt2(r.harborQuarterly);
   document.getElementById("harborSub").textContent = "per quarter · " + r.harborKind;
   document.getElementById("setAsideOut").textContent = r.setAsidePct.toFixed(1) + "%";
   document.getElementById("effOut").textContent = r.effPct.toFixed(1) + "%";
 
   var verdict = document.getElementById("verdictOut");
   var today = new Date(); today.setHours(0,0,0,0);
-  var nextDue = null;
-  [2026, 2027].forEach(function(y){
-    TAX_DATA[y].due.forEach(function(p){
-      var dt = new Date(p.iso + "T00:00:00");
-      if (dt >= today && !nextDue) nextDue = {y:y, p:p, dt:dt};
-    });
-  });
-  if (r.total < 1000 && inp.withholding >= r.total){
-    verdict.className = "verdict win";
-    verdict.textContent = "Good news: with these numbers you likely do not need quarterly payments — your expected balance is under the $1,000 threshold or fully covered by withholding.";
-  } else if (r.viaEst === 0){
-    verdict.className = "verdict win";
-    verdict.textContent = "Your W-2 withholding covers the full estimated tax, so no quarterly payments are needed. Double-check the withholding amount on your latest pay stub.";
-  } else if (nextDue){
-    var days = Math.round((nextDue.dt - today) / 86400000);
-    verdict.className = "verdict neutral";
-    verdict.textContent = "Next deadline: " + nextDue.p.due + " — the " + nextDue.p.label + " payment for tax year " + nextDue.y + " (" + (days === 0 ? "today" : days + (days === 1 ? " day" : " days") + " away") + "). Pay at least " + fmt(r.harborQuarterly) + " to stay penalty-safe; " + fmt(r.quarterly) + " covers your full estimate.";
+  var nextDue = d.due.find(function(p){ return new Date(p.iso + "T00:00:00") >= today; });
+  var projected = year === 2027;
+  var minimumText = " Estimated required minimum: " + fmt2(r.harborQuarterly) + " per quarter, assuming equal installments.";
+  verdict.className = r.noPaymentReason ? "verdict win" : "verdict neutral";
+  if (r.noPaymentReason === "covered") {
+    verdict.textContent = "Your withholding covers the full estimated federal tax. No quarterly payment is estimated to be required.";
+  } else if (r.noPaymentReason === "under-threshold") {
+    verdict.textContent = "No quarterly payment is generally required: your estimated balance after withholding is under the $1,000 threshold. You may still owe the balance at filing.";
+  } else if (r.noPaymentReason === "prior-zero") {
+    verdict.textContent = "No quarterly payment is estimated to be required based on your qualifying zero prior-year tax liability. You may still owe tax at filing.";
+  } else if (r.noPaymentReason === "safe-harbor-covered") {
+    verdict.textContent = "Your estimated withholding covers the modeled safe-harbor amount. You may still owe a balance at filing.";
+  } else if (nextDue) {
+    var days = Math.round((new Date(nextDue.iso + "T00:00:00") - today) / 86400000);
+    verdict.textContent = (projected ? "Next projected deadline: " : "Next deadline: ") + nextDue.due
+      + " — the " + nextDue.label + " payment for tax year " + year
+      + " (" + (days === 0 ? "today" : days + (days === 1 ? " day" : " days") + " away") + ")." + minimumText
+      + " The estimate does not calculate catch-up payments for missed installments.";
   } else {
-    verdict.className = "verdict neutral";
-    verdict.textContent = "Pay " + fmt(r.quarterly) + " each quarter to cover your full estimate, or " + fmt(r.harborQuarterly) + " to meet the penalty-safe minimum.";
+    verdict.textContent = "All scheduled quarterly deadlines for tax year " + year
+      + " have passed. This calculator does not determine late payments or any underpayment penalty.";
   }
 
   var rows = "";
@@ -620,8 +637,8 @@ function render(){
   rows += "<tr><td>Federal income tax</td><td class='num'>" + fmt2(r.incomeTax) + "</td></tr>";
   rows += "<tr class='total'><td>Total estimated tax</td><td class='num'>" + fmt2(r.total) + "</td></tr>";
   if (inp.withholding > 0) rows += "<tr><td>Less W-2 withholding</td><td class='num'>−" + fmt2(inp.withholding) + "</td></tr>";
-  rows += "<tr class='total'><td>Pay via quarterly estimates (÷ 4)</td><td class='num'>" + fmt2(r.viaEst) + " → " + fmt2(r.quarterly) + "</td></tr>";
-  rows += "<tr><td>Penalty-safe minimum (" + r.harborKind + ")</td><td class='num'>" + fmt2(r.harborQuarterly) + " / quarter</td></tr>";
+  rows += "<tr class='total'><td>Optional full-balance set-aside (÷ 4)</td><td class='num'>" + fmt2(r.viaEst) + " → " + fmt2(r.quarterly) + "</td></tr>";
+  rows += "<tr><td>Estimated required minimum (" + r.harborKind + ")</td><td class='num'>" + fmt2(r.harborQuarterly) + " / quarter</td></tr>";
   document.getElementById("breakdownOut").innerHTML = rows;
 
   var bar = document.getElementById("barOut"), legend = document.getElementById("legendOut");
@@ -636,12 +653,12 @@ function render(){
   var sched = "";
   d.due.forEach(function(p){
     var past = new Date(p.iso + "T00:00:00") < today;
-    sched += "<tr" + (past ? " style='color:var(--muted)'" : "") + "><td>" + p.label + "</td><td>" + p.period + "</td><td>" + p.due + (past ? " (passed)" : "") + "</td><td class='num'>" + fmt2(r.quarterly) + "</td></tr>";
+    sched += "<tr" + (past ? " style='color:var(--muted)'" : "") + "><td>" + p.label + "</td><td>" + p.period + "</td><td>" + p.due + (projected ? " (projected)" : "") + (past ? " (passed)" : "") + "</td><td class='num'>" + fmt2(r.quarterly) + "</td></tr>";
   });
   document.getElementById("scheduleOut").innerHTML = sched;
 }
 
-["year","gross","expenses","w2","withholding","priorTax","priorHigh"].forEach(function(id){
+["year","gross","expenses","w2","withholding","priorTax","priorHigh","priorZeroEligible"].forEach(function(id){
   document.getElementById(id).addEventListener("input", render);
   document.getElementById(id).addEventListener("change", render);
 });

@@ -153,7 +153,9 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
+.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
+  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -232,22 +234,27 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
+  </div>
 
   <h3>Payment schedule</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Maryland (Form 502D)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Maryland (Form 502D)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
+  </div>
   <p class="hint">The IRS and Maryland share all four due dates, and Maryland's state and county taxes are paid together in each Form 502D installment (or by Form PV through Maryland Tax Connect). Maryland estimates are required if your expected Maryland tax after withholding and credits is more than $500 — a single freelancer in a 3.20% county crosses that line at about $14,579.71 of profit. The safe harbor is the lesser of 90% of this year's Maryland tax or 110% of last year's (Maryland applies 110% at every income); underpaid installments bear interest at 10.8133% a year for 2026, computed on Form 502UP. Filing your 2026 Form 502 and paying the balance by Monday, February 1, 2027 (January 31 is a Sunday) replaces the January 15 installment. The schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or credits; withholding reduces what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>Maryland tax at a glance (single filer, no dependents, no W-2 income, Montgomery County 3.20%)</h2>
   <p>Same calculator, six profit levels. Maryland tax is computed on federal AGI minus the $3,400 standard deduction and personal exemptions — watch the exemption shrink from $3,200 to $800 at $150,000 of profit and to $0 at $250,000 as federal AGI crosses the phaseout lines, and the state bracket climb from 4.75% toward 5.5%:</p>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Maryland state tax, County tax (3.20%)">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Maryland state tax</th><th class="num">County tax (3.20%)</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">MD quarterly</th></tr></thead>
     <tbody>
@@ -259,6 +266,7 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$11,759.73</td><td class="num">$7,418.03</td><td class="num">$95,601.27</td><td class="num">38.24%</td><td class="num">$4,794.44</td></tr>
     </tbody>
   </table>
+  </div>
   <p>Three patterns matter. First, the county tax is the difference between Maryland looking ordinary and Maryland looking expensive: on state tax alone Maryland sits mid-pack ($20,046.29 at $75,000, tenth of the sixteen income-tax locations in our state comparison, $248.91 below Virginia), but with Montgomery County's 3.20% the same income costs $22,065.54 — more than every compared location except New York City ($22,337.75). Second, the flat-tax states pull away as income rises: North Carolina, Georgia, Arizona and Colorado undercut Maryland's state tax at every level ($8,876.29 against $11,759.73 at $250,000 for North Carolina), and Illinois passes Maryland's state tax near $201,800 of profit. Third, the graduated states cross the other way: Maryland's state tax is dearer than California's below about $79,400 of profit ($958.33 against $222.09 at $30,000 — California's $5,706 standard deduction shelters low incomes) and cheaper above it ($11,759.73 against $19,004.98 at $250,000), and cheaper than New York's above about $38,200 and Minnesota's above about $60,800. Against the no-income-tax states the gap is the whole Maryland bill: $4,964.06 a year at $75,000 in Montgomery County.</p>
 </section>
 
@@ -275,6 +283,7 @@
   <p>Maryland tax is $0 until Maryland income passes the standard deduction plus exemptions: profit of about $7,101.73 single, $14,257.25 joint, $10,813.99 head of household (each dependent shelters about $3,443.26 more profit below the Social Security wage base). Estimates switch on when expected Maryland tax passes $500 — about $14,579.71 of single profit in a 3.20% county ($21,735.23 joint, $18,291.97 head of household); state tax alone passes $500 at about $19,617.51. The exemption phaseout lines for a single freelancer with no other income sit at profits of about $107,601.83 ($100,000 federal AGI), $134,502.28 ($125,000) and $161,402.74 ($150,000); joint and head-of-household lines sit at about $161,402.74, $188,303.20 and $214,308.75. Each step is a cliff: at 4.75% state plus 3.20% county tax, losing half an exemption costs $127.20 per person and each later step $63.60 — multiplied by every exemption on the return. Bracket entries for a single filer: the 4.75% rate starts at about $10,329.78 of profit, 5% at about $112,981.92, 5.25% at about $139,021.56, 5.5% at about $165,061.20, 5.75% at about $268,433.53, the new 6.25% bracket at about $521,826.65 and 6.50% at about $1,028,612.90. Frederick County's banded rate adds its own cliffs at taxable incomes of $25,000, $50,000 and $150,000 (single-filer profits of about $34,002.18, $60,902.63 and $165,061.20), where one extra dollar raises county tax by about $125.05, $105.05 and $360.06 respectively. Filing thresholds are separate: file Form 502 if your gross income reaches the federal filing threshold for your status — $16,100 single, $32,200 joint, $24,150 head of household for 2026.</p>
   <h3>2026 county income tax rates</h3>
   <p>Every rate below is charged on Maryland taxable income and follows your county of residence on December 31. The calculator's selector covers the five largest 3.20% jurisdictions by name, both graduated counties, the lowest and highest rates, and a custom rate for the rest:</p>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: County / Baltimore City, 2026 rate, County / Baltimore City, 2026 rate">
   <table>
     <thead><tr><th>County / Baltimore City</th><th class="num">2026 rate</th><th>County / Baltimore City</th><th class="num">2026 rate</th></tr></thead>
     <tbody>
@@ -293,6 +302,7 @@
       <tr><td>Harford</td><td class="num">3.06%</td><td></td><td class="num"></td></tr>
     </tbody>
   </table>
+  </div>
   <p class="hint">* Anne Arundel is graduated in slices: 2.70% on the first $50,000 of Maryland taxable income ($75,000 joint/head of household), 2.94% on the slice to $400,000 ($480,000), 3.20% above. † Frederick picks one rate by total Maryland taxable income and applies it to every dollar: 2.25% to $25,000, 2.75% to $50,000, 2.96% to $150,000, 3.20% above (single); joint and head-of-household bands run to $25,000 / $100,000 / $250,000. Allegany rose from 3.03% to 3.20% and Kent from 3.20% to 3.30% for 2026. Rates: Comptroller of Maryland, 2026 withholding guidance.</p>
   <h3>What Maryland taxes (and credits) that this calculator does not</h3>
   <p><strong>Capital gains surtax.</strong> From 2025 Maryland adds 2% to the state tax on net capital gains for filers with federal AGI over $350,000 (Tax-General § 10-105(a)(3)–(4)), with exceptions including a primary residence sold for under $1,500,000. Freelance profit is ordinary income and never attracts it; a freelancer who also sells investments or a business can. Not modeled.</p>

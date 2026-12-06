@@ -124,7 +124,9 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
+.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
+  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -177,22 +179,27 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
+  </div>
 
   <h3>Payment schedule</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), California FTB (540-ES)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">California FTB (540-ES)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
+  </div>
   <p class="hint">Federal estimates are four equal quarters of the federal total. California splits its required annual payment 30% / 40% / 0% / 30% — no September payment, but June is the big one. Amounts are before any W-2 withholding or credits; withholding reduces what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>Combined tax at a glance (single filer, no W-2 income)</h2>
   <p>Same calculator, six profit levels. Notice how the California layer grows faster than the federal one — California's 9.3% bracket starts at $72,724 of taxable income for single filers, and its small standard deduction means more of every dollar is taxed:</p>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal SE tax, Federal income tax, California tax">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal SE tax</th><th class="num">Federal income tax</th><th class="num">California tax</th><th class="num">Combined total</th><th class="num">Effective rate</th></tr></thead>
     <tbody>
@@ -204,6 +211,7 @@
       <tr><td>$250,000</td><td class="num">$29,851.25</td><td class="num">$46,572.26</td><td class="num">$19,004.98</td><td class="num">$95,428.49</td><td class="num">38.17%</td></tr>
     </tbody>
   </table>
+  </div>
   <p>Federal-only planning would put the $75,000 row at $17,101.47 (22.80%). California adds $2,774.57 and pushes the real set-aside rate to 26.50% — about <b>$265.01 of every $1,000</b> of profit. At $250,000 the California layer alone is $19,004.98, and the combined rate reaches 38.17% even though the federal Social Security tax stops at the $184,500 wage base.</p>
 </section>
 

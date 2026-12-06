@@ -74,14 +74,23 @@ test('direct visits and invalid referrers do not break analytics initialization'
   }
 });
 
-test('the widget for third-party embeds does not load website analytics', () => {
-  const html = fs.readFileSync(path.join(root, 'embed-hourly-calculator.html'), 'utf8');
-  assert.doesNotMatch(html, /site-analytics\.js/);
+const thirdPartyWidgets = new Set([
+  'embed-hourly-calculator.html',
+  'embed-fiverr-fee-calculator.html',
+  'embed-quarterly-tax-calculator.html',
+  'embed-upwork-fee-calculator.html'
+]);
+
+test('third-party widgets do not load website analytics', () => {
+  for (const relative of thirdPartyWidgets) {
+    const html = fs.readFileSync(path.join(root, relative), 'utf8');
+    assert.doesNotMatch(html, /site-analytics\.js/, relative);
+  }
 });
 
-test('every published website page outside the embed widget can load the shared analytics script', () => {
+test('every published website page outside the embed widgets can load the shared analytics script', () => {
   const pages = fs.readdirSync(root)
-    .filter(name => name.endsWith('.html') && name !== 'embed-hourly-calculator.html');
+    .filter(name => name.endsWith('.html') && !thirdPartyWidgets.has(name));
   pages.push('app/index.html');
   for (const relative of pages) {
     const html = fs.readFileSync(path.join(root, relative), 'utf8');

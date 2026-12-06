@@ -126,7 +126,9 @@
   .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
   footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
   .verified{font-size:13px;color:var(--muted)}
+.state-tax-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
 </style>
+  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -184,22 +186,27 @@
   <p class="hint" id="res-summary"></p>
 
   <h3>Breakdown</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Component, Amount">
   <table>
     <thead><tr><th>Component</th><th class="num">Amount</th></tr></thead>
     <tbody id="breakdown-body"></tbody>
   </table>
+  </div>
 
   <h3>Payment schedule</h3>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Due date, IRS (1040-ES), Georgia (500-ES)">
   <table>
     <thead><tr><th>Due date</th><th class="num">IRS (1040-ES)</th><th class="num">Georgia (500-ES)</th></tr></thead>
     <tbody id="schedule-body"></tbody>
   </table>
+  </div>
   <p class="hint">Federal and Georgia estimates share the same four due dates. Georgia estimates are required when your expected gross income exceeds your dependent exemptions plus estimated deductions plus $1,000 of income not subject to withholding. Georgia's penalty safe harbor is the lesser of 70% of this year's Georgia tax or 100% of last year's — the schedule shows the full estimated tax split four ways. Amounts are before any W-2 withholding or other credits; withholding reduces what you must send in.</p>
 </section>
 
 <section class="card">
   <h2>Georgia tax at a glance (single filer, no dependents, no W-2 income)</h2>
   <p>Same calculator, six profit levels. Georgia tax is 4.99% of federal AGI minus the $15,000 Georgia standard deduction — watch the Georgia effective rate climb from 2.14% of profit at $30,000 toward the 4.99% headline as the deduction dilutes, while the federal layer does most of the damage at every level:</p>
+  <div class="state-tax-table-scroll" role="region" tabindex="0" aria-label="Table: Freelance profit, Federal tax, Georgia tax, Combined total">
   <table>
     <thead><tr><th>Freelance profit</th><th class="num">Federal tax</th><th class="num">Georgia tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">Georgia quarterly</th></tr></thead>
     <tbody>
@@ -211,6 +218,7 @@
       <tr><td>$250,000</td><td class="num">$76,423.51</td><td class="num">$10,988.64</td><td class="num">$87,412.15</td><td class="num">34.96%</td><td class="num">$2,747.16</td></tr>
     </tbody>
   </table>
+  </div>
   <p>Three patterns matter. First, the federal layer dominates at every level — at $75,000 it is $17,101.47 of the $19,831.08 total — because the 15.3% self-employment tax applies from the first dollar. Second, Georgia's $15,000 shelter is doing quiet work: Georgia tax is $0 until single-filer profit passes roughly $16,140 (federal AGI reaches $15,000 there), and Georgia's effective state rate is only 2.14% of profit at $30,000 and 3.64% at $75,000. Third, the shelter plus the flat rate makes Georgia the cheapest income-tax state in our comparison at most incomes: Georgia passes California at roughly $73,663 of profit (at $30,000 California is still cheaper, $222.09 to Georgia's $642.74, because of its 1–2% starter brackets) and beats Illinois at every realistic freelance income, since Illinois shelters only $2,925 per person.</p>
 </section>
 
