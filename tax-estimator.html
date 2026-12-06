@@ -1333,6 +1333,24 @@
   .tax-seo-sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
   .tax-seo-sources a{display:inline-flex;align-items:center;min-height:34px;padding:7px 10px;border-radius:999px;border:1px solid var(--border2);background:rgba(255,255,255,.025);font-size:11px;text-decoration:none;}
   @media(max-width:720px){.tax-seo-grid{grid-template-columns:1fr}.tax-seo-card{padding:15px;border-radius:18px;}}
+  /* Readable standalone guide sections below the calculator and share card. */
+  .tax-detail-guide{position:relative;z-index:1;display:grid;gap:14px;width:min(100%,920px);margin:18px auto;padding:0 14px;}
+  .tax-detail-guide > *{min-width:0;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:clamp(14px,3vw,24px);overflow-wrap:anywhere;}
+  .tax-detail-guide h2{margin:0 0 12px;font-size:clamp(19px,3vw,25px);line-height:1.2;}
+  .tax-detail-guide h3{margin:16px 0 5px;font-size:15px;line-height:1.35;}
+  .tax-detail-guide p,.tax-detail-guide li{font-size:14px;line-height:1.6;color:var(--muted);}
+  .tax-detail-guide p{margin:8px 0;}
+  .tax-detail-guide strong{color:var(--text);}
+  .tax-detail-guide ul,.tax-detail-guide ol{display:grid;gap:7px;margin:8px 0 12px;padding-inline-start:22px;}
+  .tax-detail-guide ul{list-style:disc;}
+  .tax-detail-guide ol{list-style:decimal;}
+  .tax-detail-guide a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px;}
+  .tax-detail-guide :is(a,.tax-detail-scroll):focus-visible{outline:2px solid var(--gold2);outline-offset:3px;}
+  .tax-detail-scroll{width:100%;max-width:100%;overflow-x:auto;margin:12px 0;border:1px solid var(--border);border-radius:12px;}
+  .tax-detail-guide table{width:100%;min-width:590px;border-collapse:collapse;font-size:13px;line-height:1.45;color:var(--text);}
+  .tax-detail-guide :is(th,td){padding:9px 11px;text-align:left;border-bottom:1px solid var(--border);white-space:nowrap;}
+  .tax-detail-guide th{background:rgba(255,255,255,.06);}
+  .tax-detail-guide tbody tr:last-child td{border-bottom:0;}
 </style>
   <script defer src="/assets/js/site-analytics.js"></script>
 <script type="application/ld+json">
@@ -2228,7 +2246,8 @@
 </section>
 
 
-<!-- SEO upgrade sections (additive) -->
+<!-- Supporting guide sections -->
+<div class="tax-detail-guide">
 <section class="methodology">
   <h2>Methodology &amp; IRS sources</h2>
   <h3>How the estimate is calculated</h3>
@@ -2251,11 +2270,12 @@
   <p><strong>Calculation review:</strong> October 21, 2026 · <strong>Figures verified:</strong> December 1, 2026. Planning estimate only — not tax advice. Consult a CPA or enrolled agent before filing or paying.</p>
 </section>
 <section class="example">
-  <h2>2026 freelance tax at four profit levels</h2>
+  <h2 id="tax-detail-example-title">2026 freelance tax at four profit levels</h2>
   <p>Single filer, federal only, standard deduction, QBI estimate on, no W-2 income, no dependents. Bracket-formula estimates; a filed return under $100,000 of taxable income uses the IRS Tax Table.</p>
+  <div class="tax-detail-scroll" role="region" aria-labelledby="tax-detail-example-title" tabindex="0">
   <table>
     <thead>
-      <tr><th>Net profit</th><th>SE tax</th><th>Federal income tax</th><th>Total tax</th><th>Per quarter</th><th>Set aside</th></tr>
+      <tr><th scope="col">Net profit</th><th scope="col">SE tax</th><th scope="col">Federal income tax</th><th scope="col">Total tax</th><th scope="col">Per quarter</th><th scope="col">Set aside</th></tr>
     </thead>
     <tbody>
       <tr><td>$30,000</td><td>$4,239</td><td>$942</td><td>$5,181</td><td>$1,295</td><td>17.3% of profit</td></tr>
@@ -2264,6 +2284,7 @@
       <tr><td>$100,000</td><td>$14,130</td><td>$8,235</td><td>$22,365</td><td>$5,591</td><td>22.4% of profit</td></tr>
     </tbody>
   </table>
+  </div>
   <p>Worked line for $80,000: SE base $80,000 × 92.35% = $73,880; SE tax $73,880 × 15.3% = $11,303.64; half-SE deduction $5,651.82; AGI $74,348.18; minus $16,100 standard deduction = $58,248.18; QBI deduction $11,649.64; taxable income $46,598.54; federal tax $1,240 (10% bracket) + $4,103.82 (12% bracket) = $5,343.83. Total $16,647.47, leaving $63,352.53 from the $80,000 profit.</p>
   <p><strong>2026 quarterly due dates:</strong> April 15, 2026 · June 15, 2026 · September 15, 2026 · January 15, 2027 (next business day if a date falls on a weekend or federal holiday). You may skip the January 15, 2027 installment if you file your 2026 return and pay the full balance by February 1, 2027.</p>
 </section>
@@ -2343,6 +2364,7 @@
   <p><a href="about.html">About the toolkit</a></p>
   <p><em>Planning estimates only — not tax, legal, or financial advice. Verify filing and payment decisions against current IRS guidance or a qualified tax professional.</em></p>
 </aside>
+</div>
 <footer class="public-legal-footer public-legal-footer--gold">
   <div class="public-legal-footer__inner">
     <div>
