@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Calculate Your Real Freelance Hourly Rate After Fees and Taxes (2026)</title>
+<meta name="description" content="A $50/hr quote can be $24.98/hr after unpaid time, fees and 2026 federal tax. Worked example with billable utilization, SE tax, QBI and reverse pricing.">
+<link rel="canonical" href="https://usafreelancecalculator.com/how-to-calculate-real-freelance-hourly-rate.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Calculate Your Real Freelance Hourly Rate After Fees and Taxes">
+<meta property="og:description" content="$50/hr quoted, $24.98/hr kept: the full 2026 worked example — unpaid hours, platform fees, self-employment tax, QBI, and pricing backward from your take-home target.">
+<meta property="og:url" content="https://usafreelancecalculator.com/how-to-calculate-real-freelance-hourly-rate.html">
+<meta property="og:site_name" content="USA Freelance Calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Calculate Your Real Freelance Hourly Rate (2026)">
+<meta name="twitter:description" content="Quoted rate vs. real rate: $50.00 becomes $24.98 after unpaid time, fees and tax. Full worked example plus the reverse-pricing formula.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Calculate Your Real Freelance Hourly Rate After Fees and Taxes",
+  "description": "Worked 2026 example: how a $50 per billable hour quote becomes about $24.98 per total work hour after unpaid time, platform fees, business expenses and estimated federal taxes — plus reverse pricing from a take-home target.",
+  "author": { "@type": "Organization", "name": "Money Under 25", "url": "https://moneyunder25.com/" },
+  "publisher": { "@type": "Organization", "name": "USA Freelance Calculator", "url": "https://usafreelancecalculator.com/" },
+  "mainEntityOfPage": "https://usafreelancecalculator.com/how-to-calculate-real-freelance-hourly-rate.html",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Should I divide by billable or total hours?", "acceptedAnswer": { "@type": "Answer", "text": "Use billable hours when setting the price charged to a client. Use total business hours, including unpaid work, when calculating your real effective hourly earnings." } },
+    { "@type": "Question", "name": "Are platform fees deductible?", "acceptedAnswer": { "@type": "Answer", "text": "Ordinary and necessary business fees may generally be deductible. Keep records and reconcile gross receipts so fees are not counted twice." } },
+    { "@type": "Question", "name": "Is 25% enough to save for freelance taxes?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on profit, other income, filing status, credits, and state tax. A percentage is only a reserve assumption. Recalculate using your individual facts." } },
+    { "@type": "Question", "name": "Does a tax deduction pay back the entire expense?", "acceptedAnswer": { "@type": "Answer", "text": "No. An allowable deduction reduces income used in tax calculations; it does not reimburse the purchase price. Avoid buying unnecessary items solely for a deduction." } }
+  ]
+}
+</script>
+<style>
+  :root{--ink:#16213a;--muted:#5b6b8c;--accent:#4f46e5;--accent2:#2563eb;--bg:#f6f8fc;--card:#ffffff;--line:#e2e8f5;--good:#0e9f6e;--navy:#101d38}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  header.site{background:var(--navy);color:#fff;padding:14px 0}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+  nav.tools{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
+  nav.tools a{color:#c7d2fe;text-decoration:none}
+  .hero{background:linear-gradient(135deg,#312e81,#2563eb);color:#fff;padding:30px 16px 24px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 16px}
+  .hero .wrap{padding:0}
+  h1{margin:6px 0 8px;font-size:30px;line-height:1.2}
+  .hero p{margin:0;max-width:660px;opacity:.92}
+  main{padding:22px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px;box-shadow:0 1px 3px rgba(22,33,58,.05)}
+  h2{font-size:21px;margin:4px 0 10px} h3{font-size:16px;margin:16px 0 6px}
+  .results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+  @media(max-width:640px){.results{grid-template-columns:1fr}h1{font-size:25px}}
+  .res{background:#eef2ff;border-radius:11px;padding:14px}
+  .res .k{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .res .v{font-size:24px;font-weight:700;margin-top:3px}
+  .res.main{background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff}.res.main .k{color:#dbe4ff}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right}
+  th:first-child,td:first-child{text-align:left} th{background:#eef2ff}
+  .note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;font-size:14px}
+  .faq details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:9px;background:#fff}
+  .faq summary{font-weight:600;cursor:pointer}.faq p{margin:8px 0 2px}
+  .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:640px){.tools{grid-template-columns:1fr}}
+  .tools a{display:block;border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);background:#fff}
+  .tools a:hover{border-color:var(--accent)} .tools b{color:var(--accent2)}
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 auto}
+  footer{color:var(--muted);font-size:13px;padding:8px 0 34px} a{color:var(--accent2)}
+  .verified{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">USA Freelance Calculator</a>
+    <nav class="tools">
+      <a href="/hourly-rate-calculator.html">Hourly Rate</a>
+      <a href="/platform-fee-calculator.html">Platform Fees</a>
+      <a href="/tax-estimator.html">Tax Estimator</a>
+      <a href="/income-goal-planner.html">Income Goal</a>
+      <a href="/budget-planner.html">Budget Planner</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>How to Calculate Your Real Freelance Hourly Rate After Fees and Taxes</h1>
+    <p>Charging $50 an hour does not mean you earn $50 for every hour you work. This guide walks through the full 2026 calculation — unpaid hours, platform fees, self-employment tax and the QBI deduction — and shows how to price backward from the take-home income you actually want.</p>
+  </div>
+</section>
+<main>
+<div class="wrap">
+
+<section class="card">
+  <h2>Quick answer</h2>
+  <p>Your <strong>real hourly rate</strong> is what you keep after business costs and taxes, divided by <em>all</em> the hours you put into your business — not just the billable ones. In the worked example below, a freelancer quoting <strong>$50.00 per billable hour</strong> keeps about <strong>$24.98 per total work hour</strong> after a 10% platform fee, $4,800 of expenses and estimated 2026 federal taxes. To take home $48,000 a year on the same schedule, the quote needs to be about <strong>$53.09 per billable hour</strong>.</p>
+  <div class="results">
+    <div class="res"><div class="k">Quoted rate</div><div class="v">$50.00</div><div>per billable hour</div></div>
+    <div class="res main"><div class="k">Real hourly rate</div><div class="v">$24.98</div><div>after fees, costs &amp; est. federal tax</div></div>
+    <div class="res"><div class="k">Rate for $48k take-home</div><div class="v">$53.09</div><div>reverse-priced quote</div></div>
+  </div>
+  <p class="verified">Guest contribution by Money Under 25. Figures checked against IRS 2026 guidance (Rev. Proc. 2025-32) and SSA wage-base data; reviewed December 8, 2026. All numbers are hypothetical planning examples, not market-rate estimates or promises of earnings.</p>
+</section>
+
+<section class="card">
+  <h2>1. Start with billable hours, not your entire workweek</h2>
+  <p>Your quoted rate is what a client pays for an hour of billable work. Your effective rate measures earnings across the entire business. The difference matters whether you work as a developer, writer, virtual assistant, or part-time student freelancer. Start by tracking every business-related hour for at least four weeks, including work you cannot invoice separately.</p>
+  <p>Suppose you work 40 hours per week, with 30 billable hours and 10 hours of administration, marketing, and unpaid revisions. Your billable utilization is 30 divided by 40, or 75%. At $50 per billable hour, you invoice $1,500 in a typical week. Spread that revenue across all 40 hours, and your gross effective rate is $37.50 before expenses or taxes.</p>
+  <p>Now account for time away from work. If you plan to work 48 weeks, rather than 52, you have 1,440 billable hours and 1,920 total business hours each year. Annual revenue at the same rate is $72,000. Do not multiply $50 by 2,080 hours unless you actually expect every one of those hours to be paid. A schedule that assumes perfect utilization can make a low rate look sustainable when it is not. You can audit your own split with the <a href="/effective-hourly-rate-calculator.html">Effective Hourly Rate Calculator</a>.</p>
+</section>
+
+<section class="card">
+  <h2>2. Subtract platform fees and operating expenses</h2>
+  <p>Review the amount customers pay, rather than relying only on the deposit that arrives in your account. A marketplace may deduct service fees before paying you. A direct client may pay through a payment processor. Some providers charge a percentage plus a fixed transaction fee. Read the actual fee schedule for your contract, account, and payment method instead of assuming every marketplace charges the same amount — the <a href="/upwork-fee-calculator.html">Upwork Fee Calculator</a> and <a href="/fiverr-fee-calculator.html">Fiverr Fee Calculator</a> model the common cases.</p>
+  <p>For example, a $1,500 invoice with a hypothetical 10% fee leaves $1,350 before other costs. If the fee were 3% plus $0.30 for one transaction, it would cost $45.30 and leave $1,454.70. These figures illustrate fee structures; neither is a claim about a particular platform's current pricing.</p>
+  <p>List recurring operating costs separately: software, business insurance, accounting, hosting, and any eligible business portion of phone or internet bills. Divide annual subscriptions across the months they support. Track equipment purchases as well, while recognizing that the timing of a tax deduction may differ from the timing of a cash payment. Personal expenses are not automatically business deductions just because you work from home.</p>
+  <p>For the annual example, assume fees equal 10% of $72,000 revenue, or $7,200, and other deductible business expenses total $4,800. That leaves $60,000 in business profit. If your accounting records start from net platform deposits, reconcile them with gross receipts and fees so you do not subtract the same fee twice.</p>
+</section>
+
+<section class="card">
+  <h2>3. Calculate your federal self-employment and income taxes</h2>
+  <p>Independent contractors generally report business income and allowable expenses on Schedule C, and calculate self-employment tax on Schedule SE. The IRS explains that gig income must be reported even when a payer does not send a Form 1099. Keep payment statements, invoices, and receipts throughout the year, not just at filing time. [1]</p>
+  <p>For 2026, the ordinary self-employment tax rate is 15.3%, comprising 12.4% for Social Security and 2.9% for Medicare. Under the regular method, the calculation generally begins with 92.35% of business profit. The Social Security wage base is $184,500 for 2026; other covered wages can reduce the remaining base. Medicare has no comparable wage ceiling, and higher-income taxpayers may owe Additional Medicare Tax. Net self-employment earnings of at least $400 generally trigger the Schedule SE requirement. [2, 3]</p>
+  <p>In this example, $60,000 multiplied by 92.35% equals $55,410 in net earnings subject to self-employment tax. Applying 15.3% gives $8,477.73. Half of that regular tax is generally deductible when calculating adjusted gross income, but it does not reduce the actual self-employment tax owed.</p>
+  <p>Federal income tax is a separate calculation. Assume the freelancer is single, under 65, not a dependent, has no other income or capital gains, takes the $16,100 standard deduction for 2026, and qualifies for the ordinary qualified business income (QBI) deduction. Assume no credits, other adjustments, special taxes, or state and local taxes. Here, the QBI deduction is limited to 20% of taxable income before the QBI deduction because that amount is lower than eligible QBI. [3, 4]</p>
+  <table>
+    <tr><th>2026 federal tax calculation</th><th>Amount</th></tr>
+    <tr><td>Schedule C profit</td><td>$60,000.00</td></tr>
+    <tr><td>Self-employment tax</td><td>$8,477.73</td></tr>
+    <tr><td>Deductible half of SE tax</td><td>$4,238.87</td></tr>
+    <tr><td>Adjusted gross income</td><td>$55,761.14</td></tr>
+    <tr><td>Standard deduction</td><td>$16,100.00</td></tr>
+    <tr><td>Taxable income before QBI deduction</td><td>$39,661.14</td></tr>
+    <tr><td>Estimated QBI deduction</td><td>$7,932.23</td></tr>
+    <tr><td>Taxable income after QBI deduction</td><td>$31,728.91</td></tr>
+    <tr><td>Federal income tax (bracket estimate)</td><td>$3,559.47</td></tr>
+    <tr><td>Total estimated federal taxes</td><td>$12,037.20</td></tr>
+  </table>
+  <p>The income tax estimate uses 10% on the first $12,400 of taxable income and 12% on the remaining $19,328.91. Calculations retain full precision until displayed, so individual rounded rows can differ by one cent. The eventual return may use IRS tax tables and other adjustments, so this is a planning estimate rather than a filing calculation. Run your own profit through the <a href="/tax-estimator.html">Tax Estimator</a> to compare.</p>
+</section>
+
+<section class="card">
+  <h2>4. Put the entire real hourly rate calculation together</h2>
+  <p>Subtract the estimated tax from business profit, then divide by total business hours. In this scenario, $60,000 minus $12,037.20 leaves $47,962.80 for the year. Divide by 1,920 hours to find a real hourly rate of approximately $24.98.</p>
+  <table>
+    <tr><th>Annual freelance earnings model</th><th>Amount</th></tr>
+    <tr><td>Quoted hourly rate</td><td>$50.00</td></tr>
+    <tr><td>Billable hours / total work hours</td><td>1,440 / 1,920</td></tr>
+    <tr><td>Client revenue</td><td>$72,000.00</td></tr>
+    <tr><td>Platform fees (illustrative 10%)</td><td>−$7,200.00</td></tr>
+    <tr><td>Other business costs</td><td>−$4,800.00</td></tr>
+    <tr><td>Profit before tax</td><td>$60,000.00</td></tr>
+    <tr><td>Estimated federal taxes</td><td>−$12,037.20</td></tr>
+    <tr><td>Remaining annual income</td><td>$47,962.80</td></tr>
+    <tr><td>Real hourly rate after estimated federal tax</td><td>$24.98</td></tr>
+  </table>
+  <p>This produces about $3,996.90 in average monthly income before personal expenses and any state or local tax. The annual average does not mean you receive the same amount each month. Health coverage, retirement contributions, and personal living costs still need to come out of the remaining money. If you want an all-in measure after those costs, subtract them separately and label the result clearly rather than calling them business expenses.</p>
+</section>
+
+<section class="card">
+  <h2>5. Work backward from your desired take-home income</h2>
+  <p>A useful pricing question is not simply whether $50 sounds competitive. Ask what rate supports your income target without assuming more paid hours than you can deliver. A reverse calculation can help you set a minimum sustainable price before sending proposals.</p>
+  <p>Suppose your annual after-tax income target is $48,000. Use a hypothetical tax reserve equal to 25% of profit, fixed annual operating costs of $4,800, a 10% fee on gross revenue, and 1,440 billable hours. The reserve is an assumption, not an IRS tax rate. Required pretax profit is $48,000 divided by 0.75, or $64,000. Add $4,800 in costs, then divide by 0.90 to account for the fee. Required revenue is $76,444.44. Divide by 1,440 hours: about $53.09 per billable hour, rounded up to the next cent.</p>
+  <p>If clients will not pay that rate, test other realistic levers: reduce avoidable expenses, improve the ratio of paid to unpaid hours, adjust project scope, or look for repeat clients. Do not assume that lowering your price will automatically increase demand enough to compensate. You can test the inputs with the <a href="/income-goal-planner.html">Income Goal Planner</a> and the wider <a href="https://usafreelancecalculator.com/">USA Freelance Calculator toolkit</a> before committing to a quote.</p>
+</section>
+
+<section class="card">
+  <h2>6. Compare freelance earnings with a traditional job fairly</h2>
+  <p>A $30 employee wage and a $30 freelance quote are not equivalent. The Bureau of Labor Statistics Employer Costs for Employee Compensation program measures employer spending on wages and benefits separately. Benefits can include paid leave, insurance, retirement contributions, and legally required benefits. [5] An independent worker may need to fund several of these costs without an employer contribution.</p>
+  <p>When comparing a freelance opportunity with a job offer, model both on the same annual basis. Include paid vacation on the employee side and unpaid time off on the freelance side. Compare actual employee take-home pay after payroll deductions against freelance profit after taxes. Then consider health insurance, retirement benefits, schedule flexibility, and income stability. BLS compensation data describe employee costs, not a recommended freelance markup or a guarantee of what any individual receives. The <a href="/w2-vs-1099-calculator.html">W-2 vs 1099 Calculator</a> puts both sides on one screen.</p>
+</section>
+
+<section class="card">
+  <h2>7. Keep your tax reserve and your budget separate</h2>
+  <p>Do not wait for the end of the year to discover that tax money has already been spent. Estimate your annual liability, set aside part of each payment, and revisit the estimate when earnings change. IRS estimated-tax rules generally require payments when you expect to owe at least $1,000 after withholding and credits and meet the other applicable conditions. Safe-harbor rules and uneven income can change the required payment. [3, 6]</p>
+  <p>The example's estimated federal tax divided by four is $3,009.30. That is an equal quarterly reserve illustration, not necessarily the legally required installment. If you also have a W-2 job, additional withholding may be an option. Include applicable state taxes when estimating your reserve, and use IRS Publication 505 or professional guidance to establish payment amounts. The <a href="/quarterly-tax-calculator.html">Quarterly Tax Calculator</a> sizes each installment.</p>
+  <p>After setting aside taxes, use a separate cash-flow plan for personal bills and slower months. The <a href="https://moneyunder25.com/gig-worker-tools/">gig worker tools and resources from Money Under 25</a> can help you track earnings, expenses, and a planned tax reserve alongside your household budget. Treat calculator outputs as estimates and reconcile them with actual account balances.</p>
+</section>
+
+<section class="card">
+  <h2>8. Review your effective rate every month</h2>
+  <p>Record collected revenue, fees, business costs, hours worked, and your revised tax estimate. Compare the resulting hourly figure with your target. For fixed-price projects, track time anyway: a $500 project that takes 10 hours earns $50 per hour before costs, but if revisions extend it to 20 hours, that drops to $25. A clear scope, revision limit, and payment schedule can help prevent those surprises.</p>
+  <p>Keep a second view for unpaid invoices. A profitable project does not automatically pay next month's rent if its invoice is overdue. Use actual deposits for short-term spending plans and maintain a buffer for slow periods. The goal is a sustainable rate across the year, not the highest apparent rate on a single invoice.</p>
+</section>
+
+<section class="card faq">
+  <h2>Frequently asked questions</h2>
+  <details><summary>Should I divide by billable or total hours?</summary><p>Use billable hours when setting the price charged to a client. Use total business hours, including unpaid work, when calculating your real effective hourly earnings.</p></details>
+  <details><summary>Are platform fees deductible?</summary><p>Ordinary and necessary business fees may generally be deductible. Keep records and reconcile gross receipts so fees are not counted twice.</p></details>
+  <details><summary>Is 25% enough to save for freelance taxes?</summary><p>It depends on profit, other income, filing status, credits, and state tax. A percentage is only a reserve assumption. Recalculate using your individual facts.</p></details>
+  <details><summary>Does a tax deduction pay back the entire expense?</summary><p>No. An allowable deduction reduces income used in tax calculations; it does not reimburse the purchase price. Avoid buying unnecessary items solely for a deduction.</p></details>
+  <p>A sustainable freelance rate accounts for work time, costs, taxes, and financial goals before you accept a project. Revisit it as your business changes, and use the same assumptions when comparing offers so that higher revenue does not hide lower real earnings.</p>
+  <div class="note">Educational disclaimer: This article provides general financial and tax education, not personalized tax, legal, or financial advice. Individual tax results vary. Consult current IRS instructions or a qualified tax professional for your circumstances.</div>
+</section>
+
+<section class="card">
+  <h2>Run your own numbers</h2>
+  <div class="tools">
+    <a href="/effective-hourly-rate-calculator.html"><b>Effective Hourly Rate Calculator</b><br>Audit a project or a month: fees, expenses and every unpaid hour.</a>
+    <a href="/income-goal-planner.html"><b>Income Goal Planner</b><br>Price backward from the take-home income you want.</a>
+    <a href="/tax-estimator.html"><b>Tax Estimator</b><br>SE tax plus income tax on your profit, with the QBI deduction.</a>
+    <a href="/quarterly-tax-calculator.html"><b>Quarterly Tax Calculator</b><br>Size each estimated-tax installment and set-aside percentage.</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Sources and further reading</h2>
+  <p>[1] <a href="https://www.irs.gov/businesses/small-businesses-self-employed/manage-taxes-for-your-gig-work">IRS — Manage taxes for your gig work</a><br>
+  [2] <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes">IRS — Self-employment tax</a><br>
+  [3] <a href="https://www.irs.gov/publications/p505">IRS — Publication 505 (2026): Tax Withholding and Estimated Tax</a><br>
+  [4] <a href="https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers">IRS — Working Families Tax Cuts: Individuals and workers</a><br>
+  [5] <a href="https://www.bls.gov/ecec/">BLS — Employer Costs for Employee Compensation</a><br>
+  [6] <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes">IRS — Estimated taxes</a></p>
+</section>
+
+<section class="card">
+  <div class="author">
+    <div class="avatar">M25</div>
+    <div>
+      <h2>About the author</h2>
+      <p><a href="https://moneyunder25.com/">Money Under 25</a> is an independent educational website that helps young adults understand budgeting, saving, credit, banking, and everyday money decisions through practical guides and financial planning tools.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>USA Freelance Calculator — free calculators for US freelancers. No sign-up, no ads. Figures are educational estimates based on IRS 2026 guidance; they are not tax advice.</p>
+  </div>
+</footer>
+</body>
+</html>
