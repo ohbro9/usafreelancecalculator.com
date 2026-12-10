@@ -66,7 +66,7 @@
     {
       "@type": "Question",
       "name": "Who has to pay quarterly estimated taxes?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Generally, you must make estimated payments if both apply: you expect to owe at least $1,000 for the year after withholding and refundable credits, and your withholding and credits will be less than the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000). Most freelancers and 1099 contractors meet both tests because nothing is withheld from their pay." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Generally, you must make estimated payments if both apply: you expect to owe at least $1,000 for the year after withholding and refundable credits, and your withholding and credits will be less than the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000 ($75,000 if you file separately this tax year)). Most freelancers and 1099 contractors meet both tests because nothing is withheld from their pay." }
     },
     {
       "@type": "Question",
@@ -76,7 +76,7 @@
     {
       "@type": "Question",
       "name": "What percentage of my freelance income should I set aside for taxes?",
-      "acceptedAnswer": { "@type": "Answer", "text": "It depends on profit and filing status, but the calculator above gives your exact figure. As a guide from its worked examples: about 17% of gross receipts at $60,000 net profit (single, 2026), about 15% at $30,000 net profit, and about 27% at $250,000 net profit. Setting aside a fixed percentage of every client payment into a separate savings account is the simplest way to have the money ready each quarter." }
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on profit and filing status, but the calculator above gives a planning estimate. As a guide from its worked examples: about 17% of gross receipts at $60,000 net profit (single, 2026), about 15% at $30,000 net profit, and about 27% at $250,000 net profit. Setting aside a fixed percentage of every client payment into a separate savings account is the simplest way to have the money ready each quarter." }
     },
     {
       "@type": "Question",
@@ -201,7 +201,7 @@ footer.site a{color:#e0e7ff}
   <div class="wrap">
     <h1>Quarterly Tax Calculator for Self-Employed &amp; 1099 Freelancers</h1>
     <p>How much quarterly tax should you pay? Enter your expected profit and get your estimated payment for each quarter — self-employment tax, federal income tax, the penalty-safe harbor amount, and every IRS due date. Free, live, no sign-up.</p>
-    <p style="background:rgba(255,255,255,.14);border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.55;margin-top:12px"><strong>Quick answer:</strong> On $60,000 of net profit (single, 2026), total federal tax comes to $12,989.07 — about $3,247.27 per quarter. The next deadline is January 15, 2027 (Q4 2026). Pay at least 90% of this year's tax or 100% of last year's (110% if last year's AGI was over $150,000) to stay in the safe harbor.</p>
+    <p style="background:rgba(255,255,255,.14);border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.55;margin-top:12px"><strong>Quick answer:</strong> On $60,000 of net profit (single, 2026), total federal tax comes to $12,989.07 — about $3,247.27 per quarter. The next deadline is January 15, 2027 (Q4 2026). Pay at least 90% of this year's tax or 100% of last year's (110% if last year's AGI was over $150,000 ($75,000 if you file separately this tax year)) to stay in the safe harbor.</p>
     <p style="font-size:13px;color:#dbeafe;margin-top:8px">Last updated December 8, 2026 · By Gurdeep Maney · Free, no sign-up</p>
     <div class="badges">
       <span>2026 &amp; 2027 IRS figures verified Dec 1, 2026</span>
@@ -252,7 +252,8 @@ footer.site a{color:#e0e7ff}
         <legend>Prior year (optional, for safe harbor)</legend>
         <label for="priorTax">Total tax on last year's return <span class="hint">Form 1040, line 24. Leave 0 to use the 90% current-year harbor only.</span></label>
         <div class="inrow"><span class="pre">$</span><input type="number" id="priorTax" value="0" min="0" step="100"></div>
-        <label class="checkline"><input type="checkbox" id="priorHigh"> Last year's AGI was over $150,000 (safe harbor becomes 110% of last year's tax)</label>
+        <label class="checkline"><input type="checkbox" id="priorHigh"> Last year's AGI was over $150,000 (use 110% of last year's tax for the prior-year comparison)</label>
+        <p class="hint">Married Filing Separately is not modeled by this calculator. For the separate-filer rules, use <a href="https://www.irs.gov/forms-pubs/about-form-1040-es">IRS Form 1040-ES</a>.</p>
       </fieldset>
     </div>
 
@@ -317,7 +318,7 @@ footer.site a{color:#e0e7ff}
   <p>The IRS general rule (Form 1040-ES) is that you must make estimated payments if <b>both</b> of these apply:</p>
   <ol>
     <li>You expect to owe at least <b>$1,000</b> for the year after withholding and refundable credits.</li>
-    <li>Your withholding and credits will be less than the smaller of <b>90% of this year's tax</b> or <b>100% of last year's tax</b> (110% if last year's AGI was over $150,000).</li>
+    <li>Your withholding and credits will be less than the smaller of <b>90% of this year's tax</b> or <b>100% of last year's tax</b> (110% if last year's AGI was over $150,000 ($75,000 if you file separately this tax year)).</li>
   </ol>
   <p>Most freelancers meet both tests, because clients do not withhold anything. You can skip estimated payments entirely if you had no tax liability last year (and were a US citizen or resident all year), and farmers and fishermen get special rules. If you also have a W-2 job, extra withholding from that paycheck can replace quarterly payments — withholding counts as paid evenly throughout the year, even when it happens in December.</p>
 
@@ -381,7 +382,7 @@ footer.site a{color:#e0e7ff}
 <tbody>
 <tr><td>90% of this year's tax</td><td>90% of the tax you will owe for the current year</td><td>Your income is steady or falling, so this year's tax is the smaller target</td></tr>
 <tr><td>100% of last year's tax</td><td>100% of the total tax on last year's return</td><td>Your income is rising — last year's smaller bill locks in penalty protection</td></tr>
-<tr><td>110% of last year's tax</td><td>110% of last year's tax, if last year's AGI was over $150,000</td><td>Higher earners: the 100% route is not available above the $150,000 AGI line</td></tr>
+<tr><td>110% of last year's tax</td><td>110% of last year's tax if prior-year AGI exceeded $150,000 ($75,000 if filing separately this tax year)</td><td>Use 110% instead of 100% above the applicable cutoff</td></tr>
 </tbody>
 </table>
 <p>Pay whichever of these amounts is smaller, split across the four due dates, and the underpayment penalty cannot apply — even if you still owe a balance when you file.</p>
@@ -417,7 +418,7 @@ footer.site a{color:#e0e7ff}
   <p>For tax year 2026: April 15, June 15 and September 15, 2026, and January 15, 2027. For tax year 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day, so the deadline moves to the next business day). The periods are uneven: the second payment covers only April and May income.</p>
 
   <h3>Who has to pay quarterly estimated taxes?</h3>
-  <p>Generally, you must make estimated payments if both apply: you expect to owe at least $1,000 for the year after withholding and refundable credits, and your withholding and credits will be less than the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000). Most freelancers and 1099 contractors meet both tests because nothing is withheld from their pay.</p>
+  <p>Generally, you must make estimated payments if both apply: you expect to owe at least $1,000 for the year after withholding and refundable credits, and your withholding and credits will be less than the smaller of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI was over $150,000 ($75,000 if you file separately this tax year)). Most freelancers and 1099 contractors meet both tests because nothing is withheld from their pay.</p>
 
   <h3>What is the safe harbor for estimated taxes?</h3>
   <p>The safe harbor is the minimum you must pay during the year to avoid an underpayment penalty: the smaller of 90% of the current year's tax or 100% of the prior year's tax (110% if prior-year AGI exceeded $150,000, or $75,000 if married filing separately). Paying the prior-year amount is popular because it is a known number, even if this year's income is higher — you simply owe the difference when you file.</p>
