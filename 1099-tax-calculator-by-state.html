@@ -283,6 +283,7 @@ th{background:#eef1f8;font-weight:700}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 tr.cheapest td{background:#ecfdf5}
 .tag{display:inline-block;background:#d1fae5;color:#065f46;border-radius:999px;padding:1px 8px;font-size:.78rem;font-weight:700;margin-left:6px;white-space:nowrap}
+main p{overflow-wrap:anywhere}
 .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .formula{background:var(--soft);border:1px solid #c7d2fe;border-radius:10px;padding:14px 16px;font-size:1.02rem;margin:12px 0}
 .formula code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.98rem}
@@ -317,6 +318,7 @@ input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--line);bor
 .summaryline{background:#f8faff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-top:12px}
 @media print{header.site,footer.site,.cta,.modes{display:none}body{background:#fff}.card{box-shadow:none}}
 </style>
+  <script defer src="/assets/js/site-analytics.js"></script>
 </head>
 <body>
 <header class="site">
@@ -403,7 +405,7 @@ input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--line);bor
       </div>
     </div>
   </div>
-  <div class="tablewrap">
+  <div class="tablewrap" role="region" tabindex="0" aria-label="State tax comparison">
   <table id="compareTable">
     <thead>
       <tr><th>Location</th><th class="num">State tax</th><th class="num">Combined total</th><th class="num">Effective rate</th><th class="num">Extra vs lowest</th><th>State estimated payments</th></tr>
@@ -442,7 +444,7 @@ input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--line);bor
 <section class="card">
   <h2 id="at-a-glance-combined-totals-by-income-single-filer">At a glance — combined totals by income (single filer)</h2>
   <p>Combined federal + state tax at six income levels. Texas and Florida are identical at every level (federal only), so they share a column; Tennessee levies no income tax at any income, so its column matches theirs at every level shown (Tennessee's franchise and excise entity taxes and its gross-receipts business tax are not in these totals — sole proprietors owe neither the franchise nor the excise tax, and the business tax starts at $100,000 of receipts per jurisdiction); Nevada likewise levies no income tax at any income — its constitution prohibits one — so its column also matches theirs at every level shown (Nevada's Commerce Tax applies only above $4 million of Nevada gross revenue, on the excess only, and gross revenue is not profit, so it is not in these totals; the $200-a-year state business license is not in them either); Washington matches them only until its B&amp;O credit phases out above $128,000 of gross receipts (gross assumed equal to profit here); North Carolina applies its flat 3.99% rate after a $12,750 standard deduction (0 children here) and Georgia its flat 4.99% rate after a $15,000 standard deduction; Pennsylvania applies its flat 3.07% rate from the first dollar (state tax only — local EIT excluded); Arizona applies its flat 2.5% rate after a $16,100 standard deduction (0 dependents here); Colorado applies its flat 4.40% rate to federal taxable income (the federal standard deduction is already inside that base, so Colorado tax is $0 until roughly $17,324 of profit; Denver's $48-a-year occupational privilege tax is excluded); Virginia applies its four brackets (2%–5.75%) after an $8,750 standard deduction and $930 exemptions (0 dependents here; Virginia has no head-of-household status); Massachusetts applies its flat 5% rate after a $4,400 personal exemption and a $2,000 employment-tax deduction cap (0 dependents here; the federal half-SE deduction does not carry over, and Massachusetts tax is $0 below roughly $9,316 of profit under its no-tax status); Michigan applies its flat 4.25% rate to profit minus a $5,900 personal exemption (state tax only — the federal half-SE deduction is added back, so the base is profit itself; Detroit's 2.4% city tax is excluded); New Jersey applies its graduated 1.4%–10.75% brackets after a $1,000 personal exemption (0 dependents here; no standard deduction and no half-SE deduction, and New Jersey tax is $0 at or below $10,000 of gross income); Minnesota applies its graduated 5.35%–9.85% brackets to federal AGI minus its standard deduction ($15,300 single; 0 dependents here; the half-SE deduction flows through federal AGI, and Minnesota tax is $0 until profit passes roughly $16,463); Wisconsin applies its graduated 3.50%–7.65% brackets to federal AGI minus its sliding standard deduction ($13,960 single at low incomes, melting to $0 at $136,453 of Wisconsin income) and a $700 exemption (0 dependents here; the half-SE deduction flows through federal AGI, and Wisconsin tax is $0 until profit passes roughly $15,774); Maryland applies its graduated 2%–6.50% brackets to federal AGI minus a flat $3,400 standard deduction and a $3,200 exemption phased out above $100,000 of federal AGI (0 dependents here; state tax only — county tax of 2.25%–3.30% excluded; the half-SE deduction flows through federal AGI, and Maryland tax is $0 until profit passes roughly $7,102); Ohio's column is state tax only — its business income deduction holds Ohio state tax at $0 at every level shown, so Ohio matches the Texas/Florida, Tennessee and Nevada columns throughout this table (city tax excluded: Columbus's 2.5% would add $750.00 at $30,000 and $6,250.00 at $250,000). The NYC–TX gap column is the annual price of the state-and-city layer in New York City.</p>
-  <div class="tablewrap">
+  <div class="tablewrap" role="region" tabindex="0" aria-label="Comparison across profit levels">
   <table>
     <thead>
       <tr><th class="num">Freelance profit</th><th class="num">Texas / Florida</th><th class="num">Washington</th><th class="num">Ohio (state only)</th><th class="num">Tennessee</th><th class="num">Nevada</th><th class="num">Arizona</th><th class="num">North Carolina</th><th class="num">Pennsylvania (state only)</th><th class="num">Colorado</th><th class="num">New Jersey</th><th class="num">Wisconsin</th><th class="num">Georgia</th><th class="num">California</th><th class="num">Michigan (state only)</th><th class="num">Maryland (state only)</th><th class="num">New York (outside NYC)</th><th class="num">Virginia</th><th class="num">Minnesota</th><th class="num">Illinois</th><th class="num">Massachusetts</th><th class="num">New York City</th><th class="num">NYC − TX gap</th></tr>
@@ -463,7 +465,7 @@ input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--line);bor
 <section class="card">
   <h2 id="which-states-have-no-income-tax-in-2026">Which states have no income tax in 2026?</h2>
   <p>Nine states levy no tax on wages or freelance income. In each of them a freelancer's state layer is $0, exactly as in the Texas, Florida, Tennessee and Nevada rows above — but several levy business-level taxes that can still reach a freelancer's LLC or gross receipts, so "no income tax" is not "no state taxes."</p>
-  <div class="tablewrap">
+  <div class="tablewrap" role="region" tabindex="0" aria-label="States with no income tax">
   <table>
     <thead>
       <tr><th>State</th><th>Income tax on freelance earnings</th><th>Business-level taxes to know about</th></tr>
